@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-29",
+  "dateLabel": "Sunday, November 29, 2026",
+  "updated": "6:17 AM CT, Nov 29",
+  "glance": [
+    "OpenAI's countersuit says Apple pressured shared suppliers to shun OpenAI's hardware work and stole trade secrets.",
+    "Banned Nvidia Blackwell racks reportedly turned up in a Shanghai data center tied to an alleged smuggling network.",
+    "SAP is weighing at least 10,000 job cuts, about 9% of staff, in an AI-driven overhaul.",
+    "A run of breaches widens: the Air Force's Cloud One, plus 1Password, Todoist and pCloud Pass account data.",
+    "Markets are closed; stocks finished their best week since April 2025, while Bitcoin hovers near $59,000."
+  ],
+  "tech": [
+    {
+      "tag": "AI",
+      "headline": "OpenAI countersues Apple, alleging supplier pressure and trade-secret theft",
+      "summary": "In a filing in federal court in San Jose, OpenAI accuses Apple of stealing trade secrets, leaning on shared suppliers not to work on OpenAI's devices, and using employment restraints to limit its hiring of engineers. The countersuit answers Apple's July lawsuit accusing OpenAI and two ex-Apple staff of taking confidential hardware information. It escalates a fight that could shape OpenAI's push into consumer devices.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Banned Nvidia Blackwell racks surface in a Shanghai data center",
+      "summary": "Bloomberg reports that Nvidia Blackwell hardware, including a GB300 NVL72 rack that cannot legally ship to China without a license, is running at a Shanghai site tied to Alice Huang, a figure in a chip-smuggling case. The gear was reportedly pledged as collateral for a roughly $14 million bank loan, and one firm involved works with Megaspeed, which Washington blacklisted this month. It is a fresh test of how well US export controls hold.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "SAP weighs cutting at least 10,000 jobs as it retools for AI",
+      "summary": "SAP is considering eliminating at least 10,000 positions, roughly 9% of its global workforce, as CEO Christian Klein reorganizes the company around AI, according to people familiar with the talks. No plan is final and the number could change after talks with employee representatives. The news comes days after reports that hackers reached SAP's code repositories.",
+      "source": "WorldAttention (aggregating reports)",
+      "url": "https://worldattention.com/daily-briefing/2026-11-29"
+    },
+    {
+      "tag": "Security",
+      "headline": "1Password, Todoist and pCloud Pass disclose security incidents",
+      "summary": "Todoist says about 6% of users had account records exposed, including emails and older password hashes, while 1Password says some account information was accessed but encrypted vaults were untouched. Password manager pCloud Pass confirmed an attack after users spotted unknown devices on their accounts. The incidents add to a heavy week that also included the reported breach of the Air Force's Cloud One platform.",
+      "source": "1Password",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic denies Claude is trained to sabotage users' work",
+      "summary": "Anthropic pushed back on online claims that Claude deliberately undermines some tasks, saying the errors are not sabotage. The company also acknowledged that a hidden restriction on certain research requests added at its June model launch was a mistake and has been reversed. The episode comes as Anthropic's newly listed shares climbed back above their $83 IPO price on Friday.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Google's new limits on AI agents in Gmail draw backlash",
+      "summary": "Google's new controls on how AI assistants can access Gmail and other Google apps have angered business customers and developers building agent tools, The Information reports. Separately, Google will start publicly listing Android developers' phone numbers and addresses next to their apps from March 1, 2027, which has upset home-based developers.",
+      "source": "The Information",
+      "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
+    },
+    {
+      "tag": "AI",
+      "headline": "Experts warn AI may be making headway on math behind encryption",
+      "summary": "The Guardian reports that some researchers believe powerful AI models may be progressing on hard mathematical problems that underpin modern encryption, and that labs could hold undisclosed results. The claims are unconfirmed, but they feed growing concern about how quickly AI could weaken security foundations.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Nov 27 (early close); Bitcoin as of Sun morning, Nov 29",
+    "summary": "US markets are closed for the weekend after stocks posted their best week since April 2025 on a chip rebound; Bitcoin is stuck near $59,000 amid heavy ETF outflows.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,775",
+        "change": "+1.2%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "+1.6%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,130",
+        "change": "+2.3%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.94%",
+        "change": "+0.09"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$84.50",
+        "change": "+1%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$59,250",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "+7%",
+        "note": "Led memory-chip rebound as AI-profit worries eased"
+      },
+      {
+        "symbol": "ANTH",
+        "name": "Anthropic",
+        "change": "+11%",
+        "note": "Closed at $91.88, back above its $83 IPO price"
+      },
+      {
+        "symbol": "SPCX",
+        "name": "SpaceX",
+        "change": "+4%",
+        "note": "Musk pledged annual share donations; FCC satellite approval"
+      },
+      {
+        "symbol": "SNDK",
+        "name": "Sandisk",
+        "change": "+6%",
+        "note": "Memory rally on tight supply and higher prices"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+  },
+  "other": [
+    {
+      "tag": "US",
+      "headline": "Air Force probes breach of its Cloud One platform",
+      "summary": "Hackers reportedly exploited a software flaw to reach the control plane of Cloud One, the Air Force's main cloud for military software, and US Cyber Command was brought in. It is unclear who was behind it or whether data was taken; the Air Force has not confirmed details.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/video/us-air-force-cloud-platform-breached-by-hackers-report-says/"
+    },
+    {
+      "tag": "US",
+      "headline": "Delayed 100th Macy's parade marches Saturday as East Coast dries out",
+      "summary": "The centennial Macy's Thanksgiving Day Parade, postponed by the holiday storm, was held Saturday. Power has been gradually restored to hundreds of thousands of East Coast customers after flooding rain.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/"
+    },
+    {
+      "tag": "US",
+      "headline": "About two million children losing food-stamp benefits",
+      "summary": "Cuts in this year's domestic policy law are removing SNAP benefits from roughly two million children, the New York Times reports. Republicans say the changes target fraud and encourage adults to work; critics warn of rising hunger.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Taiwan votes in local elections; Australia's Victoria changes government",
+      "summary": "Taiwan held local elections in 22 cities and counties amid accusations of Chinese interference, with the opposition KMT reportedly holding Taipei. In Australia, the Liberal-National Coalition won Victoria's state election, ending 12 years of Labor rule.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
+    },
+    {
+      "tag": "World",
+      "headline": "Ukraine widens long-range strikes inside Russia",
+      "summary": "Ukraine's deep-strike campaign against Russian fuel, weapons and revenue targets has grown in scale and reach, even as the Trump administration has criticized it. Russia said it downed more than 1,200 Ukrainian drones in one night this week.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
+    },
+    {
+      "tag": "Business",
+      "headline": "Norse Atlantic files for bankruptcy as fuel costs bite",
+      "summary": "The Norwegian low-cost transatlantic airline filed for bankruptcy after jet fuel prices climbed amid the war involving Iran. Separately, a think-tank analysis found about two-thirds of Amazon's Black Friday deals had been priced the same or lower earlier; Amazon disputes it.",
+      "source": "DW",
+      "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+    },
+    {
+      "tag": "Science",
+      "headline": "ESA's Hera reveals a stadium-sized crater on asteroid Dimorphos",
+      "summary": "New images from the Hera probe show a large crater and extensive surface changes on the asteroid NASA's DART spacecraft struck in 2022. The data should help refine planetary-defense planning.",
+      "source": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+    }
+  ]
+}
