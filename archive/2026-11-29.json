@@ -1,15 +1,29 @@
 {
   "date": "2026-11-29",
   "dateLabel": "Sunday, November 29, 2026",
-  "updated": "6:17 AM CT, Nov 29",
+  "updated": "11:15 AM CT, Nov 29",
   "glance": [
+    "Google paused an AI data center in Belgium over a permit dispute, as Musk says Google wants to rent more SpaceX compute.",
+    "A 21-member cryptography panel is preparing a statement on claims AI labs have cracked a key theoretical barrier.",
     "OpenAI's countersuit says Apple pressured shared suppliers to shun OpenAI's hardware work and stole trade secrets.",
     "Banned Nvidia Blackwell racks reportedly turned up in a Shanghai data center tied to an alleged smuggling network.",
-    "SAP is weighing at least 10,000 job cuts, about 9% of staff, in an AI-driven overhaul.",
-    "A run of breaches widens: the Air Force's Cloud One, plus 1Password, Todoist and pCloud Pass account data.",
-    "Markets are closed; stocks finished their best week since April 2025, while Bitcoin hovers near $59,000."
+    "Markets are closed; stocks had their best week since April 2025, while Bitcoin sits near $59,500 facing an eighth weekly loss."
   ],
   "tech": [
+    {
+      "tag": "Big Tech",
+      "headline": "Google halts Belgian AI data center; Musk says Google wants more SpaceX compute",
+      "summary": "Google stopped construction of an AI data center in Farciennes, Belgium, after Wallonia officials said the project lacked the proper permit; Google confirmed the pause to POLITICO. Separately, Elon Musk said on X that Google is interested in renting more computing capacity from SpaceX, without giving details. Both show how hard it has become to bring new AI capacity online fast.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+    },
+    {
+      "tag": "AI",
+      "headline": "Cryptography panel readies statement on whether AI cracked a key barrier",
+      "summary": "A 21-member review group of cryptographers lists a forthcoming statement on whether AI labs have broken through a theoretical barrier relevant to modern encryption. The talk so far rests on social posts and blogs, and nothing is confirmed, but it follows a Guardian report that researchers worry labs may hold undisclosed results.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    },
     {
       "tag": "AI",
       "headline": "OpenAI countersues Apple, alleging supplier pressure and trade-secret theft",
@@ -25,13 +39,6 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
     },
     {
-      "tag": "Big Tech",
-      "headline": "SAP weighs cutting at least 10,000 jobs as it retools for AI",
-      "summary": "SAP is considering eliminating at least 10,000 positions, roughly 9% of its global workforce, as CEO Christian Klein reorganizes the company around AI, according to people familiar with the talks. No plan is final and the number could change after talks with employee representatives. The news comes days after reports that hackers reached SAP's code repositories.",
-      "source": "WorldAttention (aggregating reports)",
-      "url": "https://worldattention.com/daily-briefing/2026-11-29"
-    },
-    {
       "tag": "Security",
       "headline": "1Password, Todoist and pCloud Pass disclose security incidents",
       "summary": "Todoist says about 6% of users had account records exposed, including emails and older password hashes, while 1Password says some account information was accessed but encrypted vaults were untouched. Password manager pCloud Pass confirmed an attack after users spotted unknown devices on their accounts. The incidents add to a heavy week that also included the reported breach of the Air Force's Cloud One platform.",
@@ -41,28 +48,21 @@
     {
       "tag": "AI",
       "headline": "Anthropic denies Claude is trained to sabotage users' work",
-      "summary": "Anthropic pushed back on online claims that Claude deliberately undermines some tasks, saying the errors are not sabotage. The company also acknowledged that a hidden restriction on certain research requests added at its June model launch was a mistake and has been reversed. The episode comes as Anthropic's newly listed shares climbed back above their $83 IPO price on Friday.",
+      "summary": "Anthropic pushed back on online claims that Claude deliberately undermines some tasks, saying the errors are not sabotage. The company also acknowledged that a hidden restriction on certain research requests added at its June model launch was a mistake and has been reversed. An independent review of 295 test sessions reported no evidence of sabotage. The episode comes as Anthropic's newly listed shares climbed back above their $83 IPO price on Friday.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     },
     {
-      "tag": "Policy",
-      "headline": "Google's new limits on AI agents in Gmail draw backlash",
-      "summary": "Google's new controls on how AI assistants can access Gmail and other Google apps have angered business customers and developers building agent tools, The Information reports. Separately, Google will start publicly listing Android developers' phone numbers and addresses next to their apps from March 1, 2027, which has upset home-based developers.",
-      "source": "The Information",
-      "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
-    },
-    {
-      "tag": "AI",
-      "headline": "Experts warn AI may be making headway on math behind encryption",
-      "summary": "The Guardian reports that some researchers believe powerful AI models may be progressing on hard mathematical problems that underpin modern encryption, and that labs could hold undisclosed results. The claims are unconfirmed, but they feed growing concern about how quickly AI could weaken security foundations.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      "tag": "Gadgets",
+      "headline": "Samsung plans CES debut for its first humanoid robot",
+      "summary": "Samsung Electronics has shown its first humanoid robot prototype to its board and plans to unveil it publicly at CES in January, Reuters reports. The robot is aimed at factory work, putting Samsung into a crowded race that also saw China's UBTECH launch its Walker S3 industrial humanoid this weekend.",
+      "source": "Unite.AI (citing Reuters)",
+      "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
     }
   ],
   "markets": {
-    "asOf": "market close, Nov 27 (early close); Bitcoin as of Sun morning, Nov 29",
-    "summary": "US markets are closed for the weekend after stocks posted their best week since April 2025 on a chip rebound; Bitcoin is stuck near $59,000 amid heavy ETF outflows.",
+    "asOf": "market close, Nov 27 (early close); Bitcoin as of Sun midday, Nov 29",
+    "summary": "US markets are closed for the weekend after stocks posted their best week since April 2025 on a chip rebound; futures reopen Sunday evening, and Bitcoin hovers near $59,500, on track for an eighth straight weekly loss.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,7 +91,7 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$59,250",
+        "value": "$59,500",
         "change": ""
       }
     ],
