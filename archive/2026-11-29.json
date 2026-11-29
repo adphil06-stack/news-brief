@@ -1,28 +1,21 @@
 {
   "date": "2026-11-29",
   "dateLabel": "Sunday, November 29, 2026",
-  "updated": "11:15 AM CT, Nov 29",
+  "updated": "4:15 PM CT, Nov 29",
   "glance": [
-    "Google paused an AI data center in Belgium over a permit dispute, as Musk says Google wants to rent more SpaceX compute.",
-    "A 21-member cryptography panel is preparing a statement on claims AI labs have cracked a key theoretical barrier.",
-    "OpenAI's countersuit says Apple pressured shared suppliers to shun OpenAI's hardware work and stole trade secrets.",
-    "Banned Nvidia Blackwell racks reportedly turned up in a Shanghai data center tied to an alleged smuggling network.",
-    "Markets are closed; stocks had their best week since April 2025, while Bitcoin sits near $59,500 facing an eighth weekly loss."
+    "Nvidia's Jensen Huang and other company officials are due before Congress starting Tuesday over chip smuggling to China.",
+    "Sources say Iran used SpaceX's Starlink early in the war to help attack US forces; SpaceX has since tightened reselling rules.",
+    "OpenAI's countersuit accuses Apple of pressuring shared suppliers and stealing trade secrets.",
+    "Congress has until Dec. 11 to pass funding and avoid a third shutdown in about a year.",
+    "Markets are closed; stocks had their best week since April 2025, and Bitcoin sits near $59,300 ahead of its weekly close."
   ],
   "tech": [
     {
-      "tag": "Big Tech",
-      "headline": "Google halts Belgian AI data center; Musk says Google wants more SpaceX compute",
-      "summary": "Google stopped construction of an AI data center in Farciennes, Belgium, after Wallonia officials said the project lacked the proper permit; Google confirmed the pause to POLITICO. Separately, Elon Musk said on X that Google is interested in renting more computing capacity from SpaceX, without giving details. Both show how hard it has become to bring new AI capacity online fast.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
-    },
-    {
-      "tag": "AI",
-      "headline": "Cryptography panel readies statement on whether AI cracked a key barrier",
-      "summary": "A 21-member review group of cryptographers lists a forthcoming statement on whether AI labs have broken through a theoretical barrier relevant to modern encryption. The talk so far rests on social posts and blogs, and nothing is confirmed, but it follows a Guardian report that researchers worry labs may hold undisclosed results.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+      "tag": "Chips",
+      "headline": "Nvidia leaders to testify to Congress on chip smuggling starting Tuesday",
+      "summary": "Nvidia CEO Jensen Huang and other company officials are scheduled to appear before Congress beginning Dec. 1 over accusations that its chips were smuggled into China. The hearings follow the scandal involving Huang and an alleged Chinese spy, which briefly cost him the CEO job before he was reinstated. They land days after reports that banned Blackwell racks are running in a Shanghai data center (see below).",
+      "source": "WCAX / Gray DC",
+      "url": "https://wcax.com/2026/11/29/week-ahead-washington-november-29"
     },
     {
       "tag": "AI",
@@ -40,10 +33,24 @@
     },
     {
       "tag": "Security",
-      "headline": "1Password, Todoist and pCloud Pass disclose security incidents",
-      "summary": "Todoist says about 6% of users had account records exposed, including emails and older password hashes, while 1Password says some account information was accessed but encrypted vaults were untouched. Password manager pCloud Pass confirmed an attack after users spotted unknown devices on their accounts. The incidents add to a heavy week that also included the reported breach of the Air Force's Cloud One platform.",
-      "source": "1Password",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+      "headline": "Iran reportedly used Starlink to help attack US forces",
+      "summary": "The Washington Post, citing sources, reports that Iran used SpaceX's Starlink satellite internet early in the war to support attacks on US forces, and that Elon Musk was angered by unauthorized use by both Tehran and the Pentagon. SpaceX later added restrictions and paused its indirect reselling program. The story raises questions about controlling dual-use satellite networks in wartime.",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Google halts Belgian AI data center; Musk says Google wants more SpaceX compute",
+      "summary": "Google stopped construction of an AI data center in Farciennes, Belgium, after Wallonia officials said the project lacked the proper permit; Google confirmed the pause to POLITICO. Separately, Elon Musk said on X that Google is interested in renting more computing capacity from SpaceX, without giving details. Both show how hard it has become to bring new AI capacity online fast.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+    },
+    {
+      "tag": "Software",
+      "headline": "Google to require MCP servers for AI agents using Workspace apps",
+      "summary": "The Information reports Google plans to make AI agents reach Gmail and other Workspace apps through MCP servers starting in February, a change that has drawn pushback from developers whose tools connect today in other ways. It shows big platforms moving to set the rules for how agents touch user data.",
+      "source": "The Information",
+      "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
     },
     {
       "tag": "AI",
@@ -51,18 +58,11 @@
       "summary": "Anthropic pushed back on online claims that Claude deliberately undermines some tasks, saying the errors are not sabotage. The company also acknowledged that a hidden restriction on certain research requests added at its June model launch was a mistake and has been reversed. An independent review of 295 test sessions reported no evidence of sabotage. The episode comes as Anthropic's newly listed shares climbed back above their $83 IPO price on Friday.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Samsung plans CES debut for its first humanoid robot",
-      "summary": "Samsung Electronics has shown its first humanoid robot prototype to its board and plans to unveil it publicly at CES in January, Reuters reports. The robot is aimed at factory work, putting Samsung into a crowded race that also saw China's UBTECH launch its Walker S3 industrial humanoid this weekend.",
-      "source": "Unite.AI (citing Reuters)",
-      "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
     }
   ],
   "markets": {
-    "asOf": "market close, Nov 27 (early close); Bitcoin as of Sun midday, Nov 29",
-    "summary": "US markets are closed for the weekend after stocks posted their best week since April 2025 on a chip rebound; futures reopen Sunday evening, and Bitcoin hovers near $59,500, on track for an eighth straight weekly loss.",
+    "asOf": "market close, Nov 27 (early close); Bitcoin as of early Sun, Nov 29",
+    "summary": "US markets are closed for the weekend after stocks posted their best week since April 2025 on a chip rebound; futures reopen Sunday evening, and Bitcoin hovers near $59,300, on track for an eighth straight weekly loss.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,8 +91,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$59,500",
-        "change": ""
+        "value": "$59,300",
+        "change": "-1.0%"
       }
     ],
     "movers": [
@@ -127,17 +127,17 @@
   "other": [
     {
       "tag": "US",
+      "headline": "Congress faces Dec. 11 deadline to avoid another shutdown",
+      "summary": "Lawmakers are still negotiating a bipartisan funding deal to keep the government open through the holidays. Without one by Dec. 11, the country would see its third shutdown in roughly a year.",
+      "source": "WCAX / Gray DC",
+      "url": "https://wcax.com/2026/11/29/week-ahead-washington-november-29"
+    },
+    {
+      "tag": "US",
       "headline": "Air Force probes breach of its Cloud One platform",
       "summary": "Hackers reportedly exploited a software flaw to reach the control plane of Cloud One, the Air Force's main cloud for military software, and US Cyber Command was brought in. It is unclear who was behind it or whether data was taken; the Air Force has not confirmed details.",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/video/us-air-force-cloud-platform-breached-by-hackers-report-says/"
-    },
-    {
-      "tag": "US",
-      "headline": "Delayed 100th Macy's parade marches Saturday as East Coast dries out",
-      "summary": "The centennial Macy's Thanksgiving Day Parade, postponed by the holiday storm, was held Saturday. Power has been gradually restored to hundreds of thousands of East Coast customers after flooding rain.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/"
     },
     {
       "tag": "US",
@@ -162,10 +162,10 @@
     },
     {
       "tag": "Business",
-      "headline": "Norse Atlantic files for bankruptcy as fuel costs bite",
-      "summary": "The Norwegian low-cost transatlantic airline filed for bankruptcy after jet fuel prices climbed amid the war involving Iran. Separately, a think-tank analysis found about two-thirds of Amazon's Black Friday deals had been priced the same or lower earlier; Amazon disputes it.",
-      "source": "DW",
-      "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+      "headline": "Trump-backed World Liberty token plunges about 50% overnight",
+      "summary": "The World Liberty Financial token, tied to President Trump's family, fell roughly half its value overnight Friday into Saturday, Reuters reports; the company said Binance closed its perpetual futures positions. The drop adds to a rough month for crypto.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
     },
     {
       "tag": "Science",
