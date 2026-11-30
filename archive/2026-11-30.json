@@ -1,26 +1,33 @@
 {
   "date": "2026-11-30",
   "dateLabel": "Monday, November 30, 2026",
-  "updated": "11:15 AM CT, Nov 30",
+  "updated": "4:15 PM CT, Nov 30",
   "glance": [
-    "Anthropic delays pretraining its next frontier model to January and Dario Amodei calls for laws to pace AI development.",
-    "Stocks rise midday as the AI rebound extends: Nasdaq up about 0.9%, chip index up about 3%; Nvidia lags ahead of Huang's hearings.",
-    "Tesla and SpaceX gain on a WSJ report that an all-stock merger is advancing; CLSA upgrades Tesla.",
-    "Spain's conservative People's Party wins the national election; Feijóo set to replace Sánchez with Vox support.",
-    "Congress returns with two weeks to avoid a Dec. 11 government shutdown."
+    "Stocks close higher on November's last day: Nasdaq +1.45%, S&P 500 +0.65%, but both post monthly losses of about 4% and 3%.",
+    "Anthropic jumps about 10% to above $100 after Dario Amodei delays the next frontier model to January and calls for AI 'speed limits' in law.",
+    "Cybersecurity stocks rally (Palo Alto +11%, CrowdStrike and Okta +7%) on talk of AI threats to encryption; software names slide.",
+    "Tesla and SpaceX gain as merger talks advance; Jensen Huang faces Congress Tuesday and Thursday over China chip sales.",
+    "Spain's conservatives win the election; Congress returns with two weeks to avoid a Dec. 11 shutdown."
   ],
   "tech": [
     {
       "tag": "AI",
       "headline": "Anthropic pushes next model's pretraining to January, urges AI 'speed limits' in law",
-      "summary": "In a new essay, CEO Dario Amodei said Anthropic is delaying pretraining of its next frontier model by at least six weeks to shore up model-weight security and alignment, shifting more than 100 technical staff to that work. He said no specific incident prompted the move. Amodei again proposed legislation barring training or deployment of models beyond certain capability thresholds without matching safeguards, plus a waiting period before frontier models are used to build their successors. Anthropic shares rose about 8% midday.",
+      "summary": "In a new essay, CEO Dario Amodei said Anthropic is delaying pretraining of its next frontier model by at least six weeks to shore up model-weight security and alignment, shifting more than 100 technical staff to that work. He said no specific incident prompted the move. Amodei again proposed legislation barring training or deployment of models beyond certain capability thresholds without matching safeguards, plus a waiting period before frontier models are used to build their successors. Anthropic shares closed up about 10%, back above $100 for the first time since the Nov. 19 IPO. Amodei also said the company plans to replace many outside software tools with in-house ones, which weighed on Salesforce, ServiceNow, Adobe and Workday.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
     },
     {
+      "tag": "Security",
+      "headline": "Cybersecurity stocks surge on AI encryption fears",
+      "summary": "Palo Alto Networks jumped about 11% and CrowdStrike and Okta about 7% each as investors bet that unproven claims about AI breaking common encryption would drive security spending. The move came as 21 leading cryptographers launched a Cryptography Incident Review Group to vet such rumors credibly before they spread panic.",
+      "source": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
+    },
+    {
       "tag": "Big Tech",
       "headline": "Tesla-SpaceX merger talks advance; Tesla gets an upgrade",
-      "summary": "Following a Wall Street Journal report that SpaceX and Tesla are nearing an all-stock deal, possibly by year-end, Tesla rose about 1.5-3% and SpaceX also gained. The exchange ratio and premium are unresolved; CLSA upgraded Tesla to Outperform with a $520 target, modeling a 35% premium for Tesla holders. A deal combining roughly $1.8 trillion SpaceX and $1.6 trillion Tesla would be the largest merger ever and likely draw EU and Chinese scrutiny.",
+      "summary": "Following a Wall Street Journal report that SpaceX and Tesla are nearing an all-stock deal, possibly by year-end, Tesla rose and SpaceX closed up nearly 5%. The exchange ratio and premium are unresolved; CLSA upgraded Tesla to Outperform with a $520 target, modeling a 35% premium for Tesla holders. A deal combining roughly $1.8 trillion SpaceX and $1.6 trillion Tesla would be the largest merger ever and likely draw EU and Chinese scrutiny.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html"
     },
@@ -33,10 +40,10 @@
     },
     {
       "tag": "Chips",
-      "headline": "Chip stocks lead an AI rebound, but Nvidia lags",
-      "summary": "The Philadelphia semiconductor index climbed about 3% Monday as AI-linked names extended last week's recovery, with hyperscalers like Alphabet, Amazon and Oracle up 1-5% and CoreWeave, Nebius, Sandisk and Dell also higher. Nvidia slipped and remains roughly 37% below its October record. The Nasdaq is still on track for a November loss of more than 4% amid worries about AI spending returns.",
-      "source": "Reuters via Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20261201/wall-st-rises-as-ai-rebound-continues-though-november-losses-loom"
+      "headline": "Chip and memory stocks lead AI rebound; Nvidia flat",
+      "summary": "Micron, Broadcom, Seagate, Western Digital and Sandisk led a chip rally Monday as AI-linked names extended last week's recovery, and Alphabet posted sharp gains after overtaking Anthropic in customer spending on the OpenRouter model marketplace. Nvidia ended roughly flat and remains well below its October record; Morgan Stanley swapped it for Broadcom as its top chip pick.",
+      "source": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
     },
     {
       "tag": "Chips",
@@ -51,79 +58,77 @@
       "summary": "SpaceX pushed back on a Washington Post report that Iran used Starlink early in the war to help attack US troops. The Pentagon disputed one element of the story but did not say whether Iran used the service. The dispute keeps attention on how dual-use satellite networks are policed in wartime.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
-    },
-    {
-      "tag": "Security",
-      "headline": "Top cryptographers form review group amid AI code-breaking rumors",
-      "summary": "Twenty-one prominent cryptographers launched the Cryptography Incident Review Group after rumors that AI labs have made breakthroughs against encryption. The group aims to assess such claims credibly before they spread panic.",
-      "source": "CyberScoop",
-      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
     }
   ],
   "markets": {
-    "asOf": "10:30 AM CT, Nov 30 (intraday)",
-    "summary": "Stocks are higher on the last trading day of November as chip and AI shares extend their rebound, though the S&P 500 and Nasdaq remain on track for monthly losses and traders fully price a Fed rate hike next week.",
+    "asOf": "market close, Nov 30",
+    "summary": "Stocks rose on the last trading day of November as AI, chip and cybersecurity shares rallied, but the S&P 500 and Nasdaq still logged monthly losses of about 3% and 4% with a Fed rate hike fully priced for Dec. 9.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,817",
+        "value": "50,824",
         "change": "+0.1%"
       },
       {
         "name": "S&P 500",
-        "value": "7,329",
-        "change": "+0.4%"
+        "value": "7,345",
+        "change": "+0.65%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,347",
-        "change": "+0.9%"
+        "value": "24,479",
+        "change": "+1.45%"
       },
       {
         "name": "10-yr yield",
-        "value": "4.97%",
-        "change": "+0.03"
+        "value": "4.92%",
+        "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$84.03",
-        "change": "+1.1%"
+        "value": "$82.73",
+        "change": "-0.4%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$58,537",
+        "change": "-1.5%"
       }
     ],
     "movers": [
       {
         "symbol": "SMMT",
         "name": "Summit Therapeutics",
-        "change": "+71%",
-        "note": "Lung cancer drug beat Keytruda head-to-head"
+        "change": "+80%",
+        "note": "Lung cancer drug beat Keytruda in Phase III trial"
       },
       {
-        "symbol": "LIND",
-        "name": "Lindblad Expeditions",
-        "change": "+25%",
-        "note": "$3.2B all-cash take-private by Advance"
+        "symbol": "PANW",
+        "name": "Palo Alto Networks",
+        "change": "+11%",
+        "note": "Cybersecurity rally on AI encryption chatter"
       },
       {
         "symbol": "ANT",
         "name": "Anthropic",
-        "change": "+8.5%",
-        "note": "Rebounds further above its $83 IPO price"
+        "change": "+10%",
+        "note": "Back above $100 after Amodei essay"
       },
       {
-        "symbol": "TSLA",
-        "name": "Tesla",
-        "change": "+1.5%",
-        "note": "SpaceX merger talks reportedly advancing"
+        "symbol": "MRVL",
+        "name": "Marvell",
+        "change": "+7%",
+        "note": "Gains ahead of earnings this week"
       },
       {
-        "symbol": "CADL",
-        "name": "Candel Therapeutics",
-        "change": "-53%",
-        "note": "FDA filing setback"
+        "symbol": "SPCX",
+        "name": "SpaceX",
+        "change": "+4.8%",
+        "note": "Tesla merger talks reportedly advancing"
       }
     ],
-    "source": "Reuters / Investrade",
-    "url": "https://www.koreatimes.co.kr/world/20261201/wall-st-rises-as-ai-rebound-continues-though-november-losses-loom"
+    "source": "Reuters via GV Wire / Vista Partners",
+    "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
   },
   "other": [
     {
@@ -142,15 +147,15 @@
     },
     {
       "tag": "World",
-      "headline": "Oil rises as OPEC+ fails to agree and Gulf attacks resume",
-      "summary": "OPEC+ ended its weekend meeting without a deal, and fresh attacks on tankers in the Strait of Hormuz and on Saudi energy sites revived supply worries. Even so, crude is headed for a roughly 20% drop in November, its first monthly loss in five months.",
+      "headline": "OPEC+ delays output decision as Gulf attacks resume",
+      "summary": "OPEC+ pushed its production decision out to June 2027 amid reports Iraq weighed pausing or leaving; Saudi Arabia's energy minister said the group is not breaking up. Fresh attacks on tankers near Hormuz and Saudi energy sites kept crude near $83, though it fell about 20% in November.",
       "source": "TipRanks",
       "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
     },
     {
       "tag": "Business",
       "headline": "Fed hike odds top 90% ahead of Friday's jobs report",
-      "summary": "Markets price a better-than-90% chance the Fed raises rates a quarter point at its Dec. 9 meeting. November payrolls, due Friday, are expected to show about 85,000 jobs added; a strong number would cement the hike.",
+      "summary": "Markets fully price a quarter-point Fed rate hike at the Dec. 9 meeting. November payrolls, due Friday, are expected to show roughly 80,000 jobs added. The dollar is headed for its strongest month since mid-2025.",
       "source": "Oninvest",
       "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
     },
@@ -162,11 +167,11 @@
       "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
     },
     {
-      "tag": "World",
-      "headline": "UK benefits agency hit by cyberattack",
-      "summary": "Britain's Department for Work and Pensions confirmed a cyberattack affecting benefits and pension services; officials say there is no evidence personal data was compromised.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+      "tag": "Business",
+      "headline": "Netflix launches new film label run by Abdy and De Luca",
+      "summary": "Netflix hired former Warner Bros. film chiefs Pam Abdy and Mike De Luca to lead a new film label; the stock rose about 1% but is still down about a third this year.",
+      "source": "Vista Partners",
+      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     }
   ]
 }
