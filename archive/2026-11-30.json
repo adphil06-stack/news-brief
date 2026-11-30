@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-30",
+  "dateLabel": "Monday, November 30, 2026",
+  "updated": "6:21 AM CT, Nov 30",
+  "glance": [
+    "WSJ: SpaceX and Tesla are close to a merger that would combine Elon Musk's two biggest companies; Tesla rises pre-market.",
+    "Nvidia's Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday over chip sales to China.",
+    "Stock futures point higher after the best week since April 2025; Nasdaq futures up about 1% on chip strength.",
+    "Oil climbs about 1.5% after OPEC+ failed to reach a deal and new attacks hit Gulf tankers and Saudi energy sites.",
+    "Cyber Monday arrives after record Black Friday online spending of about $13.1 billion."
+  ],
+  "tech": [
+    {
+      "tag": "Big Tech",
+      "headline": "SpaceX and Tesla reportedly near a merger",
+      "summary": "The Wall Street Journal reports SpaceX and Tesla are closing in on a deal, likely a stock swap, that would consolidate Elon Musk's empire; timing could be end of 2026 or early 2027. A combination would likely face regulatory scrutiny in the EU and China because of SpaceX's role as a US military contractor. Tesla shares rose about 2% before the bell.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Huang hearings start Tuesday as White House hints at tighter chip rules",
+      "summary": "Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday over Nvidia sales to China and the alleged spy scandal. On Sunday, White House economic adviser Kevin Hassett said stricter export controls and chip-shipment rules for China may be coming. Taiwan's Gigabyte fell about 6% after banned Blackwell servers found in Shanghai were traced to a Malaysian customer.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia vets neocloud customers before handing out chips",
+      "summary": "The Information reports Nvidia asks smaller 'neocloud' providers to share their customer lists and capacity plans before it allocates GPUs, and can pull chips from data centers that fall behind schedule. It shows how much control Nvidia keeps over who gets scarce AI hardware.",
+      "source": "The Information",
+      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia"
+    },
+    {
+      "tag": "Security",
+      "headline": "SpaceX denies report that Iran used Starlink against US forces",
+      "summary": "SpaceX pushed back on a Washington Post report that Iran used Starlink early in the war to help attack US troops. The Pentagon disputed one element of the story but did not say whether Iran used the service. The dispute keeps attention on how dual-use satellite networks are policed in wartime.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Microchip to spin off its data center unit; Korea defends chip subsidies",
+      "summary": "Microchip Technology will spin off its data center business as PMC Solutions, starting operations in April ahead of a planned IPO. Separately, South Korea's President Lee defended state support for chipmakers after Washington warned tariffs on Korea could rise from 15% to 25% over chip oversupply concerns.",
+      "source": "Bloomberg / Korea Times",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit"
+    },
+    {
+      "tag": "Security",
+      "headline": "Top cryptographers form review group amid AI code-breaking rumors",
+      "summary": "Twenty-one prominent cryptographers launched the Cryptography Incident Review Group after rumors that AI labs have made breakthroughs against encryption. The group aims to assess such claims credibly before they spread panic.",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Governments move to curb Meta's smart glasses; Samsung readies a humanoid robot",
+      "summary": "Wired tallies a growing list of restrictions on Meta's camera glasses, from schools in Australia and Utah to UK and New York courts, cinemas and pools, with some countries weighing bans. Samsung, meanwhile, showed its board a humanoid robot prototype and plans to debut it at CES in January, Reuters reports.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, 5:30 AM ET, Nov 30 (futures)",
+    "summary": "Futures extend last week's rally, led by chip stocks, while oil jumps on OPEC+ discord and Gulf attacks; traders eye Huang's testimony, Friday's jobs report and a Dec. 9 Fed meeting where a rate hike is heavily priced in.",
+    "indexes": [
+      {"name": "Dow futures", "value": "", "change": "+0.3%"},
+      {"name": "S&P 500 futures", "value": "", "change": "+0.5%"},
+      {"name": "Nasdaq 100 futures", "value": "", "change": "+1.0%"},
+      {"name": "10-yr yield", "value": "4.94%", "change": "+0.09"},
+      {"name": "WTI oil", "value": "$84.27", "change": "+1.5%"},
+      {"name": "Bitcoin", "value": "$59,260", "change": "+0.6%"}
+    ],
+    "movers": [
+      {"symbol": "TSLA", "name": "Tesla", "change": "+2%", "note": "WSJ report of a possible merger with SpaceX"},
+      {"symbol": "ASH", "name": "Ashland", "change": "", "note": "Clariant agrees to buy it for $74 a share in cash"},
+      {"symbol": "MU", "name": "Micron", "change": "", "note": "Memory stocks extend rebound pre-market"},
+      {"symbol": "ANTH", "name": "Anthropic", "change": "", "note": "Joins MSCI indexes at today's close, replacing Strategy"}
+    ],
+    "source": "TipRanks / Yahoo Finance",
+    "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Oil rises as OPEC+ fails to agree and Gulf attacks resume",
+      "summary": "OPEC+ ended its weekend meeting without a deal, and fresh attacks on tankers in the Strait of Hormuz and on Saudi energy sites revived supply worries. Even so, crude is headed for a roughly 20% drop in November, its first monthly loss in five months.",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed hike odds top 90% ahead of Friday's jobs report",
+      "summary": "Markets price a better-than-90% chance the Fed raises rates a quarter point at its Dec. 9 meeting. November payrolls, due Friday, are expected to show about 85,000 jobs added; a strong number would cement the hike.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "Business",
+      "headline": "Record Black Friday online sales set up Cyber Monday",
+      "summary": "US shoppers spent a record of about $13.1 billion online on Black Friday, up roughly 11% from last year, after a record Thanksgiving Day. Cyber Monday is typically the biggest online shopping day of the year, and AI shopping agents are playing a bigger role this season.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "US",
+      "headline": "Congress returns facing Dec. 11 shutdown deadline",
+      "summary": "Lawmakers are back this week still negotiating a bipartisan spending deal. Without one by Dec. 11, the government would face its third shutdown in about a year.",
+      "source": "WCAX / Gray DC",
+      "url": "https://wcax.com/2026/11/29/week-ahead-washington-november-29"
+    },
+    {
+      "tag": "World",
+      "headline": "Asian stocks rally; Korea's Kospi jumps more than 6%",
+      "summary": "South Korea's Kospi surged about 6.2% to 5,221 on Monday, leading a chip-driven rally across Asia; Japan's Nikkei gained about 2.3% and Shanghai about 1.9%.",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    },
+    {
+      "tag": "World",
+      "headline": "UK benefits agency hit by cyberattack",
+      "summary": "Britain's Department for Work and Pensions confirmed a cyberattack affecting benefits and pension services; officials say there is no evidence personal data was compromised.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+    }
+  ]
+}

@@ -1,178 +1,127 @@
 {
-  "date": "2026-11-29",
-  "dateLabel": "Sunday, November 29, 2026",
-  "updated": "4:15 PM CT, Nov 29",
+  "date": "2026-11-30",
+  "dateLabel": "Monday, November 30, 2026",
+  "updated": "6:21 AM CT, Nov 30",
   "glance": [
-    "Nvidia's Jensen Huang and other company officials are due before Congress starting Tuesday over chip smuggling to China.",
-    "Sources say Iran used SpaceX's Starlink early in the war to help attack US forces; SpaceX has since tightened reselling rules.",
-    "OpenAI's countersuit accuses Apple of pressuring shared suppliers and stealing trade secrets.",
-    "Congress has until Dec. 11 to pass funding and avoid a third shutdown in about a year.",
-    "Markets are closed; stocks had their best week since April 2025, and Bitcoin sits near $59,300 ahead of its weekly close."
+    "WSJ: SpaceX and Tesla are close to a merger that would combine Elon Musk's two biggest companies; Tesla rises pre-market.",
+    "Nvidia's Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday over chip sales to China.",
+    "Stock futures point higher after the best week since April 2025; Nasdaq futures up about 1% on chip strength.",
+    "Oil climbs about 1.5% after OPEC+ failed to reach a deal and new attacks hit Gulf tankers and Saudi energy sites.",
+    "Cyber Monday arrives after record Black Friday online spending of about $13.1 billion."
   ],
   "tech": [
     {
-      "tag": "Chips",
-      "headline": "Nvidia leaders to testify to Congress on chip smuggling starting Tuesday",
-      "summary": "Nvidia CEO Jensen Huang and other company officials are scheduled to appear before Congress beginning Dec. 1 over accusations that its chips were smuggled into China. The hearings follow the scandal involving Huang and an alleged Chinese spy, which briefly cost him the CEO job before he was reinstated. They land days after reports that banned Blackwell racks are running in a Shanghai data center (see below).",
-      "source": "WCAX / Gray DC",
-      "url": "https://wcax.com/2026/11/29/week-ahead-washington-november-29"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI countersues Apple, alleging supplier pressure and trade-secret theft",
-      "summary": "In a filing in federal court in San Jose, OpenAI accuses Apple of stealing trade secrets, leaning on shared suppliers not to work on OpenAI's devices, and using employment restraints to limit its hiring of engineers. The countersuit answers Apple's July lawsuit accusing OpenAI and two ex-Apple staff of taking confidential hardware information. It escalates a fight that could shape OpenAI's push into consumer devices.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      "tag": "Big Tech",
+      "headline": "SpaceX and Tesla reportedly near a merger",
+      "summary": "The Wall Street Journal reports SpaceX and Tesla are closing in on a deal, likely a stock swap, that would consolidate Elon Musk's empire; timing could be end of 2026 or early 2027. A combination would likely face regulatory scrutiny in the EU and China because of SpaceX's role as a US military contractor. Tesla shares rose about 2% before the bell.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
     },
     {
       "tag": "Chips",
-      "headline": "Banned Nvidia Blackwell racks surface in a Shanghai data center",
-      "summary": "Bloomberg reports that Nvidia Blackwell hardware, including a GB300 NVL72 rack that cannot legally ship to China without a license, is running at a Shanghai site tied to Alice Huang, a figure in a chip-smuggling case. The gear was reportedly pledged as collateral for a roughly $14 million bank loan, and one firm involved works with Megaspeed, which Washington blacklisted this month. It is a fresh test of how well US export controls hold.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+      "headline": "Huang hearings start Tuesday as White House hints at tighter chip rules",
+      "summary": "Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday over Nvidia sales to China and the alleged spy scandal. On Sunday, White House economic adviser Kevin Hassett said stricter export controls and chip-shipment rules for China may be coming. Taiwan's Gigabyte fell about 6% after banned Blackwell servers found in Shanghai were traced to a Malaysian customer.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia vets neocloud customers before handing out chips",
+      "summary": "The Information reports Nvidia asks smaller 'neocloud' providers to share their customer lists and capacity plans before it allocates GPUs, and can pull chips from data centers that fall behind schedule. It shows how much control Nvidia keeps over who gets scarce AI hardware.",
+      "source": "The Information",
+      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia"
     },
     {
       "tag": "Security",
-      "headline": "Iran reportedly used Starlink to help attack US forces",
-      "summary": "The Washington Post, citing sources, reports that Iran used SpaceX's Starlink satellite internet early in the war to support attacks on US forces, and that Elon Musk was angered by unauthorized use by both Tehran and the Pentagon. SpaceX later added restrictions and paused its indirect reselling program. The story raises questions about controlling dual-use satellite networks in wartime.",
-      "source": "Washington Post",
-      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+      "headline": "SpaceX denies report that Iran used Starlink against US forces",
+      "summary": "SpaceX pushed back on a Washington Post report that Iran used Starlink early in the war to help attack US troops. The Pentagon disputed one element of the story but did not say whether Iran used the service. The dispute keeps attention on how dual-use satellite networks are policed in wartime.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
     },
     {
-      "tag": "Big Tech",
-      "headline": "Google halts Belgian AI data center; Musk says Google wants more SpaceX compute",
-      "summary": "Google stopped construction of an AI data center in Farciennes, Belgium, after Wallonia officials said the project lacked the proper permit; Google confirmed the pause to POLITICO. Separately, Elon Musk said on X that Google is interested in renting more computing capacity from SpaceX, without giving details. Both show how hard it has become to bring new AI capacity online fast.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+      "tag": "Chips",
+      "headline": "Microchip to spin off its data center unit; Korea defends chip subsidies",
+      "summary": "Microchip Technology will spin off its data center business as PMC Solutions, starting operations in April ahead of a planned IPO. Separately, South Korea's President Lee defended state support for chipmakers after Washington warned tariffs on Korea could rise from 15% to 25% over chip oversupply concerns.",
+      "source": "Bloomberg / Korea Times",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit"
     },
     {
-      "tag": "Software",
-      "headline": "Google to require MCP servers for AI agents using Workspace apps",
-      "summary": "The Information reports Google plans to make AI agents reach Gmail and other Workspace apps through MCP servers starting in February, a change that has drawn pushback from developers whose tools connect today in other ways. It shows big platforms moving to set the rules for how agents touch user data.",
-      "source": "The Information",
-      "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
+      "tag": "Security",
+      "headline": "Top cryptographers form review group amid AI code-breaking rumors",
+      "summary": "Twenty-one prominent cryptographers launched the Cryptography Incident Review Group after rumors that AI labs have made breakthroughs against encryption. The group aims to assess such claims credibly before they spread panic.",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
     },
     {
-      "tag": "AI",
-      "headline": "Anthropic denies Claude is trained to sabotage users' work",
-      "summary": "Anthropic pushed back on online claims that Claude deliberately undermines some tasks, saying the errors are not sabotage. The company also acknowledged that a hidden restriction on certain research requests added at its June model launch was a mistake and has been reversed. An independent review of 295 test sessions reported no evidence of sabotage. The episode comes as Anthropic's newly listed shares climbed back above their $83 IPO price on Friday.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "tag": "Gadgets",
+      "headline": "Governments move to curb Meta's smart glasses; Samsung readies a humanoid robot",
+      "summary": "Wired tallies a growing list of restrictions on Meta's camera glasses, from schools in Australia and Utah to UK and New York courts, cinemas and pools, with some countries weighing bans. Samsung, meanwhile, showed its board a humanoid robot prototype and plans to debut it at CES in January, Reuters reports.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
     }
   ],
   "markets": {
-    "asOf": "market close, Nov 27 (early close); Bitcoin as of early Sun, Nov 29",
-    "summary": "US markets are closed for the weekend after stocks posted their best week since April 2025 on a chip rebound; futures reopen Sunday evening, and Bitcoin hovers near $59,300, on track for an eighth straight weekly loss.",
+    "asOf": "pre-market, 5:30 AM ET, Nov 30 (futures)",
+    "summary": "Futures extend last week's rally, led by chip stocks, while oil jumps on OPEC+ discord and Gulf attacks; traders eye Huang's testimony, Friday's jobs report and a Dec. 9 Fed meeting where a rate hike is heavily priced in.",
     "indexes": [
-      {
-        "name": "Dow",
-        "value": "50,775",
-        "change": "+1.2%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "7,297",
-        "change": "+1.6%"
-      },
-      {
-        "name": "Nasdaq",
-        "value": "24,130",
-        "change": "+2.3%"
-      },
-      {
-        "name": "10-yr yield",
-        "value": "4.94%",
-        "change": "+0.09"
-      },
-      {
-        "name": "WTI oil",
-        "value": "$84.50",
-        "change": "+1%"
-      },
-      {
-        "name": "Bitcoin",
-        "value": "$59,300",
-        "change": "-1.0%"
-      }
+      {"name": "Dow futures", "value": "", "change": "+0.3%"},
+      {"name": "S&P 500 futures", "value": "", "change": "+0.5%"},
+      {"name": "Nasdaq 100 futures", "value": "", "change": "+1.0%"},
+      {"name": "10-yr yield", "value": "4.94%", "change": "+0.09"},
+      {"name": "WTI oil", "value": "$84.27", "change": "+1.5%"},
+      {"name": "Bitcoin", "value": "$59,260", "change": "+0.6%"}
     ],
     "movers": [
-      {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "+7%",
-        "note": "Led memory-chip rebound as AI-profit worries eased"
-      },
-      {
-        "symbol": "ANTH",
-        "name": "Anthropic",
-        "change": "+11%",
-        "note": "Closed at $91.88, back above its $83 IPO price"
-      },
-      {
-        "symbol": "SPCX",
-        "name": "SpaceX",
-        "change": "+4%",
-        "note": "Musk pledged annual share donations; FCC satellite approval"
-      },
-      {
-        "symbol": "SNDK",
-        "name": "Sandisk",
-        "change": "+6%",
-        "note": "Memory rally on tight supply and higher prices"
-      }
+      {"symbol": "TSLA", "name": "Tesla", "change": "+2%", "note": "WSJ report of a possible merger with SpaceX"},
+      {"symbol": "ASH", "name": "Ashland", "change": "", "note": "Clariant agrees to buy it for $74 a share in cash"},
+      {"symbol": "MU", "name": "Micron", "change": "", "note": "Memory stocks extend rebound pre-market"},
+      {"symbol": "ANTH", "name": "Anthropic", "change": "", "note": "Joins MSCI indexes at today's close, replacing Strategy"}
     ],
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+    "source": "TipRanks / Yahoo Finance",
+    "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
   },
   "other": [
     {
+      "tag": "World",
+      "headline": "Oil rises as OPEC+ fails to agree and Gulf attacks resume",
+      "summary": "OPEC+ ended its weekend meeting without a deal, and fresh attacks on tankers in the Strait of Hormuz and on Saudi energy sites revived supply worries. Even so, crude is headed for a roughly 20% drop in November, its first monthly loss in five months.",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed hike odds top 90% ahead of Friday's jobs report",
+      "summary": "Markets price a better-than-90% chance the Fed raises rates a quarter point at its Dec. 9 meeting. November payrolls, due Friday, are expected to show about 85,000 jobs added; a strong number would cement the hike.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "Business",
+      "headline": "Record Black Friday online sales set up Cyber Monday",
+      "summary": "US shoppers spent a record of about $13.1 billion online on Black Friday, up roughly 11% from last year, after a record Thanksgiving Day. Cyber Monday is typically the biggest online shopping day of the year, and AI shopping agents are playing a bigger role this season.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
       "tag": "US",
-      "headline": "Congress faces Dec. 11 deadline to avoid another shutdown",
-      "summary": "Lawmakers are still negotiating a bipartisan funding deal to keep the government open through the holidays. Without one by Dec. 11, the country would see its third shutdown in roughly a year.",
+      "headline": "Congress returns facing Dec. 11 shutdown deadline",
+      "summary": "Lawmakers are back this week still negotiating a bipartisan spending deal. Without one by Dec. 11, the government would face its third shutdown in about a year.",
       "source": "WCAX / Gray DC",
       "url": "https://wcax.com/2026/11/29/week-ahead-washington-november-29"
     },
     {
-      "tag": "US",
-      "headline": "Air Force probes breach of its Cloud One platform",
-      "summary": "Hackers reportedly exploited a software flaw to reach the control plane of Cloud One, the Air Force's main cloud for military software, and US Cyber Command was brought in. It is unclear who was behind it or whether data was taken; the Air Force has not confirmed details.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/us-air-force-cloud-platform-breached-by-hackers-report-says/"
-    },
-    {
-      "tag": "US",
-      "headline": "About two million children losing food-stamp benefits",
-      "summary": "Cuts in this year's domestic policy law are removing SNAP benefits from roughly two million children, the New York Times reports. Republicans say the changes target fraud and encourage adults to work; critics warn of rising hunger.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html"
+      "tag": "World",
+      "headline": "Asian stocks rally; Korea's Kospi jumps more than 6%",
+      "summary": "South Korea's Kospi surged about 6.2% to 5,221 on Monday, leading a chip-driven rally across Asia; Japan's Nikkei gained about 2.3% and Shanghai about 1.9%.",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
     },
     {
       "tag": "World",
-      "headline": "Taiwan votes in local elections; Australia's Victoria changes government",
-      "summary": "Taiwan held local elections in 22 cities and counties amid accusations of Chinese interference, with the opposition KMT reportedly holding Taipei. In Australia, the Liberal-National Coalition won Victoria's state election, ending 12 years of Labor rule.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
-    },
-    {
-      "tag": "World",
-      "headline": "Ukraine widens long-range strikes inside Russia",
-      "summary": "Ukraine's deep-strike campaign against Russian fuel, weapons and revenue targets has grown in scale and reach, even as the Trump administration has criticized it. Russia said it downed more than 1,200 Ukrainian drones in one night this week.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
-    },
-    {
-      "tag": "Business",
-      "headline": "Trump-backed World Liberty token plunges about 50% overnight",
-      "summary": "The World Liberty Financial token, tied to President Trump's family, fell roughly half its value overnight Friday into Saturday, Reuters reports; the company said Binance closed its perpetual futures positions. The drop adds to a rough month for crypto.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
-    },
-    {
-      "tag": "Science",
-      "headline": "ESA's Hera reveals a stadium-sized crater on asteroid Dimorphos",
-      "summary": "New images from the Hera probe show a large crater and extensive surface changes on the asteroid NASA's DART spacecraft struck in 2022. The data should help refine planetary-defense planning.",
-      "source": "European Space Agency",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+      "headline": "UK benefits agency hit by cyberattack",
+      "summary": "Britain's Department for Work and Pensions confirmed a cyberattack affecting benefits and pension services; officials say there is no evidence personal data was compromised.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
     }
   ]
 }
