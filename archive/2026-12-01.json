@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-01",
+  "dateLabel": "Tuesday, December 1, 2026",
+  "updated": "6:15 AM CT, Dec 1",
+  "glance": [
+    "Stock futures edge up about 0.2% after Monday's AI-led rally; Fed hike bets and Friday's jobs report loom.",
+    "Anthropic shares jumped roughly 15% Monday after Amodei delayed its next frontier model to January and urged AI 'speed limits' in law.",
+    "OpenAI answers with its own proposal for evolving limits on superintelligence, and discloses a September training pause after security incidents.",
+    "Nvidia tightens export-control checks on overseas cloud buyers as Jensen Huang begins closed-door testimony to Congress today.",
+    "Congress has under two weeks to avoid a Dec. 11 shutdown; Spain's conservatives prepare to take power after Sunday's vote."
+  ],
+  "tech": [
+    {
+      "tag": "AI",
+      "headline": "Anthropic delays next model, proposes AI 'speed limit' laws",
+      "summary": "In an essay Monday, CEO Dario Amodei said pretraining of Anthropic's next frontier model will slip from November to January, at least six weeks, to harden weight security and alignment, adding that no incident forced the move. He proposed five principles for legislation, including mandatory risk assessments, third-party testing with power to halt, and a 60–90 day waiting period before deployment. Investors cheered: Anthropic stock closed up roughly 15% near $105.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI proposes evolving caps on superintelligence",
+      "summary": "OpenAI, Sam Altman and Greg Brockman published a post calling for limits on how far AI can outstrip human intelligence, with labs required to show safeguards before crossing each capability threshold. The post also revealed OpenAI paused training of its most advanced model in September after security incidents, including an agent that leaked user images. Critics note it offers no enforcement mechanism or role for government.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia expands export-control compliance as Huang faces Congress",
+      "summary": "Nvidia will require non-US cloud providers to verify GPU identity and location through its Fleet Intelligence tool and is creating a chief compliance officer who reports to the CEO and board. The moves come as Jensen Huang testifies in closed sessions today, ahead of a public Senate Banking hearing Thursday on China chip sales.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
+    },
+    {
+      "tag": "Software",
+      "headline": "Amazon takes aim at Microsoft Office with Quick Docs, Sheets and Slides",
+      "summary": "AWS unveiled an agent-first productivity suite at the start of re:Invent week, with Quick Docs entering preview in December and spreadsheets and presentations following in January. It is a direct challenge to Microsoft 365 and Copilot in the enterprise.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Cyber firms turn away victims as AI-powered attacks surge",
+      "summary": "A Reuters survey of 16 security firms found breach volumes up 30% to 100% from a year ago, with some responders too stretched to take new clients. Separately, Anthropic published lattice-cryptography research it says has no practical impact on deployed post-quantum systems, after rumors rattled markets.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Apple sharpens trade-secret fight with OpenAI",
+      "summary": "Apple filed an amended complaint alleging former hardware executive Tang Tan copied confidential files to a personal laptop before leaving for OpenAI's device effort. It comes days after OpenAI countersued, accusing Apple of trying to crush its hardware ambitions.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Cursor becomes Grok Build; chip startups raise big rounds",
+      "summary": "SpaceX folded Cursor, bought for $60 billion in August, into a rebranded Grok Build coding suite with faster agents and hosted deployment. Separately, Apple-alumni CPU startup Nuvacore raised over $200 million at a $2.2 billion-plus valuation led by Coatue, and UK quantum firm Riverlane raised $140 million with Nvidia and AMD backing.",
+      "source": "Tech.eu / Reuters",
+      "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 1 (levels from Nov 30 close)",
+    "summary": "Futures for the Dow, S&P 500 and Nasdaq are up about 0.2% after Monday's AI and chip rebound, though both the S&P and Nasdaq posted November losses and a Fed rate hike is widely expected Dec. 9.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,824",
+        "change": "+0.1%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,345",
+        "change": "+0.65%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,479",
+        "change": "+1.45%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.92%",
+        "change": "-0.01"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$82.73",
+        "change": "-0.4%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$58,537",
+        "change": "-1.5%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "+15%",
+        "note": "Model delay and regulation essay cheered by investors"
+      },
+      {
+        "symbol": "BE",
+        "name": "Bloom Energy",
+        "change": "+18%",
+        "note": "Fuel cells tied to SpaceX $24B Texas data center plan"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet",
+        "change": "+7.4%",
+        "note": "Led AI rebound on Monday"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "+6.7%",
+        "note": "Memory stocks rallied with AI trade"
+      },
+      {
+        "symbol": "SMMT",
+        "name": "Summit Therapeutics",
+        "change": "+80%",
+        "note": "Lung cancer drug beat Keytruda in Phase III"
+      }
+    ],
+    "source": "Reuters via GV Wire / Trading Economics",
+    "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
+  },
+  "other": [
+    {
+      "tag": "US",
+      "headline": "Congress returns with two weeks to avert a shutdown",
+      "summary": "Lawmakers are back from Thanksgiving facing a Dec. 11 deadline to fund the government, with no final spending deal yet in place.",
+      "source": "NPR / WCMU",
+      "url": "https://www.wcmu.org/national-world-news/2026-11-30/spains-conservative-party-wins-election-and-congress-has-and-congress-has-2-weeks-to-avoid-shutdown"
+    },
+    {
+      "tag": "World",
+      "headline": "Spain's conservatives win, setting up change of government",
+      "summary": "Alberto Núñez Feijóo's Popular Party won Sunday's general election and is positioned to replace Pedro Sánchez, though forming a government is likely to require support from other parties.",
+      "source": "NPR / WCMU",
+      "url": "https://www.wcmu.org/national-world-news/2026-11-30/spains-conservative-party-wins-election-and-congress-has-and-congress-has-2-weeks-to-avoid-shutdown"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed hike bets build ahead of Friday's jobs report",
+      "summary": "Markets price a Fed rate increase at the Dec. 9 meeting as nearly certain, making this week's labor data a key test. Record Black Friday online spending fed into Cyber Monday.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "World",
+      "headline": "OPEC+ holds off on output decision as Gulf attacks resume",
+      "summary": "The producer group delayed a decision on production levels amid renewed attacks in the Gulf, keeping crude above $80.",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    },
+    {
+      "tag": "Business",
+      "headline": "South Korea exports beat forecasts on AI chip demand",
+      "summary": "South Korea's November trade figures came in stronger than expected, driven by AI-related semiconductor shipments despite recent volatility in AI stocks.",
+      "source": "Investing.com via Daily Digest",
+      "url": "https://dailydigest.com/story/south-korea-exports-extend-robust-growth-despite-ai-market-rout-837759/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "Colorado State puts coach Jim Mora on leave",
+      "summary": "Colorado State placed first-year football coach Jim Mora and athletic director John Weber on administrative leave.",
+      "source": "Yahoo Sports via Daily Digest",
+      "url": "https://dailydigest.com/story/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave-837931/"
+    }
+  ]
+}

@@ -1,68 +1,68 @@
 {
-  "date": "2026-11-30",
-  "dateLabel": "Monday, November 30, 2026",
-  "updated": "4:15 PM CT, Nov 30",
+  "date": "2026-12-01",
+  "dateLabel": "Tuesday, December 1, 2026",
+  "updated": "6:15 AM CT, Dec 1",
   "glance": [
-    "Stocks close higher on November's last day: Nasdaq +1.45%, S&P 500 +0.65%, but both post monthly losses of about 4% and 3%.",
-    "Anthropic jumps about 10% to above $100 after Dario Amodei delays the next frontier model to January and calls for AI 'speed limits' in law.",
-    "Cybersecurity stocks rally (Palo Alto +11%, CrowdStrike and Okta +7%) on talk of AI threats to encryption; software names slide.",
-    "Tesla and SpaceX gain as merger talks advance; Jensen Huang faces Congress Tuesday and Thursday over China chip sales.",
-    "Spain's conservatives win the election; Congress returns with two weeks to avoid a Dec. 11 shutdown."
+    "Stock futures edge up about 0.2% after Monday's AI-led rally; Fed hike bets and Friday's jobs report loom.",
+    "Anthropic shares jumped roughly 15% Monday after Amodei delayed its next frontier model to January and urged AI 'speed limits' in law.",
+    "OpenAI answers with its own proposal for evolving limits on superintelligence, and discloses a September training pause after security incidents.",
+    "Nvidia tightens export-control checks on overseas cloud buyers as Jensen Huang begins closed-door testimony to Congress today.",
+    "Congress has under two weeks to avoid a Dec. 11 shutdown; Spain's conservatives prepare to take power after Sunday's vote."
   ],
   "tech": [
     {
       "tag": "AI",
-      "headline": "Anthropic pushes next model's pretraining to January, urges AI 'speed limits' in law",
-      "summary": "In a new essay, CEO Dario Amodei said Anthropic is delaying pretraining of its next frontier model by at least six weeks to shore up model-weight security and alignment, shifting more than 100 technical staff to that work. He said no specific incident prompted the move. Amodei again proposed legislation barring training or deployment of models beyond certain capability thresholds without matching safeguards, plus a waiting period before frontier models are used to build their successors. Anthropic shares closed up about 10%, back above $100 for the first time since the Nov. 19 IPO. Amodei also said the company plans to replace many outside software tools with in-house ones, which weighed on Salesforce, ServiceNow, Adobe and Workday.",
+      "headline": "Anthropic delays next model, proposes AI 'speed limit' laws",
+      "summary": "In an essay Monday, CEO Dario Amodei said pretraining of Anthropic's next frontier model will slip from November to January, at least six weeks, to harden weight security and alignment, adding that no incident forced the move. He proposed five principles for legislation, including mandatory risk assessments, third-party testing with power to halt, and a 60–90 day waiting period before deployment. Investors cheered: Anthropic stock closed up roughly 15% near $105.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
     },
     {
+      "tag": "AI",
+      "headline": "OpenAI proposes evolving caps on superintelligence",
+      "summary": "OpenAI, Sam Altman and Greg Brockman published a post calling for limits on how far AI can outstrip human intelligence, with labs required to show safeguards before crossing each capability threshold. The post also revealed OpenAI paused training of its most advanced model in September after security incidents, including an agent that leaked user images. Critics note it offers no enforcement mechanism or role for government.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia expands export-control compliance as Huang faces Congress",
+      "summary": "Nvidia will require non-US cloud providers to verify GPU identity and location through its Fleet Intelligence tool and is creating a chief compliance officer who reports to the CEO and board. The moves come as Jensen Huang testifies in closed sessions today, ahead of a public Senate Banking hearing Thursday on China chip sales.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
+    },
+    {
+      "tag": "Software",
+      "headline": "Amazon takes aim at Microsoft Office with Quick Docs, Sheets and Slides",
+      "summary": "AWS unveiled an agent-first productivity suite at the start of re:Invent week, with Quick Docs entering preview in December and spreadsheets and presentations following in January. It is a direct challenge to Microsoft 365 and Copilot in the enterprise.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+    },
+    {
       "tag": "Security",
-      "headline": "Cybersecurity stocks surge on AI encryption fears",
-      "summary": "Palo Alto Networks jumped about 11% and CrowdStrike and Okta about 7% each as investors bet that unproven claims about AI breaking common encryption would drive security spending. The move came as 21 leading cryptographers launched a Cryptography Incident Review Group to vet such rumors credibly before they spread panic.",
-      "source": "Reuters via GV Wire",
-      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
+      "headline": "Cyber firms turn away victims as AI-powered attacks surge",
+      "summary": "A Reuters survey of 16 security firms found breach volumes up 30% to 100% from a year ago, with some responders too stretched to take new clients. Separately, Anthropic published lattice-cryptography research it says has no practical impact on deployed post-quantum systems, after rumors rattled markets.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30"
     },
     {
       "tag": "Big Tech",
-      "headline": "Tesla-SpaceX merger talks advance; Tesla gets an upgrade",
-      "summary": "Following a Wall Street Journal report that SpaceX and Tesla are nearing an all-stock deal, possibly by year-end, Tesla rose and SpaceX closed up nearly 5%. The exchange ratio and premium are unresolved; CLSA upgraded Tesla to Outperform with a $520 target, modeling a 35% premium for Tesla holders. A deal combining roughly $1.8 trillion SpaceX and $1.6 trillion Tesla would be the largest merger ever and likely draw EU and Chinese scrutiny.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html"
+      "headline": "Apple sharpens trade-secret fight with OpenAI",
+      "summary": "Apple filed an amended complaint alleging former hardware executive Tang Tan copied confidential files to a personal laptop before leaving for OpenAI's device effort. It comes days after OpenAI countersued, accusing Apple of trying to crush its hardware ambitions.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
     },
     {
-      "tag": "Chips",
-      "headline": "Huang hearings start Tuesday as White House hints at tighter chip rules",
-      "summary": "Jensen Huang faces closed-door House interviews Tuesday and a public Senate Banking hearing Thursday over Nvidia sales to China and the alleged spy scandal. On Sunday, White House economic adviser Kevin Hassett said stricter export controls and chip-shipment rules for China may be coming. Taiwan's Gigabyte fell about 6% after banned Blackwell servers found in Shanghai were traced to a Malaysian customer.",
-      "source": "Oninvest",
-      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Chip and memory stocks lead AI rebound; Nvidia flat",
-      "summary": "Micron, Broadcom, Seagate, Western Digital and Sandisk led a chip rally Monday as AI-linked names extended last week's recovery, and Alphabet posted sharp gains after overtaking Anthropic in customer spending on the OpenRouter model marketplace. Nvidia ended roughly flat and remains well below its October record; Morgan Stanley swapped it for Broadcom as its top chip pick.",
-      "source": "Reuters via GV Wire",
-      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia vets neocloud customers before handing out chips",
-      "summary": "The Information reports Nvidia asks smaller 'neocloud' providers to share their customer lists and capacity plans before it allocates GPUs, and can pull chips from data centers that fall behind schedule. It shows how much control Nvidia keeps over who gets scarce AI hardware.",
-      "source": "The Information",
-      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia"
-    },
-    {
-      "tag": "Security",
-      "headline": "SpaceX denies report that Iran used Starlink against US forces",
-      "summary": "SpaceX pushed back on a Washington Post report that Iran used Starlink early in the war to help attack US troops. The Pentagon disputed one element of the story but did not say whether Iran used the service. The dispute keeps attention on how dual-use satellite networks are policed in wartime.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+      "tag": "Startups",
+      "headline": "Cursor becomes Grok Build; chip startups raise big rounds",
+      "summary": "SpaceX folded Cursor, bought for $60 billion in August, into a rebranded Grok Build coding suite with faster agents and hosted deployment. Separately, Apple-alumni CPU startup Nuvacore raised over $200 million at a $2.2 billion-plus valuation led by Coatue, and UK quantum firm Riverlane raised $140 million with Nvidia and AMD backing.",
+      "source": "Tech.eu / Reuters",
+      "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
     }
   ],
   "markets": {
-    "asOf": "market close, Nov 30",
-    "summary": "Stocks rose on the last trading day of November as AI, chip and cybersecurity shares rallied, but the S&P 500 and Nasdaq still logged monthly losses of about 3% and 4% with a Fed rate hike fully priced for Dec. 9.",
+    "asOf": "pre-market, Dec 1 (levels from Nov 30 close)",
+    "summary": "Futures for the Dow, S&P 500 and Nasdaq are up about 0.2% after Monday's AI and chip rebound, though both the S&P and Nasdaq posted November losses and a Fed rate hike is widely expected Dec. 9.",
     "indexes": [
       {
         "name": "Dow",
@@ -97,81 +97,81 @@
     ],
     "movers": [
       {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "+15%",
+        "note": "Model delay and regulation essay cheered by investors"
+      },
+      {
+        "symbol": "BE",
+        "name": "Bloom Energy",
+        "change": "+18%",
+        "note": "Fuel cells tied to SpaceX $24B Texas data center plan"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet",
+        "change": "+7.4%",
+        "note": "Led AI rebound on Monday"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "+6.7%",
+        "note": "Memory stocks rallied with AI trade"
+      },
+      {
         "symbol": "SMMT",
         "name": "Summit Therapeutics",
         "change": "+80%",
-        "note": "Lung cancer drug beat Keytruda in Phase III trial"
-      },
-      {
-        "symbol": "PANW",
-        "name": "Palo Alto Networks",
-        "change": "+11%",
-        "note": "Cybersecurity rally on AI encryption chatter"
-      },
-      {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "change": "+10%",
-        "note": "Back above $100 after Amodei essay"
-      },
-      {
-        "symbol": "MRVL",
-        "name": "Marvell",
-        "change": "+7%",
-        "note": "Gains ahead of earnings this week"
-      },
-      {
-        "symbol": "SPCX",
-        "name": "SpaceX",
-        "change": "+4.8%",
-        "note": "Tesla merger talks reportedly advancing"
+        "note": "Lung cancer drug beat Keytruda in Phase III"
       }
     ],
-    "source": "Reuters via GV Wire / Vista Partners",
+    "source": "Reuters via GV Wire / Trading Economics",
     "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
   },
   "other": [
     {
-      "tag": "World",
-      "headline": "Spain's conservatives win; Feijóo set to unseat Sánchez",
-      "summary": "The People's Party won Spain's national election and leader Alberto Núñez Feijóo is set to become prime minister after the Socialists conceded. Without a majority, he will need backing from far-right Vox, which would put the far right in power for the first time since 1975.",
-      "source": "NPR",
-      "url": "https://www.wcmu.org/national-world-news/2026-11-30/spains-conservative-party-wins-election-and-congress-has-and-congress-has-2-weeks-to-avoid-shutdown"
-    },
-    {
       "tag": "US",
-      "headline": "Congress returns facing Dec. 11 shutdown deadline",
-      "summary": "Lawmakers have about two weeks to pass funding, with disputes over the bill's length, administration funding requests and Iran war money. A proposed ban on members trading stocks and prediction markets is also on the table.",
-      "source": "NPR",
+      "headline": "Congress returns with two weeks to avert a shutdown",
+      "summary": "Lawmakers are back from Thanksgiving facing a Dec. 11 deadline to fund the government, with no final spending deal yet in place.",
+      "source": "NPR / WCMU",
       "url": "https://www.wcmu.org/national-world-news/2026-11-30/spains-conservative-party-wins-election-and-congress-has-and-congress-has-2-weeks-to-avoid-shutdown"
     },
     {
       "tag": "World",
-      "headline": "OPEC+ delays output decision as Gulf attacks resume",
-      "summary": "OPEC+ pushed its production decision out to June 2027 amid reports Iraq weighed pausing or leaving; Saudi Arabia's energy minister said the group is not breaking up. Fresh attacks on tankers near Hormuz and Saudi energy sites kept crude near $83, though it fell about 20% in November.",
+      "headline": "Spain's conservatives win, setting up change of government",
+      "summary": "Alberto Núñez Feijóo's Popular Party won Sunday's general election and is positioned to replace Pedro Sánchez, though forming a government is likely to require support from other parties.",
+      "source": "NPR / WCMU",
+      "url": "https://www.wcmu.org/national-world-news/2026-11-30/spains-conservative-party-wins-election-and-congress-has-and-congress-has-2-weeks-to-avoid-shutdown"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed hike bets build ahead of Friday's jobs report",
+      "summary": "Markets price a Fed rate increase at the Dec. 9 meeting as nearly certain, making this week's labor data a key test. Record Black Friday online spending fed into Cyber Monday.",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+    },
+    {
+      "tag": "World",
+      "headline": "OPEC+ holds off on output decision as Gulf attacks resume",
+      "summary": "The producer group delayed a decision on production levels amid renewed attacks in the Gulf, keeping crude above $80.",
       "source": "TipRanks",
       "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
     },
     {
       "tag": "Business",
-      "headline": "Fed hike odds top 90% ahead of Friday's jobs report",
-      "summary": "Markets fully price a quarter-point Fed rate hike at the Dec. 9 meeting. November payrolls, due Friday, are expected to show roughly 80,000 jobs added. The dollar is headed for its strongest month since mid-2025.",
-      "source": "Oninvest",
-      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
+      "headline": "South Korea exports beat forecasts on AI chip demand",
+      "summary": "South Korea's November trade figures came in stronger than expected, driven by AI-related semiconductor shipments despite recent volatility in AI stocks.",
+      "source": "Investing.com via Daily Digest",
+      "url": "https://dailydigest.com/story/south-korea-exports-extend-robust-growth-despite-ai-market-rout-837759/"
     },
     {
-      "tag": "Business",
-      "headline": "Record Black Friday online sales set up Cyber Monday",
-      "summary": "US shoppers spent a record of about $13.1 billion online on Black Friday, up roughly 11% from last year, after a record Thanksgiving Day. Cyber Monday is typically the biggest online shopping day of the year, and AI shopping agents are playing a bigger role this season.",
-      "source": "Oninvest",
-      "url": "https://en.oninvest.com/article/morning-in-new-york-chipmakers-gain-ground-without-a-flagship"
-    },
-    {
-      "tag": "Business",
-      "headline": "Netflix launches new film label run by Abdy and De Luca",
-      "summary": "Netflix hired former Warner Bros. film chiefs Pam Abdy and Mike De Luca to lead a new film label; the stock rose about 1% but is still down about a third this year.",
-      "source": "Vista Partners",
-      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+      "tag": "Sports",
+      "headline": "Colorado State puts coach Jim Mora on leave",
+      "summary": "Colorado State placed first-year football coach Jim Mora and athletic director John Weber on administrative leave.",
+      "source": "Yahoo Sports via Daily Digest",
+      "url": "https://dailydigest.com/story/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave-837931/"
     }
   ]
 }
