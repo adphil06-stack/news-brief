@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
   "dateLabel": "Tuesday, December 1, 2026",
-  "updated": "11:20 AM CT, Dec 1",
+  "updated": "4:19 PM CT, Dec 1",
   "glance": [
-    "Stocks climb at midday, led by Nvidia and AI names, as investors try to shake off the worst November since 2008; Nasdaq up about 1%.",
+    "Stocks closed higher to start December, with the Nasdaq leading as Nvidia and AI names rebounded from the worst November since 2008.",
     "Jensen Huang testified behind closed doors to House committees today; he told lawmakers he did not believe Alice Huang was a Chinese spy.",
     "Nvidia strikes a multiyear deal with Cerebras, sending Cerebras shares up about 25%, and unveils an orbital computer with SpaceX.",
     "Senate Democrats keep Chuck Schumer as leader after a rare contested race; Congress faces a Dec. 11 shutdown deadline.",
@@ -61,8 +61,8 @@
     }
   ],
   "markets": {
-    "asOf": "10:32 AM CT, Dec 1 (intraday)",
-    "summary": "Stocks rise as investors buy beaten-down chip and AI shares after the worst November since 2008, even as Treasury yields stay above 5% on Fed hike bets.",
+    "asOf": "10:32 AM CT, Dec 1 (intraday; closing figures not confirmed this run)",
+    "summary": "Stocks finished the session higher, led by the Nasdaq, as investors bought beaten-down chip and AI shares; levels shown are from late morning.",
     "indexes": [
       {
         "name": "Dow",
@@ -127,14 +127,14 @@
         "note": "Q4 revenue guidance disappointed"
       }
     ],
-    "source": "Motley Fool",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+    "source": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-at-close-as-nasdaq-leads-december-gains/"
   },
   "other": [
     {
       "tag": "US",
       "headline": "Senate Democrats keep Schumer as leader",
-      "summary": "Chuck Schumer won the first contested Senate Democratic leadership race in decades, holding off a challenge from Sen. Chris Van Hollen in a closed-door vote. Lawmakers have until Dec. 11 to avoid a government shutdown.",
+      "summary": "Chuck Schumer won the first contested Senate Democratic leadership race in decades, beating a challenge from Sen. Chris Van Hollen 38-12 in a closed-door vote. Lawmakers now have until Dec. 11 to avoid a government shutdown, with limits on Iran war funding still in dispute.",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
     },
