@@ -1,21 +1,21 @@
 {
   "date": "2026-12-02",
   "dateLabel": "Wednesday, December 2, 2026",
-  "updated": "11:20 AM CT, Dec 2",
+  "updated": "4:16 PM CT, Dec 2",
   "glance": [
-    "Stocks split at midday: Dow up about 0.7% while the Nasdaq slips 0.6% as chip and AI names sell off on soft outlooks.",
-    "Wall Street and world leaders pay tribute to Warren Buffett, who died Tuesday at 96; Berkshire shares dip about 1%.",
-    "Supreme Court heard arguments today on whether state bans on AR-15-style rifles violate the Second Amendment.",
-    "ADP says private employers added 76,000 jobs in November, ahead of Friday's jobs report and next week's expected Fed hike.",
-    "Nvidia slides about 2% after lawmakers say Jensen Huang admitted chips reached China; he testifies publicly Thursday."
+    "Dow closes up 0.6% for a seventh straight gain while the Nasdaq slips 0.5% as Nvidia and chip stocks fall.",
+    "Supreme Court appears divided after hearing arguments on whether state AR-15 bans violate the Second Amendment.",
+    "Nvidia drops about 3% as the DOJ reportedly subpoenas the company in chip-smuggling probes; Huang testifies publicly Thursday.",
+    "Macy's sinks 15% on a soft holiday outlook; private payrolls rose 76,000 in November, per ADP.",
+    "Tributes continue for Warren Buffett, who died Tuesday at 96."
   ],
   "tech": [
     {
       "tag": "Policy",
-      "headline": "Huang grilled by Congress over chips reaching China",
-      "summary": "Nvidia CEO Jensen Huang spent Tuesday in closed-door sessions with House committees over export-control lapses and the Alice Huang spy allegations. Lawmakers said he acknowledged some Nvidia chips had been diverted to China, and House Foreign Affairs chair Brian Mast accused him of willful blindness; Huang says Nvidia follows export rules. Shares fell about 2% Wednesday, and he testifies publicly before the Senate Banking Committee on Thursday.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+      "headline": "Nvidia hit with DOJ subpoenas as China chip scrutiny grows",
+      "summary": "The Justice Department has sent subpoenas to Nvidia seeking help with investigations into chip smuggling, Bloomberg reported, a day after CEO Jensen Huang sat for roughly 12 hours of closed-door questioning by House committees. Lawmakers say he acknowledged some chips reached China; Huang says Nvidia follows export rules. The stock fell about 3% Wednesday, and Huang testifies publicly before the Senate Banking Committee on Thursday.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
     },
     {
       "tag": "Chips",
@@ -23,6 +23,20 @@
       "summary": "A string of AI infrastructure suppliers fell Wednesday despite beating estimates. Marvell dropped about 8% as investors balked at its pending $115 billion Lumentum purchase, Credo sank roughly 11% on weaker margin guidance and MongoDB fell about 11% on slowing growth. The selloff dragged on the Nasdaq a day after a strong AI-led rally.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Flock to cut 28% of staff amid surveillance backlash",
+      "summary": "License-plate-camera company Flock is laying off more than a quarter of its workforce, about 350 people, according to an internal email. It follows an October buyout that shrank staff by roughly 18%, as the company faces privacy lawsuits and lost contracts.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Jio and Accenture form $480M enterprise AI venture",
+      "summary": "Reliance's Jio Platforms and Accenture are each putting $240 million into a joint venture to build AI products that automate business operations, aimed at US and European companies. Operations are slated to begin in mid-to-late 2027.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
     },
     {
       "tag": "AI",
@@ -39,111 +53,90 @@
       "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
     },
     {
-      "tag": "Startups",
-      "headline": "OpenAI reportedly trims its fundraising targets",
-      "summary": "OpenAI is now said to be seeking up to $20 billion at a $1.25 trillion valuation, down from an earlier goal of $30 billion at $1.4 trillion, as investors balk. Reports put last quarter's operating loss near $13.5 billion, and its IPO has slipped to the first half of 2027.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
-    },
-    {
-      "tag": "Security",
-      "headline": "Okta tumbles on cautious outlook",
-      "summary": "Identity-security firm Okta fell about 8% before the open after a quarterly beat was paired with fourth-quarter guidance that missed expectations. The stock had more than doubled this year, leaving little room for disappointment. GitLab moved the other way, jumping about 27% on strong results and higher guidance.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
-    },
-    {
       "tag": "Gadgets",
       "headline": "Meta's $299 Muse Charm AI keychain goes on sale",
       "summary": "Meta began selling the Muse Charm, a keychain-sized AI companion with a small OLED screen, cameras and a year of Verizon 5G included, with retail availability starting Dec. 3. It cannot make phone calls and is set up through Meta's Muse app.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Google maps a path to an agent-style Search by 2027",
-      "summary": "An internal roadmap reported by Business Insider shows Google wants Search to become a personal agent that remembers your interests and acts for you, starting in 2027. Its Tasks feature, which can call businesses and make purchases, is now free.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
     }
   ],
   "markets": {
-    "asOf": "near 11:00 AM CT, Dec 2 (intraday); yield, oil and bitcoin from early morning",
-    "summary": "A mixed session: the Dow gains on rotation into old-economy stocks while the Nasdaq falls as AI hardware names sell off, with yields near 5% ahead of an expected Fed hike.",
+    "asOf": "market close, Dec 2 (oil and bitcoin late afternoon)",
+    "summary": "The Dow notched a seventh straight gain on rotation into health care and consumer names while the Nasdaq fell as Nvidia and chip stocks slid, with the 10-year yield above 5% ahead of an expected Fed hike next week.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "51,292",
-        "change": "+0.7%"
+        "value": "51,257",
+        "change": "+0.6%"
       },
       {
         "name": "S&P 500",
-        "value": "7,405",
-        "change": "+0.01%"
+        "value": "7,401",
+        "change": "-0.04%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,654",
-        "change": "-0.6%"
+        "value": "24,689",
+        "change": "-0.5%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.05%",
-        "change": ""
+        "value": "5.07%",
+        "change": "+0.02"
       },
       {
         "name": "WTI oil",
-        "value": "$87.84",
-        "change": "+1.7%"
+        "value": "$87.22",
+        "change": "+0.9%"
       },
       {
         "name": "Bitcoin",
-        "value": "$59,950",
-        "change": "-2%"
+        "value": "$59,850",
+        "change": "+0.3%"
       }
     ],
     "movers": [
       {
-        "symbol": "CRDO",
-        "name": "Credo Technology",
-        "change": "-11%",
-        "note": "Pre-market: margin guidance came in below the latest quarter"
+        "symbol": "M",
+        "name": "Macy's",
+        "change": "-15.4%",
+        "note": "Holiday-quarter guidance disappointed despite raised sales outlook"
       },
       {
-        "symbol": "MDB",
-        "name": "MongoDB",
-        "change": "-11%",
-        "note": "Pre-market: beat and raise, but growth seen slowing"
+        "symbol": "BOX",
+        "name": "Box",
+        "change": "+8.5%",
+        "note": "Revenue and earnings beat its own guidance"
       },
       {
-        "symbol": "OKTA",
-        "name": "Okta",
-        "change": "-8%",
-        "note": "Pre-market: fourth-quarter outlook missed expectations"
+        "symbol": "ALAB",
+        "name": "Astera Labs",
+        "change": "-8.3%",
+        "note": "Caught in the AI hardware selloff"
       },
       {
-        "symbol": "MRVL",
-        "name": "Marvell Technology",
-        "change": "-8%",
-        "note": "Pre-market: investors uneasy about $115B Lumentum deal"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-3%",
+        "note": "DOJ subpoenas and congressional scrutiny over China"
       },
       {
-        "symbol": "GTLB",
-        "name": "GitLab",
-        "change": "+27%",
-        "note": "Pre-market: strong quarter and raised guidance"
+        "symbol": "AMGN",
+        "name": "Amgen",
+        "change": "+3.4%",
+        "note": "Led Dow gainers in rotation to defensives"
       }
     ],
-    "source": "TheFly via TipRanks",
-    "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-warren-buffett-passes-away-macys-reports-q3-beat-thefly-news"
+    "source": "investingLive",
+    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/"
   },
   "other": [
     {
       "tag": "US",
-      "headline": "Supreme Court weighs AR-15 bans",
-      "summary": "The justices heard arguments Wednesday on whether bans on AR-15-style rifles in Connecticut and the Chicago area violate the Second Amendment. About a dozen states have similar laws, and the Trump administration urged the court to strike them down. A ruling is expected by early summer.",
-      "source": "AP via Yahoo News",
-      "url": "https://www.yahoo.com/news/politics/articles/latest-supreme-court-hear-assault-123129213.html"
+      "headline": "Supreme Court appears split on AR-15 bans",
+      "summary": "Justices heard arguments Wednesday on challenges to assault-weapons bans in Illinois and Connecticut, and seemed divided over whether the laws violate the Second Amendment. A ruling is expected by summer.",
+      "source": "AP",
+      "url": "https://www.wsls.com/news/politics/2026/12/02/the-latest-supreme-court-will-hear-assault-weapons-ban-case/"
     },
     {
       "tag": "Business",
@@ -154,24 +147,24 @@
     },
     {
       "tag": "Business",
-      "headline": "Private hiring picks up in November, ADP says",
-      "summary": "Private employers added 76,000 jobs in November, according to ADP. Investors now look to Friday's government jobs report and next week's Fed meeting, where futures markets put the odds of a quarter-point rate hike near 90%.",
-      "source": "TheFly via TipRanks",
-      "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-warren-buffett-passes-away-macys-reports-q3-beat-thefly-news"
+      "headline": "Private hiring slows slightly in November, ADP says",
+      "summary": "Private employers added 76,000 jobs, just under the 80,000 expected, and October was revised down to 67,000. Markets still see a quarter-point Fed hike next week as the base case, with Friday's jobs report the next test.",
+      "source": "investingLive",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/"
     },
     {
       "tag": "World",
-      "headline": "Oil climbs again after tanker blasts near Hormuz",
-      "summary": "Oil extended gains Wednesday after jumping more than $4 a barrel Tuesday, when Iran's Revolutionary Guards said three tankers struck mines leaving the Strait of Hormuz. WTI traded near $88 early, with Brent around $95.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+      "headline": "US says Iran's economy is buckling under pressure",
+      "summary": "Treasury Secretary Scott Bessent said the campaign to isolate Iran is working, pointing to halted oil trade and a record-low currency, as tanker attacks near the Strait of Hormuz keep oil prices elevated.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/"
     },
     {
       "tag": "US",
-      "headline": "House sends energy and data center permitting bill to Trump",
-      "summary": "The House passed the bipartisan permitting overhaul 249-176, with 46 Democrats in support, after the Senate approved it in November. It speeds approvals for energy projects and data centers, and Trump called it a major bipartisan win.",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"
+      "headline": "House passes new Epstein files bill 419-4",
+      "summary": "The Epstein Files Transparency Act II would give victims and state prosecutors new ways to force release of remaining government files. It now goes to the Senate.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote"
     },
     {
       "tag": "Sports",
