@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-02",
+  "dateLabel": "Wednesday, December 2, 2026",
+  "updated": "6:22 AM CT, Dec 2",
+  "glance": [
+    "Warren Buffett, who built Berkshire Hathaway into a roughly $1.2 trillion company, died Tuesday at 96.",
+    "Lawmakers say Jensen Huang acknowledged Nvidia chips had been diverted to China; he faces a public Senate hearing Thursday.",
+    "Futures slip after a strong Tuesday: Nasdaq 100 futures down about 1% as Marvell and Okta sink on outlooks.",
+    "Oil keeps climbing, with Brent near $95, after Iran said three tankers hit mines leaving the Strait of Hormuz.",
+    "Amazon unveils Ergo, its first open-weight AI model, and a faster Trainium chip at re:Invent."
+  ],
+  "tech": [
+    {
+      "tag": "Policy",
+      "headline": "Huang grilled by Congress over chips reaching China",
+      "summary": "Nvidia CEO Jensen Huang spent Tuesday in closed-door sessions with House committees over export-control lapses and the Alice Huang spy allegations. Lawmakers said afterward that he acknowledged some Nvidia chips had been diverted to China, and one Republican accused the company of willful blindness; Huang maintained Nvidia complies with export rules. He is due to testify publicly before the Senate Banking Committee on Thursday, and Nvidia shares were down about 2% before the bell.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    },
+    {
+      "tag": "AI",
+      "headline": "Amazon releases Ergo, its first open-weight model",
+      "summary": "At AWS re:Invent, Amazon introduced Ergo, a 1.1-trillion-parameter mixture-of-experts model aimed at coding and agent work, priced at $1 per million input tokens on Bedrock. Its license limits use by large resellers. AWS also announced a Trainium3SR chip package, which helped lift Amazon shares Tuesday.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "tag": "Security",
+      "headline": "OpenAI's Astra models beat the UK's hardest cyber test",
+      "summary": "The UK AI Security Institute said GPT-6 Astra and GPT-6.2 Astra solved its toughest simulated network-attack range in every completed run when safeguards were disabled, with the fastest run taking just over five hours for about $50. An older OpenAI model failed every attempt. The result sharpens worries about AI-driven hacking, echoed in a new CISA advisory on agentic attack tools.",
+      "source": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+      "tag": "Startups",
+      "headline": "OpenAI reportedly trims its fundraising targets",
+      "summary": "OpenAI is now said to be seeking up to $20 billion at a $1.25 trillion valuation, down from an earlier goal of $30 billion at $1.4 trillion, as investors balk. Reports put last quarter's operating loss near $13.5 billion, and its IPO has slipped to the first half of 2027.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Meta's $299 Muse Charm AI keychain goes on sale",
+      "summary": "Meta began selling the Muse Charm, a keychain-sized AI companion with a small OLED screen, cameras and a year of Verizon 5G included, with retail availability starting Dec. 3. It cannot make phone calls and is set up through Meta's Muse app.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Google maps a path to an agent-style Search by 2027",
+      "summary": "An internal roadmap reported by Business Insider shows Google wants Search to become a personal agent that remembers your interests and acts for you, starting in 2027. Its Tasks feature, which can call businesses and make purchases, is now free.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
+    },
+    {
+      "tag": "Security",
+      "headline": "Canada says AI-assisted hackers breached export permit system",
+      "summary": "Global Affairs Canada said attackers using AI tools broke into the system that handles military and strategic export permits, taking it offline from Nov. 25 to Nov. 28. Officials have not said whether data was taken or who was responsible.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 2 (index levels are Tuesday's close)",
+    "summary": "Futures are lower after Tuesday's AI-led rally, with Nasdaq 100 futures down about 1% and S&P futures down 0.3% on soft chip guidance, oil near $95 Brent and a 5% 10-year yield ahead of an expected Fed hike.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,935",
+        "change": "+0.2%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,404",
+        "change": "+0.8%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "",
+        "change": "+1.3%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.07%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$86.33",
+        "change": "+4.8%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "MRVL",
+        "name": "Marvell Technology",
+        "change": "-9%",
+        "note": "Pre-market; beat estimates but guided sales softer"
+      },
+      {
+        "symbol": "OKTA",
+        "name": "Okta",
+        "change": "-9%",
+        "note": "Pre-market slide after quarterly results"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-2.2%",
+        "note": "Pre-market; scrutiny over chips diverted to China"
+      },
+      {
+        "symbol": "CBRS",
+        "name": "Cerebras",
+        "change": "+19%",
+        "note": "Tuesday gain on multiyear Nvidia inference partnership"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+  },
+  "other": [
+    {
+      "tag": "Business",
+      "headline": "Warren Buffett dies at 96",
+      "summary": "Berkshire Hathaway said Tuesday that Buffett, the investor who ran the company from 1965 and built it into a conglomerate worth about $1.2 trillion, had died; no cause was given. He handed the CEO job to Greg Abel in January and stepped down as chairman in September.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "tag": "US",
+      "headline": "House sends energy and data center permitting bill to Trump",
+      "summary": "The House passed the bipartisan permitting overhaul 249-176, with 46 Democrats in support, after the Senate approved it in November. It speeds approvals for energy projects and data centers, and Trump called it a major bipartisan win.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"
+    },
+    {
+      "tag": "World",
+      "headline": "Oil climbs again after tanker blasts near Hormuz",
+      "summary": "Brent settled near $94.79 Tuesday, up almost 5%, and edged higher overnight after Iran's Revolutionary Guards said three tankers struck mines leaving the Strait of Hormuz. One ship reportedly caught fire near Oman's Musandam peninsula.",
+      "source": "PreMarket Daily",
+      "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+    },
+    {
+      "tag": "US",
+      "headline": "Supreme Court hears AR-15 ban challenges today",
+      "summary": "The justices hear arguments in challenges to Illinois and Connecticut bans on AR-15-style rifles, with the Justice Department siding with the challengers. A ruling is expected by early summer.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-2-2026/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "MLB locks out players as labor deal expires",
+      "summary": "Major League Baseball began a lockout at 12:01 a.m. Wednesday after talks on a new labor agreement ended without a deal, freezing offseason transactions involving major league players.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/mlb-to-lock-out-players-at-1201-a-m-on-december-2-after-labor-talks-end-without-a-deal/"
+    }
+  ]
+}
