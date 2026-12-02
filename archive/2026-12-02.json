@@ -1,21 +1,28 @@
 {
   "date": "2026-12-02",
   "dateLabel": "Wednesday, December 2, 2026",
-  "updated": "6:22 AM CT, Dec 2",
+  "updated": "11:20 AM CT, Dec 2",
   "glance": [
-    "Warren Buffett, who built Berkshire Hathaway into a roughly $1.2 trillion company, died Tuesday at 96.",
-    "Lawmakers say Jensen Huang acknowledged Nvidia chips had been diverted to China; he faces a public Senate hearing Thursday.",
-    "Futures slip after a strong Tuesday: Nasdaq 100 futures down about 1% as Marvell and Okta sink on outlooks.",
-    "Oil keeps climbing, with Brent near $95, after Iran said three tankers hit mines leaving the Strait of Hormuz.",
-    "Amazon unveils Ergo, its first open-weight AI model, and a faster Trainium chip at re:Invent."
+    "Stocks split at midday: Dow up about 0.7% while the Nasdaq slips 0.6% as chip and AI names sell off on soft outlooks.",
+    "Wall Street and world leaders pay tribute to Warren Buffett, who died Tuesday at 96; Berkshire shares dip about 1%.",
+    "Supreme Court heard arguments today on whether state bans on AR-15-style rifles violate the Second Amendment.",
+    "ADP says private employers added 76,000 jobs in November, ahead of Friday's jobs report and next week's expected Fed hike.",
+    "Nvidia slides about 2% after lawmakers say Jensen Huang admitted chips reached China; he testifies publicly Thursday."
   ],
   "tech": [
     {
       "tag": "Policy",
       "headline": "Huang grilled by Congress over chips reaching China",
-      "summary": "Nvidia CEO Jensen Huang spent Tuesday in closed-door sessions with House committees over export-control lapses and the Alice Huang spy allegations. Lawmakers said afterward that he acknowledged some Nvidia chips had been diverted to China, and one Republican accused the company of willful blindness; Huang maintained Nvidia complies with export rules. He is due to testify publicly before the Senate Banking Committee on Thursday, and Nvidia shares were down about 2% before the bell.",
+      "summary": "Nvidia CEO Jensen Huang spent Tuesday in closed-door sessions with House committees over export-control lapses and the Alice Huang spy allegations. Lawmakers said he acknowledged some Nvidia chips had been diverted to China, and House Foreign Affairs chair Brian Mast accused him of willful blindness; Huang says Nvidia follows export rules. Shares fell about 2% Wednesday, and he testifies publicly before the Senate Banking Committee on Thursday.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "AI hardware stocks slump on soft outlooks",
+      "summary": "A string of AI infrastructure suppliers fell Wednesday despite beating estimates. Marvell dropped about 8% as investors balked at its pending $115 billion Lumentum purchase, Credo sank roughly 11% on weaker margin guidance and MongoDB fell about 11% on slowing growth. The selloff dragged on the Nasdaq a day after a strong AI-led rally.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
     },
     {
       "tag": "AI",
@@ -39,6 +46,13 @@
       "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
     },
     {
+      "tag": "Security",
+      "headline": "Okta tumbles on cautious outlook",
+      "summary": "Identity-security firm Okta fell about 8% before the open after a quarterly beat was paired with fourth-quarter guidance that missed expectations. The stock had more than doubled this year, leaving little room for disappointment. GitLab moved the other way, jumping about 27% on strong results and higher guidance.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
       "tag": "Gadgets",
       "headline": "Meta's $299 Muse Charm AI keychain goes on sale",
       "summary": "Meta began selling the Muse Charm, a keychain-sized AI companion with a small OLED screen, cameras and a year of Verizon 5G included, with retail availability starting Dec. 3. It cannot make phone calls and is set up through Meta's Muse app.",
@@ -51,81 +65,106 @@
       "summary": "An internal roadmap reported by Business Insider shows Google wants Search to become a personal agent that remembers your interests and acts for you, starting in 2027. Its Tasks feature, which can call businesses and make purchases, is now free.",
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
-    },
-    {
-      "tag": "Security",
-      "headline": "Canada says AI-assisted hackers breached export permit system",
-      "summary": "Global Affairs Canada said attackers using AI tools broke into the system that handles military and strategic export permits, taking it offline from Nov. 25 to Nov. 28. Officials have not said whether data was taken or who was responsible.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 2 (index levels are Tuesday's close)",
-    "summary": "Futures are lower after Tuesday's AI-led rally, with Nasdaq 100 futures down about 1% and S&P futures down 0.3% on soft chip guidance, oil near $95 Brent and a 5% 10-year yield ahead of an expected Fed hike.",
+    "asOf": "near 11:00 AM CT, Dec 2 (intraday); yield, oil and bitcoin from early morning",
+    "summary": "A mixed session: the Dow gains on rotation into old-economy stocks while the Nasdaq falls as AI hardware names sell off, with yields near 5% ahead of an expected Fed hike.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,935",
-        "change": "+0.2%"
+        "value": "51,292",
+        "change": "+0.7%"
       },
       {
         "name": "S&P 500",
-        "value": "7,404",
-        "change": "+0.8%"
+        "value": "7,405",
+        "change": "+0.01%"
       },
       {
         "name": "Nasdaq",
-        "value": "",
-        "change": "+1.3%"
+        "value": "24,654",
+        "change": "-0.6%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.07%",
+        "value": "5.05%",
         "change": ""
       },
       {
         "name": "WTI oil",
-        "value": "$86.33",
-        "change": "+4.8%"
+        "value": "$87.84",
+        "change": "+1.7%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$59,950",
+        "change": "-2%"
       }
     ],
     "movers": [
       {
-        "symbol": "MRVL",
-        "name": "Marvell Technology",
-        "change": "-9%",
-        "note": "Pre-market; beat estimates but guided sales softer"
+        "symbol": "CRDO",
+        "name": "Credo Technology",
+        "change": "-11%",
+        "note": "Pre-market: margin guidance came in below the latest quarter"
+      },
+      {
+        "symbol": "MDB",
+        "name": "MongoDB",
+        "change": "-11%",
+        "note": "Pre-market: beat and raise, but growth seen slowing"
       },
       {
         "symbol": "OKTA",
         "name": "Okta",
-        "change": "-9%",
-        "note": "Pre-market slide after quarterly results"
+        "change": "-8%",
+        "note": "Pre-market: fourth-quarter outlook missed expectations"
       },
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "-2.2%",
-        "note": "Pre-market; scrutiny over chips diverted to China"
+        "symbol": "MRVL",
+        "name": "Marvell Technology",
+        "change": "-8%",
+        "note": "Pre-market: investors uneasy about $115B Lumentum deal"
       },
       {
-        "symbol": "CBRS",
-        "name": "Cerebras",
-        "change": "+19%",
-        "note": "Tuesday gain on multiyear Nvidia inference partnership"
+        "symbol": "GTLB",
+        "name": "GitLab",
+        "change": "+27%",
+        "note": "Pre-market: strong quarter and raised guidance"
       }
     ],
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+    "source": "TheFly via TipRanks",
+    "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-warren-buffett-passes-away-macys-reports-q3-beat-thefly-news"
   },
   "other": [
     {
+      "tag": "US",
+      "headline": "Supreme Court weighs AR-15 bans",
+      "summary": "The justices heard arguments Wednesday on whether bans on AR-15-style rifles in Connecticut and the Chicago area violate the Second Amendment. About a dozen states have similar laws, and the Trump administration urged the court to strike them down. A ruling is expected by early summer.",
+      "source": "AP via Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/latest-supreme-court-hear-assault-123129213.html"
+    },
+    {
       "tag": "Business",
-      "headline": "Warren Buffett dies at 96",
-      "summary": "Berkshire Hathaway said Tuesday that Buffett, the investor who ran the company from 1965 and built it into a conglomerate worth about $1.2 trillion, had died; no cause was given. He handed the CEO job to Greg Abel in January and stepped down as chairman in September.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+      "headline": "Tributes pour in for Warren Buffett",
+      "summary": "Business and political leaders including Jamie Dimon, Tim Cook, Sundar Pichai and Barack Obama paid tribute Wednesday to Buffett, who died Tuesday at 96 after building Berkshire Hathaway into a company worth about $1.2 trillion. Greg Abel, who took over as CEO in January, now leads Berkshire without its founder; Class B shares slipped about 1%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+    },
+    {
+      "tag": "Business",
+      "headline": "Private hiring picks up in November, ADP says",
+      "summary": "Private employers added 76,000 jobs in November, according to ADP. Investors now look to Friday's government jobs report and next week's Fed meeting, where futures markets put the odds of a quarter-point rate hike near 90%.",
+      "source": "TheFly via TipRanks",
+      "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-warren-buffett-passes-away-macys-reports-q3-beat-thefly-news"
+    },
+    {
+      "tag": "World",
+      "headline": "Oil climbs again after tanker blasts near Hormuz",
+      "summary": "Oil extended gains Wednesday after jumping more than $4 a barrel Tuesday, when Iran's Revolutionary Guards said three tankers struck mines leaving the Strait of Hormuz. WTI traded near $88 early, with Brent around $95.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
     },
     {
       "tag": "US",
@@ -133,20 +172,6 @@
       "summary": "The House passed the bipartisan permitting overhaul 249-176, with 46 Democrats in support, after the Senate approved it in November. It speeds approvals for energy projects and data centers, and Trump called it a major bipartisan win.",
       "source": "Benzinga",
       "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"
-    },
-    {
-      "tag": "World",
-      "headline": "Oil climbs again after tanker blasts near Hormuz",
-      "summary": "Brent settled near $94.79 Tuesday, up almost 5%, and edged higher overnight after Iran's Revolutionary Guards said three tankers struck mines leaving the Strait of Hormuz. One ship reportedly caught fire near Oman's Musandam peninsula.",
-      "source": "PreMarket Daily",
-      "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
-    },
-    {
-      "tag": "US",
-      "headline": "Supreme Court hears AR-15 ban challenges today",
-      "summary": "The justices hear arguments in challenges to Illinois and Connecticut bans on AR-15-style rifles, with the Justice Department siding with the challengers. A ruling is expected by early summer.",
-      "source": "US News America",
-      "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-2-2026/"
     },
     {
       "tag": "Sports",
