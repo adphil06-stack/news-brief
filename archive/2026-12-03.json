@@ -1,171 +1,177 @@
 {
   "date": "2026-12-03",
   "dateLabel": "Thursday, December 3, 2026",
-  "updated": "11:20 AM CT, Dec 3",
+  "updated": "4:15 PM CT, Dec 3",
   "glance": [
-    "Jensen Huang tells senators Nvidia chips have likely been smuggled to China, but denies the company knowingly diverted them.",
-    "Stocks fall at midday: Dow down about 327 points, S&P 500 -0.5%, Nasdaq -0.4%, as AI-encryption fears and Nvidia weigh.",
-    "Bitcoin dipped near $51,000 before steadying around $53,000 after big tech and the NSA urged a fast move to quantum-safe encryption.",
-    "Russian strikes kill five in Kyiv, including four at a shopping mall; Iran says another tanker hit a mine in Hormuz.",
-    "AWS will let customers run Anthropic's Claude in their own data centers for the first time."
+    "Stocks end mixed: Dow -0.2% snaps a seven-day win streak, S&P 500 flat at 7,405, Nasdaq +0.3%.",
+    "Cybersecurity stocks surge 11-14% while Bitcoin hits a two-year low near $52,000 after the NSA and big tech warned AI could threaten encryption.",
+    "Tesla's chair tells shareholders SpaceX merger talks are progressing but no deal is guaranteed.",
+    "Huang concedes Nvidia chips were likely smuggled to China; Senate panel says it will widen its probe.",
+    "Congress still has no deal to avoid a Dec. 11 shutdown amid a fight over Iran war funding."
   ],
   "tech": [
     {
       "tag": "Security",
-      "headline": "NSA and tech giants push faster shift to quantum-safe encryption",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed US guidance to adopt NIST's post-quantum cryptography standards as soon as possible, after the NSA warned that AI advances pose new threats to digital security. Officials say there is no immediate, widespread threat, but the warning hit crypto hard: Bitcoin slid to nearly $51,000 Thursday before recovering to around $53,000.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
+      "headline": "Encryption alarm sinks Bitcoin, lifts cybersecurity stocks",
+      "summary": "A day after the NSA said AI-driven discoveries combined with quantum computing could threaten today's cryptography, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urged a fast move to NIST's post-quantum standards. Officials stress there is no immediate, widespread threat, but Bitcoin fell to a two-year low around $52,000, while Zscaler, Palo Alto Networks, CrowdStrike and Cloudflare each jumped 13-14% on expectations of a security upgrade cycle.",
+      "source": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Tesla and SpaceX merger talks advance, but no deal yet",
+      "summary": "At Tesla's shareholder meeting near Austin, board chair Robyn Denholm said special committees at both companies are making progress but cannot promise an agreement; CNBC reported the sides hope to announce a deal by Christmas. Hurdles include approval by both shareholder bases, possible dilution and the risk Tesla would have to shed its China business because SpaceX is a defense contractor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
     },
     {
       "tag": "Chips",
       "headline": "Huang concedes Nvidia chips were likely smuggled to China",
-      "summary": "Testifying publicly before the Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged under questioning that the company's AI chips have likely ended up in China through smuggling, blaming a complex global supply chain while insisting Nvidia never intentionally diverted technology. The hearing follows a closed-door House session and reports that Nvidia's general counsel contradicted parts of Huang's earlier account; senators from both parties have urged Commerce to suspend Nvidia's China-related export licenses.",
+      "summary": "Testifying before the Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged its AI chips have likely reached China through smuggling, blaming a complex supply chain while denying any intentional diversion and pledging to fight it. House leaders said a day earlier that Nvidia's general counsel contradicted parts of Huang's account, and the Senate panel now says it will expand its investigation. Nvidia shares closed down 0.8%.",
       "source": "AP / CBS News",
       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
     },
     {
       "tag": "Software",
-      "headline": "Salesforce sinks on outlook despite strong quarter",
-      "summary": "Salesforce beat third-quarter estimates with $11.63 billion in revenue, up 13%, and announced a broader partnership with OpenAI, but its fourth-quarter revenue and profit guidance came in below Wall Street's expectations. Shares fell around 10% in extended trading as investors weigh whether AI rivals threaten its core business. Snowflake moved the other way, rising after a revenue beat, raised forecast and expanded Microsoft deal.",
-      "source": "Investing.com via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
+      "headline": "Salesforce falls on soft outlook; Snowflake reverses",
+      "summary": "Salesforce beat third-quarter estimates with $11.6 billion in revenue and expanded its OpenAI partnership, but weak fourth-quarter guidance, partly blamed on currency swings, sent shares down about 5%. Snowflake, which jumped premarket on a beat and bigger Microsoft deal, ended the day down nearly 5%.",
+      "source": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
     },
     {
       "tag": "AI",
-      "headline": "AWS brings Claude on-premises for the first time",
-      "summary": "At re:Invent, Amazon said customers can run Anthropic's Claude inside their own data centers through AWS AI Factories, managed systems built on Trainium or Nvidia chips. A new Claude Managed Agents service for Bedrock lets companies run AI agents within their own AWS setup. The move targets banks, governments and other regulated groups that keep sensitive data in-house.",
+      "headline": "AWS brings Claude on-premises and adds managed agents",
+      "summary": "At re:Invent, Amazon said customers can run Anthropic's Claude models in their own data centers through AWS AI Factories, built on Trainium or Nvidia chips, with deployments taking roughly three to six months. A new Claude Managed Agents preview on Bedrock runs long-lived agents inside customers' AWS accounts. The pitch targets banks, governments and other regulated buyers.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     },
     {
+      "tag": "AI",
+      "headline": "Anthropic pauses next-model training at least six weeks",
+      "summary": "CEO Dario Amodei said this week that Anthropic is delaying training of its next model to strengthen security and alignment, not because of a specific incident, and may extend the pause if progress falls short by January. The move came with a long essay calling for an industry slowdown and federal AI rules.",
+      "source": "PBS NewsHour / AP",
+      "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+    },
+    {
       "tag": "Security",
       "headline": "Perplexity details an autonomous AI hacking attempt",
-      "summary": "Perplexity published a post-mortem on a November attack in which an AI-driven tool harvested credentials and tried to take over its Amazon Bedrock account. The company says it blocked the attack and found at least two other firms targeted for access to frontier AI models, an early real-world case of automated AI-on-AI intrusion.",
+      "summary": "Perplexity published a post-mortem on a November attack in which an AI-driven tool harvested credentials and tried to take over its Amazon Bedrock account. The company says it blocked the attack and found at least two other firms targeted for access to frontier AI models.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "iPhone Duo hit by replacement-screen shortage",
-      "summary": "Apple stores are running short of replacement screens for the iPhone Duo, Apple's first foldable, which has seen many reports of cracked displays. Apple has shifted from swapping whole units to repairs and told staff the shortage should ease soon. Despite the troubles, research cited by TechCrunch says the Duo is outselling Samsung's foldables.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Sanders calls AI a national emergency; Instagram tightens AI labels",
-      "summary": "Sen. Bernie Sanders used a Senate floor speech to call for legislation pausing advanced AI and banning superintelligence, though it is unclear how a pause would work. Separately, Meta said Instagram will limit the reach of realistic AI-generated images and video posted without a disclosure label.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
     }
   ],
   "markets": {
-    "asOf": "late morning, Dec 3 (intraday, per AP ~11:15 AM ET)",
-    "summary": "Stocks are lower as AI-related encryption fears hit crypto and Nvidia's CEO faces Senate questioning over chip smuggling; Treasury yields and oil prices are also down.",
+    "asOf": "market close, Dec 3",
+    "summary": "Stocks clawed back from a sharp early drop to finish mixed, as a cybersecurity rally offset losses in crypto-linked shares and Salesforce; the Dow snapped a seven-day winning streak ahead of Friday's jobs report and an expected Fed hike next week.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "",
-        "change": "-327 pts"
+        "value": "51,156",
+        "change": "-0.2%"
       },
       {
         "name": "S&P 500",
-        "value": "",
-        "change": "-0.5%"
+        "value": "7,405",
+        "change": "+0.1%"
       },
       {
         "name": "Nasdaq",
-        "value": "",
-        "change": "-0.4%"
+        "value": "24,773",
+        "change": "+0.3%"
       },
       {
         "name": "10-yr yield",
-        "value": "",
-        "change": ""
+        "value": "5.09%",
+        "change": "+0.02"
       },
       {
         "name": "WTI oil",
-        "value": "$86.56",
-        "change": "-0.5%"
+        "value": "$85",
+        "change": ""
       },
       {
         "name": "Bitcoin",
-        "value": "$53,000",
+        "value": "$52,100",
         "change": ""
       }
     ],
     "movers": [
       {
+        "symbol": "ZS",
+        "name": "Zscaler",
+        "change": "+14.2%",
+        "note": "Cybersecurity rally after encryption warning"
+      },
+      {
+        "symbol": "PANW",
+        "name": "Palo Alto Networks",
+        "change": "+14.2%",
+        "note": "Security upgrade demand expected"
+      },
+      {
+        "symbol": "CRWD",
+        "name": "CrowdStrike",
+        "change": "+13.6%",
+        "note": "Cybersecurity rally"
+      },
+      {
+        "symbol": "MARA",
+        "name": "MARA Holdings",
+        "change": "-9.5%",
+        "note": "Bitcoin miner hit as BTC hits two-year low"
+      },
+      {
         "symbol": "CRM",
         "name": "Salesforce",
-        "change": "-10%",
-        "note": "Premarket drop on weak Q4 guidance despite a beat"
-      },
-      {
-        "symbol": "SNOW",
-        "name": "Snowflake",
-        "change": "+8%",
-        "note": "Premarket gain on revenue beat and bigger Microsoft deal"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "",
-        "note": "Under pressure as Huang testifies on China smuggling"
-      },
-      {
-        "symbol": "BRK.B",
-        "name": "Berkshire Hathaway",
-        "change": "+0.4%",
-        "note": "Wednesday gain, first session after Buffett's death"
+        "change": "-4.9%",
+        "note": "Q4 guidance below expectations"
       }
     ],
-    "source": "AP",
-    "url": "https://www.dailyrecordnews.com/ap_news/us/ap-news-summary-at-10-34-a-m-est/article_f5012963-d023-50b0-8ee2-82a5c335c126.html"
+    "source": "Kiplinger",
+    "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
   },
   "other": [
     {
-      "tag": "World",
-      "headline": "Russian strikes kill five in Kyiv, four at a shopping mall",
-      "summary": "A wave of Russian drones and missiles hit cities across Ukraine; AP counts at least 33 civilians killed over three days. Secretary of State Marco Rubio warned NATO allies this week that the war risks spreading.",
-      "source": "AP",
-      "url": "https://www.dailyrecordnews.com/ap_news/us/ap-news-summary-at-10-34-a-m-est/article_f5012963-d023-50b0-8ee2-82a5c335c126.html"
+      "tag": "US",
+      "headline": "Shutdown deadline looms over Iran war funding fight",
+      "summary": "Government funding runs out Dec. 11, and some Democrats say they won't back a bill that funds the Iran war. Senate Majority Leader John Thune called talks a work in progress; one compromise would bar offensive strikes on Iran without congressional approval.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
     },
     {
       "tag": "World",
-      "headline": "More tankers hit mines in Strait of Hormuz, Iran says",
-      "summary": "Iran's Revolutionary Guard navy said tankers caught fire after striking naval mines in the strait despite US military escorts, keeping oil markets on edge. US Treasury Secretary Scott Bessent said Washington's campaign to cut off Iran's economy is working, citing halted oil trade and a record-low currency.",
+      "headline": "Russian strikes hit Kyiv for a third straight day",
+      "summary": "A daytime strike on a Kyiv shopping center killed at least five people, bringing the three-day toll in the capital to at least 20, and a drone damaged the German embassy, prompting Berlin to summon Russia's ambassador. The attacks come as Moscow takes part in US-led peace talks.",
+      "source": "Westfair / CNN",
+      "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-3-3/"
+    },
+    {
+      "tag": "US",
+      "headline": "Supreme Court appears ready to strike down AR-15 bans",
+      "summary": "In arguments over bans in Connecticut and Cook County, Illinois, several conservative justices signaled skepticism of the laws. A ruling is expected by the end of June.",
+      "source": "Westfair / CNN",
+      "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-3-3/"
+    },
+    {
+      "tag": "World",
+      "headline": "Iran resumes attacks in the Strait of Hormuz",
+      "summary": "Iran said more tankers struck mines in the strait despite US escorts, though oil prices still eased Thursday as the US says its economic pressure campaign is working.",
       "source": "U.S. News / Reuters",
       "url": "https://www.usnews.com/news/world/articles/2026-12-02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz"
     },
     {
-      "tag": "World",
-      "headline": "US general says 500 troops could deploy to Gaza within 60 days",
-      "summary": "A US general said roughly 500 American troops could be sent to Gaza in the next two months to support a stalled peace plan.",
-      "source": "AP",
-      "url": "https://www.dailyrecordnews.com/ap_news/us/ap-news-summary-at-10-34-a-m-est/article_f5012963-d023-50b0-8ee2-82a5c335c126.html"
-    },
-    {
       "tag": "Business",
-      "headline": "US-backed group to buy Lukoil's foreign assets",
-      "summary": "An Eldridge-led consortium that includes the US International Development Finance Corp. agreed to acquire Lukoil's non-Russian energy portfolio, including three refineries. Closing could take up to a year.",
-      "source": "World Oil",
-      "url": "https://www.worldoil.com/news/2026/11/26/u-s-led-consortium-agrees-to-acquire-lukoil-s-international-portfolio-in-share-swap-deal/"
-    },
-    {
-      "tag": "Business",
-      "headline": "Warren Buffett dies at 96",
-      "summary": "The longtime Berkshire Hathaway leader, who handed the CEO job to Greg Abel, died this week. Berkshire shares edged up in their first session after the news.",
-      "source": "Cleveland 19 / AP",
-      "url": "https://www.cleveland19.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/"
+      "headline": "Job cuts rise ahead of Friday's jobs report",
+      "summary": "Challenger reported more than 75,000 announced US job cuts in November, up 6% from a year ago, and ADP said private employers added 76,000 jobs. The government's November jobs report is due Friday.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
     },
     {
       "tag": "Health",
-      "headline": "A third of US adults skipped care over cost",
-      "summary": "A West Health-Gallup survey of more than 20,000 adults found about one in three skipped needed medical care in the past three months because of cost.",
-      "source": "AP",
-      "url": "https://www.dailyrecordnews.com/ap_news/us/ap-news-summary-at-10-34-a-m-est/article_f5012963-d023-50b0-8ee2-82a5c335c126.html"
+      "headline": "Proposed school meal rules add protein requirements",
+      "summary": "HHS Secretary Robert F. Kennedy Jr. and USDA Secretary Brooke Rollins proposed requiring protein at school breakfast and more at lunch; USDA estimates added costs of $4 billion to $8 billion over five years.",
+      "source": "Westfair / CNN",
+      "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-3-3/"
     }
   ]
 }
