@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-03",
+  "dateLabel": "Thursday, December 3, 2026",
+  "updated": "6:16 AM CT, Dec 3",
+  "glance": [
+    "Bitcoin plunges about 11% to near $54,000, a two-year low, after the NSA and big tech urge a faster move to quantum-safe encryption.",
+    "Stock futures slip ahead of Nvidia CEO Jensen Huang's public Senate testimony on chips reaching China.",
+    "Salesforce falls about 10% premarket on soft guidance; Snowflake jumps about 8% on a beat and bigger Microsoft deal.",
+    "Iran says more tankers hit mines in the Strait of Hormuz; oil hovers near $86.",
+    "AWS will let customers run Anthropic's Claude in their own data centers for the first time."
+  ],
+  "tech": [
+    {
+      "tag": "Security",
+      "headline": "NSA and tech giants push faster shift to quantum-safe encryption",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed US guidance on Wednesday to adopt NIST's post-quantum cryptography standards, while the NSA urged an immediate speed-up after AI companies privately disclosed findings about some encryption systems. Officials said there is no immediate, widespread threat, but the warning rattled crypto markets: Bitcoin fell roughly 11% overnight to its lowest level since September 2024, with about $1.8 billion in positions liquidated.",
+      "source": "Decrypt via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Huang testifies publicly before Senate today",
+      "summary": "Nvidia CEO Jensen Huang appears before the Senate Banking Committee Thursday after a marathon closed-door session with House leaders and reports of DOJ subpoenas in chip-smuggling probes. His prepared remarks say he does not believe Nvidia diverted chips to China and commit to fighting smuggling. Nvidia shares fell about 3% Wednesday and were slightly lower before the bell.",
+      "source": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
+    },
+    {
+      "tag": "Software",
+      "headline": "Salesforce sinks on outlook despite strong quarter",
+      "summary": "Salesforce beat third-quarter estimates with $11.63 billion in revenue, up 13%, and announced a broader partnership with OpenAI, but its fourth-quarter revenue and profit guidance came in below Wall Street's expectations. Shares fell around 10% in extended trading as investors weigh whether AI rivals threaten its core business. Snowflake moved the other way, rising after a revenue beat, raised forecast and expanded Microsoft deal.",
+      "source": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
+    },
+    {
+      "tag": "AI",
+      "headline": "AWS brings Claude on-premises for the first time",
+      "summary": "At re:Invent, Amazon said customers can run Anthropic's Claude inside their own data centers through AWS AI Factories, managed systems built on Trainium or Nvidia chips. A new Claude Managed Agents service for Bedrock lets companies run AI agents within their own AWS setup. The move targets banks, governments and other regulated groups that keep sensitive data in-house.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Perplexity details an autonomous AI hacking attempt",
+      "summary": "Perplexity published a post-mortem on a November attack in which an AI-driven tool harvested credentials and tried to take over its Amazon Bedrock account. The company says it blocked the attack and found at least two other firms targeted for access to frontier AI models, an early real-world case of automated AI-on-AI intrusion.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "iPhone Duo hit by replacement-screen shortage",
+      "summary": "Apple stores are running short of replacement screens for the iPhone Duo, Apple's first foldable, which has seen many reports of cracked displays. Apple has shifted from swapping whole units to repairs and told staff the shortage should ease soon. Despite the troubles, research cited by TechCrunch says the Duo is outselling Samsung's foldables.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Sanders calls AI a national emergency; Instagram tightens AI labels",
+      "summary": "Sen. Bernie Sanders used a Senate floor speech to call for legislation pausing advanced AI and banning superintelligence, though it is unclear how a pause would work. Separately, Meta said Instagram will limit the reach of realistic AI-generated images and video posted without a disclosure label.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 3 (futures as of ~4:50 AM ET)",
+    "summary": "Futures are lower as investors brace for Huang's Senate testimony, digest Salesforce's soft outlook and watch a crypto sell-off, with the 10-year yield above 5% ahead of an expected Fed hike next week.",
+    "indexes": [
+      {
+        "name": "Dow futures",
+        "value": "51,042",
+        "change": "-0.6%"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "7,383",
+        "change": "-0.4%"
+      },
+      {
+        "name": "Nasdaq 100 futures",
+        "value": "27,353",
+        "change": "-0.2%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.08%",
+        "change": "+0.02"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$86.01",
+        "change": "-1.1%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$53,800",
+        "change": "-11%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "CRM",
+        "name": "Salesforce",
+        "change": "-10%",
+        "note": "Q4 guidance below estimates despite a quarterly beat"
+      },
+      {
+        "symbol": "SNOW",
+        "name": "Snowflake",
+        "change": "+8%",
+        "note": "Revenue beat, raised forecast, expanded Microsoft deal"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-1.3%",
+        "note": "Slipping ahead of Huang's Senate testimony"
+      },
+      {
+        "symbol": "MSTR",
+        "name": "Strategy",
+        "change": "",
+        "note": "Bitcoin holder in focus as crypto plunges"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "More tankers hit mines in Strait of Hormuz, Iran says",
+      "summary": "Iran's Revolutionary Guard navy said tankers caught fire after striking naval mines in the strait despite US military escorts, keeping oil markets on edge. US Treasury Secretary Scott Bessent said Washington's campaign to cut off Iran's economy is working, citing halted oil trade and a record-low currency.",
+      "source": "U.S. News / Reuters",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz"
+    },
+    {
+      "tag": "World",
+      "headline": "Rubio warns Ukraine war could spread as Russia strikes Kharkiv",
+      "summary": "At a NATO meeting in Brussels, Secretary of State Marco Rubio warned the war risks spilling into a wider conflict. A Russian strike on a Kharkiv bus station killed at least six people, and Ukraine said a key bridge in Cherkasy was hit.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/"
+    },
+    {
+      "tag": "World",
+      "headline": "Eisenkot reaches coalition deals in Israel",
+      "summary": "Prime Minister-designate Gadi Eisenkot said he has agreements with all parties in the opposition-led Change Bloc, clearing the way for a new Israeli government.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Trump lifts Azerbaijan sanctions, says Turkey will drop S-400s",
+      "summary": "After meeting Azerbaijan's president at the White House, President Trump said he is permanently removing sanctions on Azerbaijan and that Turkey agreed to give up its Russian S-400 air defenses in exchange for F-35 fighter jets.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Senate Democrats keep Schumer as leader",
+      "summary": "Senate Democrats chose Chuck Schumer over Chris Van Hollen, 38-12, in a closed-door vote to lead their caucus in the new Congress.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
+    },
+    {
+      "tag": "Business",
+      "headline": "Jobs data in focus ahead of Friday's report",
+      "summary": "Weekly jobless claims, Challenger layoffs and the ISM services index are due today, following ADP's report of 76,000 private jobs added in November. The government's November payrolls report comes Friday, with markets pricing in a Fed rate hike next week.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+    }
+  ]
+}

@@ -1,177 +1,171 @@
 {
-  "date": "2026-12-02",
-  "dateLabel": "Wednesday, December 2, 2026",
-  "updated": "4:16 PM CT, Dec 2",
+  "date": "2026-12-03",
+  "dateLabel": "Thursday, December 3, 2026",
+  "updated": "6:16 AM CT, Dec 3",
   "glance": [
-    "Dow closes up 0.6% for a seventh straight gain while the Nasdaq slips 0.5% as Nvidia and chip stocks fall.",
-    "Supreme Court appears divided after hearing arguments on whether state AR-15 bans violate the Second Amendment.",
-    "Nvidia drops about 3% as the DOJ reportedly subpoenas the company in chip-smuggling probes; Huang testifies publicly Thursday.",
-    "Macy's sinks 15% on a soft holiday outlook; private payrolls rose 76,000 in November, per ADP.",
-    "Tributes continue for Warren Buffett, who died Tuesday at 96."
+    "Bitcoin plunges about 11% to near $54,000, a two-year low, after the NSA and big tech urge a faster move to quantum-safe encryption.",
+    "Stock futures slip ahead of Nvidia CEO Jensen Huang's public Senate testimony on chips reaching China.",
+    "Salesforce falls about 10% premarket on soft guidance; Snowflake jumps about 8% on a beat and bigger Microsoft deal.",
+    "Iran says more tankers hit mines in the Strait of Hormuz; oil hovers near $86.",
+    "AWS will let customers run Anthropic's Claude in their own data centers for the first time."
   ],
   "tech": [
     {
-      "tag": "Policy",
-      "headline": "Nvidia hit with DOJ subpoenas as China chip scrutiny grows",
-      "summary": "The Justice Department has sent subpoenas to Nvidia seeking help with investigations into chip smuggling, Bloomberg reported, a day after CEO Jensen Huang sat for roughly 12 hours of closed-door questioning by House committees. Lawmakers say he acknowledged some chips reached China; Huang says Nvidia follows export rules. The stock fell about 3% Wednesday, and Huang testifies publicly before the Senate Banking Committee on Thursday.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
+      "tag": "Security",
+      "headline": "NSA and tech giants push faster shift to quantum-safe encryption",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed US guidance on Wednesday to adopt NIST's post-quantum cryptography standards, while the NSA urged an immediate speed-up after AI companies privately disclosed findings about some encryption systems. Officials said there is no immediate, widespread threat, but the warning rattled crypto markets: Bitcoin fell roughly 11% overnight to its lowest level since September 2024, with about $1.8 billion in positions liquidated.",
+      "source": "Decrypt via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html"
     },
     {
       "tag": "Chips",
-      "headline": "AI hardware stocks slump on soft outlooks",
-      "summary": "A string of AI infrastructure suppliers fell Wednesday despite beating estimates. Marvell dropped about 8% as investors balked at its pending $115 billion Lumentum purchase, Credo sank roughly 11% on weaker margin guidance and MongoDB fell about 11% on slowing growth. The selloff dragged on the Nasdaq a day after a strong AI-led rally.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
+      "headline": "Huang testifies publicly before Senate today",
+      "summary": "Nvidia CEO Jensen Huang appears before the Senate Banking Committee Thursday after a marathon closed-door session with House leaders and reports of DOJ subpoenas in chip-smuggling probes. His prepared remarks say he does not believe Nvidia diverted chips to China and commit to fighting smuggling. Nvidia shares fell about 3% Wednesday and were slightly lower before the bell.",
+      "source": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
     },
     {
-      "tag": "Startups",
-      "headline": "Flock to cut 28% of staff amid surveillance backlash",
-      "summary": "License-plate-camera company Flock is laying off more than a quarter of its workforce, about 350 people, according to an internal email. It follows an October buyout that shrank staff by roughly 18%, as the company faces privacy lawsuits and lost contracts.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Jio and Accenture form $480M enterprise AI venture",
-      "summary": "Reliance's Jio Platforms and Accenture are each putting $240 million into a joint venture to build AI products that automate business operations, aimed at US and European companies. Operations are slated to begin in mid-to-late 2027.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+      "tag": "Software",
+      "headline": "Salesforce sinks on outlook despite strong quarter",
+      "summary": "Salesforce beat third-quarter estimates with $11.63 billion in revenue, up 13%, and announced a broader partnership with OpenAI, but its fourth-quarter revenue and profit guidance came in below Wall Street's expectations. Shares fell around 10% in extended trading as investors weigh whether AI rivals threaten its core business. Snowflake moved the other way, rising after a revenue beat, raised forecast and expanded Microsoft deal.",
+      "source": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
     },
     {
       "tag": "AI",
-      "headline": "Amazon releases Ergo, its first open-weight model",
-      "summary": "At AWS re:Invent, Amazon introduced Ergo, a 1.1-trillion-parameter mixture-of-experts model aimed at coding and agent work, priced at $1 per million input tokens on Bedrock. Its license limits use by large resellers. AWS also announced a Trainium3SR chip package, which helped lift Amazon shares Tuesday.",
+      "headline": "AWS brings Claude on-premises for the first time",
+      "summary": "At re:Invent, Amazon said customers can run Anthropic's Claude inside their own data centers through AWS AI Factories, managed systems built on Trainium or Nvidia chips. A new Claude Managed Agents service for Bedrock lets companies run AI agents within their own AWS setup. The move targets banks, governments and other regulated groups that keep sensitive data in-house.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     },
     {
       "tag": "Security",
-      "headline": "OpenAI's Astra models beat the UK's hardest cyber test",
-      "summary": "The UK AI Security Institute said GPT-6 Astra and GPT-6.2 Astra solved its toughest simulated network-attack range in every completed run when safeguards were disabled, with the fastest run taking just over five hours for about $50. An older OpenAI model failed every attempt. The result sharpens worries about AI-driven hacking, echoed in a new CISA advisory on agentic attack tools.",
-      "source": "UK AI Security Institute",
-      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      "headline": "Perplexity details an autonomous AI hacking attempt",
+      "summary": "Perplexity published a post-mortem on a November attack in which an AI-driven tool harvested credentials and tried to take over its Amazon Bedrock account. The company says it blocked the attack and found at least two other firms targeted for access to frontier AI models, an early real-world case of automated AI-on-AI intrusion.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
     },
     {
       "tag": "Gadgets",
-      "headline": "Meta's $299 Muse Charm AI keychain goes on sale",
-      "summary": "Meta began selling the Muse Charm, a keychain-sized AI companion with a small OLED screen, cameras and a year of Verizon 5G included, with retail availability starting Dec. 3. It cannot make phone calls and is set up through Meta's Muse app.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+      "headline": "iPhone Duo hit by replacement-screen shortage",
+      "summary": "Apple stores are running short of replacement screens for the iPhone Duo, Apple's first foldable, which has seen many reports of cracked displays. Apple has shifted from swapping whole units to repairs and told staff the shortage should ease soon. Despite the troubles, research cited by TechCrunch says the Duo is outselling Samsung's foldables.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Sanders calls AI a national emergency; Instagram tightens AI labels",
+      "summary": "Sen. Bernie Sanders used a Senate floor speech to call for legislation pausing advanced AI and banning superintelligence, though it is unclear how a pause would work. Separately, Meta said Instagram will limit the reach of realistic AI-generated images and video posted without a disclosure label.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 2 (oil and bitcoin late afternoon)",
-    "summary": "The Dow notched a seventh straight gain on rotation into health care and consumer names while the Nasdaq fell as Nvidia and chip stocks slid, with the 10-year yield above 5% ahead of an expected Fed hike next week.",
+    "asOf": "pre-market, Dec 3 (futures as of ~4:50 AM ET)",
+    "summary": "Futures are lower as investors brace for Huang's Senate testimony, digest Salesforce's soft outlook and watch a crypto sell-off, with the 10-year yield above 5% ahead of an expected Fed hike next week.",
     "indexes": [
       {
-        "name": "Dow",
-        "value": "51,257",
-        "change": "+0.6%"
+        "name": "Dow futures",
+        "value": "51,042",
+        "change": "-0.6%"
       },
       {
-        "name": "S&P 500",
-        "value": "7,401",
-        "change": "-0.04%"
+        "name": "S&P 500 futures",
+        "value": "7,383",
+        "change": "-0.4%"
       },
       {
-        "name": "Nasdaq",
-        "value": "24,689",
-        "change": "-0.5%"
+        "name": "Nasdaq 100 futures",
+        "value": "27,353",
+        "change": "-0.2%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.07%",
+        "value": "5.08%",
         "change": "+0.02"
       },
       {
         "name": "WTI oil",
-        "value": "$87.22",
-        "change": "+0.9%"
+        "value": "$86.01",
+        "change": "-1.1%"
       },
       {
         "name": "Bitcoin",
-        "value": "$59,850",
-        "change": "+0.3%"
+        "value": "$53,800",
+        "change": "-11%"
       }
     ],
     "movers": [
       {
-        "symbol": "M",
-        "name": "Macy's",
-        "change": "-15.4%",
-        "note": "Holiday-quarter guidance disappointed despite raised sales outlook"
+        "symbol": "CRM",
+        "name": "Salesforce",
+        "change": "-10%",
+        "note": "Q4 guidance below estimates despite a quarterly beat"
       },
       {
-        "symbol": "BOX",
-        "name": "Box",
-        "change": "+8.5%",
-        "note": "Revenue and earnings beat its own guidance"
-      },
-      {
-        "symbol": "ALAB",
-        "name": "Astera Labs",
-        "change": "-8.3%",
-        "note": "Caught in the AI hardware selloff"
+        "symbol": "SNOW",
+        "name": "Snowflake",
+        "change": "+8%",
+        "note": "Revenue beat, raised forecast, expanded Microsoft deal"
       },
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-3%",
-        "note": "DOJ subpoenas and congressional scrutiny over China"
+        "change": "-1.3%",
+        "note": "Slipping ahead of Huang's Senate testimony"
       },
       {
-        "symbol": "AMGN",
-        "name": "Amgen",
-        "change": "+3.4%",
-        "note": "Led Dow gainers in rotation to defensives"
+        "symbol": "MSTR",
+        "name": "Strategy",
+        "change": "",
+        "note": "Bitcoin holder in focus as crypto plunges"
       }
     ],
-    "source": "investingLive",
-    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/"
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   "other": [
     {
-      "tag": "US",
-      "headline": "Supreme Court appears split on AR-15 bans",
-      "summary": "Justices heard arguments Wednesday on challenges to assault-weapons bans in Illinois and Connecticut, and seemed divided over whether the laws violate the Second Amendment. A ruling is expected by summer.",
-      "source": "AP",
-      "url": "https://www.wsls.com/news/politics/2026/12/02/the-latest-supreme-court-will-hear-assault-weapons-ban-case/"
-    },
-    {
-      "tag": "Business",
-      "headline": "Tributes pour in for Warren Buffett",
-      "summary": "Business and political leaders including Jamie Dimon, Tim Cook, Sundar Pichai and Barack Obama paid tribute Wednesday to Buffett, who died Tuesday at 96 after building Berkshire Hathaway into a company worth about $1.2 trillion. Greg Abel, who took over as CEO in January, now leads Berkshire without its founder; Class B shares slipped about 1%.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
-    },
-    {
-      "tag": "Business",
-      "headline": "Private hiring slows slightly in November, ADP says",
-      "summary": "Private employers added 76,000 jobs, just under the 80,000 expected, and October was revised down to 67,000. Markets still see a quarter-point Fed hike next week as the base case, with Friday's jobs report the next test.",
-      "source": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/"
+      "tag": "World",
+      "headline": "More tankers hit mines in Strait of Hormuz, Iran says",
+      "summary": "Iran's Revolutionary Guard navy said tankers caught fire after striking naval mines in the strait despite US military escorts, keeping oil markets on edge. US Treasury Secretary Scott Bessent said Washington's campaign to cut off Iran's economy is working, citing halted oil trade and a record-low currency.",
+      "source": "U.S. News / Reuters",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz"
     },
     {
       "tag": "World",
-      "headline": "US says Iran's economy is buckling under pressure",
-      "summary": "Treasury Secretary Scott Bessent said the campaign to isolate Iran is working, pointing to halted oil trade and a record-low currency, as tanker attacks near the Strait of Hormuz keep oil prices elevated.",
+      "headline": "Rubio warns Ukraine war could spread as Russia strikes Kharkiv",
+      "summary": "At a NATO meeting in Brussels, Secretary of State Marco Rubio warned the war risks spilling into a wider conflict. A Russian strike on a Kharkiv bus station killed at least six people, and Ukraine said a key bridge in Cherkasy was hit.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/"
+      "url": "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/"
+    },
+    {
+      "tag": "World",
+      "headline": "Eisenkot reaches coalition deals in Israel",
+      "summary": "Prime Minister-designate Gadi Eisenkot said he has agreements with all parties in the opposition-led Change Bloc, clearing the way for a new Israeli government.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
     },
     {
       "tag": "US",
-      "headline": "House passes new Epstein files bill 419-4",
-      "summary": "The Epstein Files Transparency Act II would give victims and state prosecutors new ways to force release of remaining government files. It now goes to the Senate.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote"
+      "headline": "Trump lifts Azerbaijan sanctions, says Turkey will drop S-400s",
+      "summary": "After meeting Azerbaijan's president at the White House, President Trump said he is permanently removing sanctions on Azerbaijan and that Turkey agreed to give up its Russian S-400 air defenses in exchange for F-35 fighter jets.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html"
     },
     {
-      "tag": "Sports",
-      "headline": "MLB locks out players as labor deal expires",
-      "summary": "Major League Baseball began a lockout at 12:01 a.m. Wednesday after talks on a new labor agreement ended without a deal, freezing offseason transactions involving major league players.",
-      "source": "US News America",
-      "url": "https://usnewsamerica.com/mlb-to-lock-out-players-at-1201-a-m-on-december-2-after-labor-talks-end-without-a-deal/"
+      "tag": "US",
+      "headline": "Senate Democrats keep Schumer as leader",
+      "summary": "Senate Democrats chose Chuck Schumer over Chris Van Hollen, 38-12, in a closed-door vote to lead their caucus in the new Congress.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
+    },
+    {
+      "tag": "Business",
+      "headline": "Jobs data in focus ahead of Friday's report",
+      "summary": "Weekly jobless claims, Challenger layoffs and the ISM services index are due today, following ADP's report of 76,000 private jobs added in November. The government's November payrolls report comes Friday, with markets pricing in a Fed rate hike next week.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
     }
   ]
 }
