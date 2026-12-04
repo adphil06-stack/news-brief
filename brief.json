@@ -1,177 +1,171 @@
 {
-  "date": "2026-12-03",
-  "dateLabel": "Thursday, December 3, 2026",
-  "updated": "4:15 PM CT, Dec 3",
+  "date": "2026-12-04",
+  "dateLabel": "Friday, December 4, 2026",
+  "updated": "6:16 AM CT, Dec 4",
   "glance": [
-    "Stocks end mixed: Dow -0.2% snaps a seven-day win streak, S&P 500 flat at 7,405, Nasdaq +0.3%.",
-    "Cybersecurity stocks surge 11-14% while Bitcoin hits a two-year low near $52,000 after the NSA and big tech warned AI could threaten encryption.",
-    "Tesla's chair tells shareholders SpaceX merger talks are progressing but no deal is guaranteed.",
-    "Huang concedes Nvidia chips were likely smuggled to China; Senate panel says it will widen its probe.",
-    "Congress still has no deal to avoid a Dec. 11 shutdown amid a fight over Iran war funding."
+    "Nasdaq-100 futures sink about 2% after a WSJ report that OpenAI's revenue is running roughly 20% below its internal targets.",
+    "Bitcoin slides to about $50,300, its lowest in over two years, as AI-driven encryption fears keep spreading.",
+    "Nvidia, AMD and Micron fall 3-4% premarket as AI sentiment sours on the heels of Huang's Senate grilling.",
+    "November jobs report lands at 7:30 AM CT; economists expect about 90,000 jobs and 4.1% unemployment.",
+    "Iran threatens AI data centers as fighting around the Strait of Hormuz escalates."
   ],
   "tech": [
     {
-      "tag": "Security",
-      "headline": "Encryption alarm sinks Bitcoin, lifts cybersecurity stocks",
-      "summary": "A day after the NSA said AI-driven discoveries combined with quantum computing could threaten today's cryptography, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urged a fast move to NIST's post-quantum standards. Officials stress there is no immediate, widespread threat, but Bitcoin fell to a two-year low around $52,000, while Zscaler, Palo Alto Networks, CrowdStrike and Cloudflare each jumped 13-14% on expectations of a security upgrade cycle.",
-      "source": "Kiplinger",
-      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+      "tag": "AI",
+      "headline": "Report of OpenAI revenue shortfall rattles AI stocks",
+      "summary": "The Wall Street Journal reported Thursday that OpenAI ended November with annualized revenue near $50 billion, roughly flat from two months earlier and close to 20% below its internal fourth-quarter goals. Coverage pointed to a cool reception for its latest model, slower consumer and enterprise spending, and tougher competition from Anthropic. The report lands as OpenAI is said to be preparing for a possible public listing, and it sent AI-linked futures and Asian chip stocks sharply lower overnight.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
     },
     {
-      "tag": "Big Tech",
-      "headline": "Tesla and SpaceX merger talks advance, but no deal yet",
-      "summary": "At Tesla's shareholder meeting near Austin, board chair Robyn Denholm said special committees at both companies are making progress but cannot promise an agreement; CNBC reported the sides hope to announce a deal by Christmas. Hurdles include approval by both shareholder bases, possible dilution and the risk Tesla would have to shed its China business because SpaceX is a defense contractor.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+      "tag": "Security",
+      "headline": "Bitcoin hits two-year low as encryption scare deepens",
+      "summary": "Bitcoin fell roughly 10% overnight to around $50,300 early Friday, extending its slide after eight major tech firms urged a fast move to quantum-resistant encryption on Wednesday. Cloudflare pulled its full post-quantum transition target forward from 2029 to 2027, and Germany's BSI cyber agency also urged faster migration. Officials say there's no immediate widespread threat, but crypto markets are treating the warnings as a risk to the security of older wallets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-openai-094235451.html"
     },
     {
       "tag": "Chips",
-      "headline": "Huang concedes Nvidia chips were likely smuggled to China",
-      "summary": "Testifying before the Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged its AI chips have likely reached China through smuggling, blaming a complex supply chain while denying any intentional diversion and pledging to fight it. House leaders said a day earlier that Nvidia's general counsel contradicted parts of Huang's account, and the Senate panel now says it will expand its investigation. Nvidia shares closed down 0.8%.",
-      "source": "AP / CBS News",
-      "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+      "headline": "Nvidia slides premarket after a rough week in Washington",
+      "summary": "Nvidia shares fell close to 4% in extended trading, joined by AMD and Micron, as the OpenAI report piled onto fallout from CEO Jensen Huang's Senate testimony about chips diverted to China. Separately, CNBC reported documents showing a Chinese satellite firm used Nvidia A800 GPUs to train a model on imagery from a satellite family Iran has reportedly bought into, adding to lawmakers' scrutiny.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
     },
     {
-      "tag": "Software",
-      "headline": "Salesforce falls on soft outlook; Snowflake reverses",
-      "summary": "Salesforce beat third-quarter estimates with $11.6 billion in revenue and expanded its OpenAI partnership, but weak fourth-quarter guidance, partly blamed on currency swings, sent shares down about 5%. Snowflake, which jumped premarket on a beat and bigger Microsoft deal, ended the day down nearly 5%.",
-      "source": "Kiplinger",
-      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+      "tag": "Big Tech",
+      "headline": "Meta weighs a phone-like device and revives smartwatch plans",
+      "summary": "Meta CTO Andrew Bosworth told Bloomberg the company would consider a larger rectangular touchscreen device resembling a smartphone, citing media viewing and Apple's coming foldable iPhone. Meta is also reviving a smartwatch, with its Muse AI agent pitched as the reason to buy one. The comments came as Meta's $299 Muse Charm wearable launched in the US.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/"
     },
     {
-      "tag": "AI",
-      "headline": "AWS brings Claude on-premises and adds managed agents",
-      "summary": "At re:Invent, Amazon said customers can run Anthropic's Claude models in their own data centers through AWS AI Factories, built on Trainium or Nvidia chips, with deployments taking roughly three to six months. A new Claude Managed Agents preview on Bedrock runs long-lived agents inside customers' AWS accounts. The pitch targets banks, governments and other regulated buyers.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      "tag": "Startups",
+      "headline": "Baseten raises $3 billion even as Nscale delays its IPO",
+      "summary": "AI inference startup Baseten, backed by Nvidia, raised $3 billion in two tranches at valuations of $26 billion and $30 billion, bringing its total funding past $5 billion. On the same day, Bloomberg reported that UK AI cloud firm Nscale pushed its planned IPO into 2027 as investor confidence in AI infrastructure wavers.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
     },
     {
-      "tag": "AI",
-      "headline": "Anthropic pauses next-model training at least six weeks",
-      "summary": "CEO Dario Amodei said this week that Anthropic is delaying training of its next model to strengthen security and alignment, not because of a specific incident, and may extend the pause if progress falls short by January. The move came with a long essay calling for an industry slowdown and federal AI rules.",
-      "source": "PBS NewsHour / AP",
-      "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+      "tag": "Big Tech",
+      "headline": "Amazon books 120 more Blue Origin launches for its satellite network",
+      "summary": "Amazon bought 120 additional New Glenn launches from Blue Origin, with a dedicated launch pad, to deploy its Leo internet satellites starting in 2029. The deal deepens Amazon's bet on competing with SpaceX's Starlink.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin"
     },
     {
-      "tag": "Security",
-      "headline": "Perplexity details an autonomous AI hacking attempt",
-      "summary": "Perplexity published a post-mortem on a November attack in which an AI-driven tool harvested credentials and tried to take over its Amazon Bedrock account. The company says it blocked the attack and found at least two other firms targeted for access to frontier AI models.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      "tag": "Policy",
+      "headline": "UK plans to ban public bodies from paying ransomware gangs",
+      "summary": "The UK government plans legislation barring public-sector organizations and critical infrastructure operators from paying ransomware demands, along with new incident-reporting rules. The aim is to make British targets less profitable for attackers.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 3",
-    "summary": "Stocks clawed back from a sharp early drop to finish mixed, as a cybersecurity rally offset losses in crypto-linked shares and Salesforce; the Dow snapped a seven-day winning streak ahead of Friday's jobs report and an expected Fed hike next week.",
+    "asOf": "pre-market, Dec 4 (about 4:20 AM CT)",
+    "summary": "Futures are down, led by a roughly 2% drop in Nasdaq-100 futures, as the OpenAI revenue report and a Bitcoin sell-off hit tech ahead of the November jobs report; Thursday ended mixed with the S&P 500 near 7,405.",
     "indexes": [
       {
-        "name": "Dow",
-        "value": "51,156",
+        "name": "Dow futures",
+        "value": "51,123",
         "change": "-0.2%"
       },
       {
-        "name": "S&P 500",
-        "value": "7,405",
-        "change": "+0.1%"
+        "name": "S&P futures",
+        "value": "7,351",
+        "change": "-0.9%"
       },
       {
-        "name": "Nasdaq",
-        "value": "24,773",
-        "change": "+0.3%"
+        "name": "Nasdaq-100 fut.",
+        "value": "27,094",
+        "change": "-2.0%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.09%",
-        "change": "+0.02"
+        "value": "5.08%",
+        "change": ""
       },
       {
         "name": "WTI oil",
-        "value": "$85",
-        "change": ""
+        "value": "$82.76",
+        "change": "-1.9%"
       },
       {
         "name": "Bitcoin",
-        "value": "$52,100",
-        "change": ""
+        "value": "$50,500",
+        "change": "-4.3%"
       }
     ],
     "movers": [
       {
-        "symbol": "ZS",
-        "name": "Zscaler",
-        "change": "+14.2%",
-        "note": "Cybersecurity rally after encryption warning"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-3.8%",
+        "note": "OpenAI report and Huang testimony fallout"
       },
       {
-        "symbol": "PANW",
-        "name": "Palo Alto Networks",
-        "change": "+14.2%",
-        "note": "Security upgrade demand expected"
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "-3%",
+        "note": "AI chip sell-off premarket"
       },
       {
-        "symbol": "CRWD",
-        "name": "CrowdStrike",
-        "change": "+13.6%",
-        "note": "Cybersecurity rally"
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "-3%",
+        "note": "AI memory demand worries"
       },
       {
-        "symbol": "MARA",
-        "name": "MARA Holdings",
-        "change": "-9.5%",
-        "note": "Bitcoin miner hit as BTC hits two-year low"
-      },
-      {
-        "symbol": "CRM",
-        "name": "Salesforce",
-        "change": "-4.9%",
-        "note": "Q4 guidance below expectations"
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "change": "-1.8%",
+        "note": "OpenAI partner hit by revenue report"
       }
     ],
-    "source": "Kiplinger",
-    "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   },
   "other": [
     {
-      "tag": "US",
-      "headline": "Shutdown deadline looms over Iran war funding fight",
-      "summary": "Government funding runs out Dec. 11, and some Democrats say they won't back a bill that funds the Iran war. Senate Majority Leader John Thune called talks a work in progress; one compromise would bar offensive strikes on Iran without congressional approval.",
-      "source": "Yahoo News",
-      "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
-    },
-    {
-      "tag": "World",
-      "headline": "Russian strikes hit Kyiv for a third straight day",
-      "summary": "A daytime strike on a Kyiv shopping center killed at least five people, bringing the three-day toll in the capital to at least 20, and a drone damaged the German embassy, prompting Berlin to summon Russia's ambassador. The attacks come as Moscow takes part in US-led peace talks.",
-      "source": "Westfair / CNN",
-      "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-3-3/"
-    },
-    {
-      "tag": "US",
-      "headline": "Supreme Court appears ready to strike down AR-15 bans",
-      "summary": "In arguments over bans in Connecticut and Cook County, Illinois, several conservative justices signaled skepticism of the laws. A ruling is expected by the end of June.",
-      "source": "Westfair / CNN",
-      "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-3-3/"
-    },
-    {
-      "tag": "World",
-      "headline": "Iran resumes attacks in the Strait of Hormuz",
-      "summary": "Iran said more tankers struck mines in the strait despite US escorts, though oil prices still eased Thursday as the US says its economic pressure campaign is working.",
-      "source": "U.S. News / Reuters",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz"
-    },
-    {
       "tag": "Business",
-      "headline": "Job cuts rise ahead of Friday's jobs report",
-      "summary": "Challenger reported more than 75,000 announced US job cuts in November, up 6% from a year ago, and ADP said private employers added 76,000 jobs. The government's November jobs report is due Friday.",
+      "headline": "November jobs report due this morning",
+      "summary": "Economists expect payrolls rose about 90,000 in November, down from 165,000 in October, with unemployment steady at 4.1%. Markets are pricing in a quarter-point Fed rate increase at next week's meeting, which ends Dec. 9.",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
     },
     {
-      "tag": "Health",
-      "headline": "Proposed school meal rules add protein requirements",
-      "summary": "HHS Secretary Robert F. Kennedy Jr. and USDA Secretary Brooke Rollins proposed requiring protein at school breakfast and more at lunch; USDA estimates added costs of $4 billion to $8 billion over five years.",
-      "source": "Westfair / CNN",
-      "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-3-3/"
+      "tag": "World",
+      "headline": "Iran threatens AI data centers as Hormuz fighting escalates",
+      "summary": "Iran's Revolutionary Guard warned it could target AI data centers in the region as Iranian forces struck commercial ships around the Strait of Hormuz. The threats add to pressure on oil markets and Gulf tech infrastructure.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/3/headlines"
+    },
+    {
+      "tag": "US",
+      "headline": "Shutdown deadline a week away with no funding deal",
+      "summary": "Government funding runs out Dec. 11, and Congress remains split over Democratic demands to limit money for offensive operations against Iran. Sen. Susan Collins has floated a compromise funding munitions but not new offensive operations.",
+      "source": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    },
+    {
+      "tag": "World",
+      "headline": "Russian strikes kill more than two dozen in Ukraine",
+      "summary": "Russian attacks killed over 24 people in Ukraine, and a strike damaged the German Embassy in Kyiv, as bombardment of the capital continued.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/3/headlines"
+    },
+    {
+      "tag": "World",
+      "headline": "Migrant boat disaster off Mauritania kills at least 224",
+      "summary": "At least 224 migrants died when a boat bound for Spain's Canary Islands capsized off the coast of Mauritania, one of the deadliest incidents on the Atlantic route.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/3/headlines"
+    },
+    {
+      "tag": "Science",
+      "headline": "November becomes first month above 2C of warming",
+      "summary": "Copernicus data show the global average temperature in November ran more than 2 degrees Celsius above preindustrial levels, the first month on record to cross that threshold, with the month on course to be the hottest November recorded.",
+      "source": "Down To Earth",
+      "url": "https://www.downtoearth.org.in/climate-change/global-temperatures-breach-2c-as-november-2026-on-course-to-become-the-hottest-on-record"
     }
   ]
 }
