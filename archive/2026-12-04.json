@@ -1,177 +1,177 @@
 {
   "date": "2026-12-04",
   "dateLabel": "Friday, December 4, 2026",
-  "updated": "11:20 AM CT, Dec 4",
+  "updated": "4:15 PM CT, Dec 4",
   "glance": [
-    "The US unexpectedly lost 6,000 jobs in November against forecasts of about 90,000 gained; unemployment dipped to 4.0%.",
-    "Nasdaq drops more than 2% and the S&P 500 about 1% as the OpenAI revenue report hits AI stocks; the Dow is flat.",
-    "Nvidia falls 5% or more amid scrutiny of its delayed quarterly filing; Broadcom and Oracle slide over 6%.",
-    "Bitcoin hovers near $51,500, its lowest level in more than two years.",
-    "Senators say a funding deal is possible before the Dec. 11 shutdown deadline; Fed decides rates Dec. 9."
+    "AI stocks sink into the close: Nasdaq -2.4%, S&P 500 -1.5%, Dow -0.8%, erasing the week's gains for the S&P.",
+    "Nvidia falls nearly 8% after a report it will again delay its quarterly 10-Q filing.",
+    "OpenAI's annualized revenue reportedly stalled near $50 billion in November, hitting Oracle, CoreWeave and other AI suppliers.",
+    "Bitcoin drops below $50,000 for the first time in about two years amid AI-encryption worries.",
+    "US unexpectedly shed 6,000 jobs in November; John Bolton sentenced to six months for keeping classified material."
   ],
   "tech": [
     {
+      "tag": "Chips",
+      "headline": "Nvidia plunges nearly 8% on report of another delayed 10-Q",
+      "summary": "Nvidia shares fell about 7.8% after Semafor reported the chipmaker would again miss the deadline for its quarterly filing, days after its CFO said the work was nearly done. The delay comes as Nvidia faces scrutiny over chips reaching China, and it dragged AMD down more than 7% too. A late filing at the world's most valuable chipmaker raises questions about what is holding it up.",
+      "source": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    },
+    {
       "tag": "AI",
-      "headline": "OpenAI revenue report drags AI stocks lower for a second day",
-      "summary": "A Wall Street Journal report that OpenAI ended November with annualized revenue near $50 billion, flat over two months and roughly 20% below internal fourth-quarter targets, kept pressure on AI-linked shares after the open. Coverage tied part of the shortfall to a lukewarm reception for its latest model and stiffer competition. Oracle, Broadcom and Microsoft were among the hardest-hit names, and the selling spilled into newly public Anthropic.",
+      "headline": "OpenAI revenue stall drags the AI trade down for a second day",
+      "summary": "A Wall Street Journal report said OpenAI ended November at roughly a $50 billion annualized revenue run rate, about flat with the end of the third quarter and well below internal targets. Companies tied to OpenAI's spending plans fell hard, including Oracle (-9.5%), CoreWeave (-12%) and Nebius (-11.5%). Bloomberg separately reported OpenAI told staff to make revenue its top priority ahead of a possible IPO.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
     },
     {
-      "tag": "Chips",
-      "headline": "Nvidia slides as its delayed quarterly filing draws scrutiny",
-      "summary": "Nvidia shares fell between 5% and 7% in morning trading. The company broke with its usual practice and has not yet filed its 10-Q, which had been expected around this week, amid reported SEC and congressional questions over its disclosures and alleged indirect chip sales to China. The pressure follows CEO Jensen Huang's tense Senate Banking Committee appearance on Thursday.",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/64eb3ef9-5df3-4443-9ea6-ceff03ed785d"
+      "tag": "Policy",
+      "headline": "Huang admits Nvidia chips were smuggled to China",
+      "summary": "At a bipartisan Senate grilling this week, Nvidia CEO Jensen Huang denied knowingly selling restricted chips to a reported intermediary but acknowledged some of its chips had leaked through the supply chain to China. He said Nvidia would add mandatory monitoring for systems operating outside the US. Lawmakers from both parties are weighing tougher export enforcement.",
+      "source": "Reuters",
+      "url": "https://reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03"
+    },
+    {
+      "tag": "Security",
+      "headline": "US agencies and tech giants push post-quantum encryption",
+      "summary": "The NSA, CISA and the White House cyber office urged federal agencies to move to post-quantum cryptography by 2030, with Amazon, Apple, Google, Microsoft and Oracle endorsing the push. The advisory said recent AI-driven cryptography advances pose no immediate widespread threat. Coinbase declared an internal 'Code Red' to speed its own upgrade, and the fears helped push bitcoin below $50,000.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic to join the Nasdaq-100 on Dec. 21",
+      "summary": "Nasdaq said Anthropic, which began trading Nov. 19, will enter the Nasdaq-100 before the open on Dec. 21 under fast-entry rules. Inclusion will force index funds to buy the shares. The stock slipped Friday along with other AI names.",
+      "source": "Bloomberg",
+      "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
     },
     {
       "tag": "Startups",
       "headline": "Cognition raises over $3 billion at a $78 billion valuation",
-      "summary": "Cognition, maker of the Devin AI coding agent, raised more than $3 billion from investors including Founders Fund, General Catalyst and Lightspeed, up from a $48 billion valuation just three months ago. The company says its annualized revenue has climbed past $1.4 billion. The round shows investors still paying up for AI coding tools even as broader AI sentiment wobbles.",
+      "summary": "AI coding startup Cognition raised more than $3 billion led by Founders Fund, roughly tripling its valuation from May. Annualized revenue reportedly hit $1.4 billion. It shows investors still paying up for AI apps with real revenue even as infrastructure stocks wobble.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
     },
     {
       "tag": "Security",
-      "headline": "Bitcoin sits at two-year low as encryption fears spread",
-      "summary": "Bitcoin traded around $51,500, near its lowest level in more than two years, as worries that AI-driven discoveries could weaken current encryption keep weighing on crypto. The same fears lifted cybersecurity stocks, with Fortinet and Akamai up roughly 8% in early trading.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Meta weighs a phone-like device and revives smartwatch plans",
-      "summary": "Meta CTO Andrew Bosworth told Bloomberg the company would consider a larger touchscreen device resembling a smartphone, and that it is reviving a smartwatch built around its Muse AI agent. The comments came as Meta's $299 Muse Charm wearable launched in the US.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Baseten raises $3 billion even as Nscale delays its IPO",
-      "summary": "Nvidia-backed AI inference startup Baseten raised $3 billion at valuations up to $30 billion. The same day, UK AI cloud firm Nscale reportedly pushed its IPO into 2027 as confidence in AI infrastructure wavers.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
-    },
-    {
-      "tag": "Policy",
-      "headline": "UK plans to ban public bodies from paying ransomware gangs",
-      "summary": "Britain plans legislation barring public-sector organizations and critical infrastructure operators from paying ransomware demands, plus new incident-reporting rules, to make UK targets less profitable for attackers.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+      "headline": "21-year-old Linux flaw lets attackers slip past IPv6 firewalls",
+      "summary": "A critical Netfilter bug (CVSS 9.1) dating to 2006 can let unauthenticated attackers bypass IPv6 firewall rules on Linux systems. Patched kernels are out across supported branches. Admins should update promptly or disable IPv6 where it is not needed.",
+      "source": "Slashdot",
+      "url": "https://it.slashdot.org/story/26/12/03/2213233/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules"
     }
   ],
   "markets": {
-    "asOf": "9:15 AM CT, Dec 4 (intraday)",
-    "summary": "Tech is selling off on the OpenAI revenue report and Nvidia worries, while a surprise drop in payrolls pulled yields lower and kept the Dow roughly flat.",
+    "asOf": "market close, Dec 4 (yield and Bitcoin late-session)",
+    "summary": "Tech led a broad index decline as Nvidia's filing delay and OpenAI's stalled revenue hit AI stocks, though more S&P 500 stocks rose than fell and yields eased after the weak jobs report.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "51,174",
-        "change": "+0.03%"
+        "value": "50,760",
+        "change": "-0.8%"
       },
       {
         "name": "S&P 500",
-        "value": "7,319",
-        "change": "-1.2%"
+        "value": "7,297",
+        "change": "-1.5%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,167",
-        "change": "-2.5%"
+        "value": "24,186",
+        "change": "-2.4%"
       },
       {
         "name": "10-yr yield",
-        "value": "",
-        "change": ""
+        "value": "5.01%",
+        "change": "-0.06"
       },
       {
         "name": "WTI oil",
-        "value": "$82.71",
-        "change": "-2.0%"
+        "value": "$82.94",
+        "change": "-1.7%"
       },
       {
         "name": "Bitcoin",
-        "value": "$51,500",
-        "change": ""
+        "value": "$49,400",
+        "change": "-3.6%"
       }
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "-5.2%",
-        "note": "Delayed 10-Q and China chip scrutiny"
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "change": "-12.2%",
+        "note": "AI cloud sell-off on OpenAI revenue report"
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": "-6.2%",
-        "note": "Chip sell-off on OpenAI revenue report"
+        "symbol": "NBIS",
+        "name": "Nebius Group",
+        "change": "-11.5%",
+        "note": "Neocloud stocks hit by OpenAI growth worries"
       },
       {
         "symbol": "ORCL",
         "name": "Oracle",
-        "change": "-6.9%",
-        "note": "OpenAI cloud exposure under pressure"
+        "change": "-9.5%",
+        "note": "Large data-center deal with OpenAI"
       },
       {
-        "symbol": "FTNT",
-        "name": "Fortinet",
-        "change": "+7.8%",
-        "note": "Cybersecurity bid on encryption worries"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-7.8%",
+        "note": "Report of another delayed 10-Q filing"
       },
       {
-        "symbol": "SWKS",
-        "name": "Skyworks",
-        "change": "+9.0%",
-        "note": "Top S&P gainer; no specific news"
+        "symbol": "ULTA",
+        "name": "Ulta Beauty",
+        "change": "+5.9%",
+        "note": "Quarterly beat and raised full-year outlook"
       }
     ],
-    "source": "Sharecast via The Library Estate",
-    "url": "https://thelibraryestate.com/united-states-markets-mid-morning-update-nasdaq-tumbles-as-payrolls-miss-and-ai-stocks-slide-dec-4-2026/"
+    "source": "Kiplinger / AP",
+    "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
   },
   "other": [
     {
       "tag": "Business",
       "headline": "US unexpectedly lost 6,000 jobs in November",
-      "summary": "Payrolls fell by 6,000 versus forecasts for a gain of about 90,000, with leisure and hospitality shedding 31,000 jobs, while October was revised to 144,000. Unemployment slipped to 4.0% as fewer people sought work, and wage growth cooled to 0.2%. Treasury yields fell ahead of the Fed's Dec. 9 rate decision.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-    },
-    {
-      "tag": "US",
-      "headline": "Senators see a path to avoid a shutdown",
-      "summary": "Senators from both parties said a deal is possible before funding runs out Dec. 11, and Majority Leader John Thune set a procedural vote for early next week. Democrats still want limits on Iran war spending included.",
-      "source": "US News America",
-      "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
-    },
-    {
-      "tag": "US",
-      "headline": "Minnesota recount gives Democrats 260 House seats",
-      "summary": "A recount upheld Democrat Jake Johnson's narrow win over Republican Brad Finstad in Minnesota's 1st District, giving Democrats their largest House majority since 1990.",
+      "summary": "Employers cut 6,000 jobs versus forecasts for about 90,000 gains, and September and October were revised down by a combined 78,000. Unemployment slipped to 4.0% as people left the labor force. The Fed meets Dec. 9 with markets still pricing a rate move.",
       "source": "AP",
-      "url": "https://apnews.com/article/minnesota-house-recount-finstad-johnson-82cf2d0c9ab5acfe11a800e54cb0e369"
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "US",
+      "headline": "John Bolton sentenced to six months in prison",
+      "summary": "Former national security adviser John Bolton was sentenced in Maryland federal court for keeping classified information, after pleading guilty. The judge said probation would not be enough.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Supreme Court lets Nidal Hasan execution proceed",
+      "summary": "The justices declined to halt Saturday's planned firing-squad execution of the former Army major convicted in the 2009 Fort Hood attack that killed 13. It would be the first US military execution since 1961.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Blast at Russia's main nuclear weapons lab kills five",
+      "summary": "An explosion and fire at the Sarov nuclear research center killed five people. Officials called it an accident in an experimental munitions shop and said no radiation was released.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
     },
     {
       "tag": "World",
       "headline": "Houthi strike in Saudi Arabia kills Syrian officers",
-      "summary": "A Houthi attack on a Saudi military base killed Syria's navy commander and three other Syrian officers, officials said, widening the regional conflict tied to the Iran war. Iran has also threatened AI data centers as fighting around Hormuz intensifies.",
+      "summary": "A Houthi attack inside Saudi Arabia killed several Syrian officers, widening the regional fallout from Yemen's conflict.",
       "source": "AP",
       "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
     },
     {
-      "tag": "World",
-      "headline": "Russia and Ukraine trade massive drone attacks",
-      "summary": "Russia said it downed more than 900 Ukrainian drones overnight, after Russian strikes killed at least 24 people in Ukraine, including 10 in Kyiv, and damaged the German embassy. Secretary of State Rubio told NATO allies Moscow is not serious about peace.",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14"
-    },
-    {
-      "tag": "Science",
-      "headline": "November becomes first month above 2C of warming",
-      "summary": "Copernicus data show November's global average temperature ran more than 2 degrees Celsius above preindustrial levels, the first month on record to cross that mark.",
-      "source": "Down To Earth",
-      "url": "https://www.downtoearth.org.in/climate-change/global-temperatures-breach-2c-as-november-2026-on-course-to-become-the-hottest-on-record"
+      "tag": "Health",
+      "headline": "Flu season accelerates across the US",
+      "summary": "The CDC reported 30 states at high or very high flu activity last week, nearly double the week before. It estimates at least 6.4 million illnesses and 4,800 deaths so far this season.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
     }
   ]
 }
