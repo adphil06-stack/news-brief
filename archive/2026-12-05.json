@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "dateLabel": "Saturday, December 5, 2026",
+  "updated": "6:19 AM CT, Dec 5",
+  "glance": [
+    "Weekend check-in: Friday's AI sell-off left the Nasdaq down 2.4% and the S&P 500 down 1.5%, wiping out the week's gains.",
+    "Nvidia sank 7.8% on a report it will again delay its quarterly 10-Q; the Philadelphia chip index fell about 6.4%.",
+    "Reports that OpenAI's revenue growth stalled in November hit Oracle, CoreWeave and other AI suppliers.",
+    "Amazon is rolling out AI-first Docs, Sheets and Slides apps inside AWS Quick to take on Microsoft 365 and Google Workspace.",
+    "Fort Hood gunman Nidal Hasan is scheduled for execution by firing squad today after the Supreme Court declined to intervene."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Nvidia plunges nearly 8% on report of another delayed 10-Q",
+      "summary": "Nvidia shares fell about 7.8% Friday after Semafor reported the chipmaker would again miss the deadline for its quarterly filing, days after its CFO said the work was nearly done. The Philadelphia Semiconductor Index dropped roughly 6.4% and AMD fell more than 7%. A late filing at the world's most valuable chipmaker, amid scrutiny over chips reaching China, leaves investors heading into the weekend wondering what is holding it up.",
+      "source": "Investing.com",
+      "url": "https://investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI revenue stall drags the AI trade down for a second day",
+      "summary": "A Wall Street Journal report said OpenAI ended November at roughly a $50 billion annualized revenue run rate, about flat with the end of the third quarter and well below internal targets. Companies tied to OpenAI's spending plans fell hard, including Oracle (-9.5%), CoreWeave (-12%) and Nebius (-11.5%). Bloomberg separately reported OpenAI told staff to make revenue its top priority ahead of a possible IPO.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Amazon takes aim at Microsoft 365 with AI-first office apps",
+      "summary": "Amazon is adding document, spreadsheet and slide apps to its AWS Quick workplace AI service, pitching them as 'agent-first' tools where AI assistants do much of the drafting and analysis. It is Amazon's most direct challenge yet to Microsoft 365 and Google Workspace in business productivity software. Analysts are skeptical it can quickly dent Microsoft's entrenched position, but it adds pressure on pricing for AI add-ons.",
+      "source": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/amazon-takes-aim-at-microsoft-with-ai-agent-first-office-apps-7bebdc54-7a5a-4c0e-bf6e-07ea1313d787/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Huang admits Nvidia chips were smuggled to China",
+      "summary": "At a bipartisan Senate grilling this week, Nvidia CEO Jensen Huang denied knowingly selling restricted chips to a reported intermediary but acknowledged some of its chips had leaked through the supply chain to China. He said Nvidia would add mandatory monitoring for systems operating outside the US. Lawmakers from both parties are weighing tougher export enforcement.",
+      "source": "Reuters",
+      "url": "https://reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03"
+    },
+    {
+      "tag": "Security",
+      "headline": "US agencies and tech giants push post-quantum encryption",
+      "summary": "The NSA, CISA and the White House cyber office urged federal agencies to move to post-quantum cryptography by 2030, with Amazon, Apple, Google, Microsoft and Oracle endorsing the push. The advisory said recent AI-driven cryptography advances pose no immediate widespread threat. Coinbase declared an internal 'Code Red' to speed its own upgrade, and the fears helped push bitcoin below $50,000.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic to join the Nasdaq-100 on Dec. 21",
+      "summary": "Nasdaq said Anthropic, which began trading Nov. 19, will enter the Nasdaq-100 before the open on Dec. 21 under fast-entry rules. Inclusion will force index funds to buy the shares. The stock slipped Friday along with other AI names.",
+      "source": "Bloomberg",
+      "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Cognition raises over $3 billion at a $78 billion valuation",
+      "summary": "AI coding startup Cognition raised more than $3 billion led by Founders Fund, roughly tripling its valuation from May. Annualized revenue reportedly hit $1.4 billion. It shows investors still paying up for AI apps with real revenue even as infrastructure stocks wobble.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Dec 4 (markets closed for the weekend; yield and Bitcoin late Friday)",
+    "summary": "Stocks ended the week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names, while yields eased after the weak November jobs report; trading resumes Monday.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,760",
+        "change": "-0.8%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "-1.5%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,186",
+        "change": "-2.4%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.01%",
+        "change": "-0.06"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$82.94",
+        "change": "-1.7%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$49,400",
+        "change": "-3.6%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "change": "-12.2%",
+        "note": "AI cloud sell-off on OpenAI revenue report"
+      },
+      {
+        "symbol": "NBIS",
+        "name": "Nebius Group",
+        "change": "-11.5%",
+        "note": "Neocloud stocks hit by OpenAI growth worries"
+      },
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": "-9.5%",
+        "note": "Large data-center deal with OpenAI"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-7.8%",
+        "note": "Report of another delayed 10-Q filing"
+      },
+      {
+        "symbol": "ULTA",
+        "name": "Ulta Beauty",
+        "change": "+5.9%",
+        "note": "Quarterly beat and raised full-year outlook"
+      }
+    ],
+    "source": "Unusual Whales / Kiplinger",
+    "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+  },
+  "other": [
+    {
+      "tag": "US",
+      "headline": "Fort Hood gunman set to face firing squad today",
+      "summary": "Nidal Hasan, the former Army major who killed 13 people at Fort Hood in 2009, is scheduled to be executed by firing squad Saturday after the Supreme Court declined to halt it. It would be the first US military execution since 1961.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830"
+    },
+    {
+      "tag": "Business",
+      "headline": "US unexpectedly lost 6,000 jobs in November",
+      "summary": "Employers cut 6,000 jobs versus forecasts for about 90,000 gains, and September and October were revised down by a combined 78,000. Unemployment slipped to 4.0% as people left the labor force. The Fed meets Dec. 9 with markets still pricing a rate move.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "US",
+      "headline": "John Bolton sentenced to six months in prison",
+      "summary": "Former national security adviser John Bolton was sentenced in Maryland federal court for keeping classified information, after pleading guilty. The judge said probation would not be enough.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Blast at Russia's main nuclear weapons lab kills five",
+      "summary": "An explosion and fire at the Sarov nuclear research center killed five people. Officials called it an accident in an experimental munitions shop and said no radiation was released.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Houthi strike in Saudi Arabia kills Syrian officers",
+      "summary": "A Houthi attack inside Saudi Arabia killed several Syrian officers, widening the regional fallout from Yemen's conflict.",
+      "source": "AP",
+      "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+    },
+    {
+      "tag": "Health",
+      "headline": "Flu season accelerates across the US",
+      "summary": "The CDC reported 30 states at high or very high flu activity last week, nearly double the week before. It estimates at least 6.4 million illnesses and 4,800 deaths so far this season.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    }
+  ]
+}

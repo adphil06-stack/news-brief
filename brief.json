@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-04",
-  "dateLabel": "Friday, December 4, 2026",
-  "updated": "4:15 PM CT, Dec 4",
+  "date": "2026-12-05",
+  "dateLabel": "Saturday, December 5, 2026",
+  "updated": "6:19 AM CT, Dec 5",
   "glance": [
-    "AI stocks sink into the close: Nasdaq -2.4%, S&P 500 -1.5%, Dow -0.8%, erasing the week's gains for the S&P.",
-    "Nvidia falls nearly 8% after a report it will again delay its quarterly 10-Q filing.",
-    "OpenAI's annualized revenue reportedly stalled near $50 billion in November, hitting Oracle, CoreWeave and other AI suppliers.",
-    "Bitcoin drops below $50,000 for the first time in about two years amid AI-encryption worries.",
-    "US unexpectedly shed 6,000 jobs in November; John Bolton sentenced to six months for keeping classified material."
+    "Weekend check-in: Friday's AI sell-off left the Nasdaq down 2.4% and the S&P 500 down 1.5%, wiping out the week's gains.",
+    "Nvidia sank 7.8% on a report it will again delay its quarterly 10-Q; the Philadelphia chip index fell about 6.4%.",
+    "Reports that OpenAI's revenue growth stalled in November hit Oracle, CoreWeave and other AI suppliers.",
+    "Amazon is rolling out AI-first Docs, Sheets and Slides apps inside AWS Quick to take on Microsoft 365 and Google Workspace.",
+    "Fort Hood gunman Nidal Hasan is scheduled for execution by firing squad today after the Supreme Court declined to intervene."
   ],
   "tech": [
     {
       "tag": "Chips",
       "headline": "Nvidia plunges nearly 8% on report of another delayed 10-Q",
-      "summary": "Nvidia shares fell about 7.8% after Semafor reported the chipmaker would again miss the deadline for its quarterly filing, days after its CFO said the work was nearly done. The delay comes as Nvidia faces scrutiny over chips reaching China, and it dragged AMD down more than 7% too. A late filing at the world's most valuable chipmaker raises questions about what is holding it up.",
-      "source": "Kiplinger",
-      "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+      "summary": "Nvidia shares fell about 7.8% Friday after Semafor reported the chipmaker would again miss the deadline for its quarterly filing, days after its CFO said the work was nearly done. The Philadelphia Semiconductor Index dropped roughly 6.4% and AMD fell more than 7%. A late filing at the world's most valuable chipmaker, amid scrutiny over chips reaching China, leaves investors heading into the weekend wondering what is holding it up.",
+      "source": "Investing.com",
+      "url": "https://investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
     },
     {
       "tag": "AI",
@@ -23,6 +23,13 @@
       "summary": "A Wall Street Journal report said OpenAI ended November at roughly a $50 billion annualized revenue run rate, about flat with the end of the third quarter and well below internal targets. Companies tied to OpenAI's spending plans fell hard, including Oracle (-9.5%), CoreWeave (-12%) and Nebius (-11.5%). Bloomberg separately reported OpenAI told staff to make revenue its top priority ahead of a possible IPO.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Amazon takes aim at Microsoft 365 with AI-first office apps",
+      "summary": "Amazon is adding document, spreadsheet and slide apps to its AWS Quick workplace AI service, pitching them as 'agent-first' tools where AI assistants do much of the drafting and analysis. It is Amazon's most direct challenge yet to Microsoft 365 and Google Workspace in business productivity software. Analysts are skeptical it can quickly dent Microsoft's entrenched position, but it adds pressure on pricing for AI add-ons.",
+      "source": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/amazon-takes-aim-at-microsoft-with-ai-agent-first-office-apps-7bebdc54-7a5a-4c0e-bf6e-07ea1313d787/"
     },
     {
       "tag": "Policy",
@@ -51,18 +58,11 @@
       "summary": "AI coding startup Cognition raised more than $3 billion led by Founders Fund, roughly tripling its valuation from May. Annualized revenue reportedly hit $1.4 billion. It shows investors still paying up for AI apps with real revenue even as infrastructure stocks wobble.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
-    },
-    {
-      "tag": "Security",
-      "headline": "21-year-old Linux flaw lets attackers slip past IPv6 firewalls",
-      "summary": "A critical Netfilter bug (CVSS 9.1) dating to 2006 can let unauthenticated attackers bypass IPv6 firewall rules on Linux systems. Patched kernels are out across supported branches. Admins should update promptly or disable IPv6 where it is not needed.",
-      "source": "Slashdot",
-      "url": "https://it.slashdot.org/story/26/12/03/2213233/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 4 (yield and Bitcoin late-session)",
-    "summary": "Tech led a broad index decline as Nvidia's filing delay and OpenAI's stalled revenue hit AI stocks, though more S&P 500 stocks rose than fell and yields eased after the weak jobs report.",
+    "asOf": "market close, Dec 4 (markets closed for the weekend; yield and Bitcoin late Friday)",
+    "summary": "Stocks ended the week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names, while yields eased after the weak November jobs report; trading resumes Monday.",
     "indexes": [
       {
         "name": "Dow",
@@ -127,10 +127,17 @@
         "note": "Quarterly beat and raised full-year outlook"
       }
     ],
-    "source": "Kiplinger / AP",
-    "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "source": "Unusual Whales / Kiplinger",
+    "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
   },
   "other": [
+    {
+      "tag": "US",
+      "headline": "Fort Hood gunman set to face firing squad today",
+      "summary": "Nidal Hasan, the former Army major who killed 13 people at Fort Hood in 2009, is scheduled to be executed by firing squad Saturday after the Supreme Court declined to halt it. It would be the first US military execution since 1961.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830"
+    },
     {
       "tag": "Business",
       "headline": "US unexpectedly lost 6,000 jobs in November",
@@ -142,13 +149,6 @@
       "tag": "US",
       "headline": "John Bolton sentenced to six months in prison",
       "summary": "Former national security adviser John Bolton was sentenced in Maryland federal court for keeping classified information, after pleading guilty. The judge said probation would not be enough.",
-      "source": "AP",
-      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
-    },
-    {
-      "tag": "US",
-      "headline": "Supreme Court lets Nidal Hasan execution proceed",
-      "summary": "The justices declined to halt Saturday's planned firing-squad execution of the former Army major convicted in the 2009 Fort Hood attack that killed 13. It would be the first US military execution since 1961.",
       "source": "AP",
       "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
     },
