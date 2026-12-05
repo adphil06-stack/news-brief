@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
   "dateLabel": "Saturday, December 5, 2026",
-  "updated": "11:14 AM CT, Dec 5",
+  "updated": "4:14 PM CT, Dec 5",
   "glance": [
     "Nvidia fallout deepens: a late-filing notice tied the delayed 10-Q to internal-control weaknesses linked to the board's probe of Jensen Huang; filing now targeted by Dec. 9.",
-    "Fort Hood gunman Nidal Hasan's firing-squad execution is set for 1 p.m. CT today, the Army's first execution since 1961.",
+    "The Army executed Fort Hood gunman Nidal Hasan by firing squad Saturday afternoon, its first execution since 1961.",
     "Google's Chrome will stop trusting widely used P-256 HTTPS certificates in March 2027 as the post-quantum push accelerates.",
     "Friday's AI sell-off left the Nasdaq down 2.4% and the S&P 500 down 1.5%; Bitcoin sits near $49,000, its lowest since 2024.",
     "Trump broke ground on TSMC's next Arizona chip-plant phase, part of a pledged $265 billion US investment."
@@ -140,10 +140,10 @@
   "other": [
     {
       "tag": "US",
-      "headline": "Fort Hood gunman's execution set for 1 p.m. CT today",
-      "summary": "The Army says everything is on schedule to execute Nidal Hasan by firing squad at Fort Hood this afternoon, despite a last-minute Friday-night filing in a Kansas federal court after the Supreme Court declined to step in. Hasan killed 13 people in the 2009 attack; it would be the Army's first execution since 1961.",
-      "source": "Stars and Stripes",
-      "url": "https://www.stripes.com/branches/army/2026-12-05/army-ready-hasan-execution-23670297.html"
+      "headline": "Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "summary": "Former Army Maj. Nidal Hasan was executed by firing squad Saturday at Fort Hood, where he killed 13 people in the 2009 attack, the military confirmed. Courts turned aside last-minute appeals, including a Supreme Court request. It was the first US military execution since 1961.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
     },
     {
       "tag": "World",
