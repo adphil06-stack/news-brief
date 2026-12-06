@@ -1,15 +1,29 @@
 {
   "date": "2026-12-06",
   "dateLabel": "Sunday, December 6, 2026",
-  "updated": "6:20 AM CT, Dec 6",
+  "updated": "11:15 AM CT, Dec 6",
   "glance": [
-    "Nvidia's troubles widen: a filing says it is reviewing some Taiwan product shipments for US export-law compliance, on top of its late 10-Q (now due by Dec. 9).",
-    "Released transcripts of Jensen Huang's 11-hour Senate testimony show Trump first sought a 50% cut of Nvidia's China chip sales before settling at 25%.",
-    "Britain's MI6 chief urged AI 'crisis hotlines' between the West and China, warning of widespread cyber disruption.",
-    "Markets reopen Monday after Friday's AI sell-off (Nasdaq -2.4%); Bitcoin is near two-year lows around $49,000 and the Fed meets Dec. 9.",
-    "The Army executed Fort Hood gunman Nidal Hasan by firing squad Saturday, its first execution since 1961."
+    "Bitcoin briefly neared $40,000 over the weekend on fears AI could crack its cryptography before bouncing to about $45,000 Sunday.",
+    "CIA Director Ratcliffe says the agency flagged national security concerns about Alice Huang, the woman tied to Nvidia CEO Jensen Huang's testimony.",
+    "Nvidia's troubles widen: it is reviewing some Taiwan shipments for US export-law compliance, with its late 10-Q due by Dec. 9.",
+    "Apple is reportedly weighing an App Store for AI agents, per Bloomberg's Mark Gurman.",
+    "Markets reopen Monday after Friday's AI sell-off (Nasdaq -2.4%); the Fed meets Dec. 9."
   ],
   "tech": [
+    {
+      "tag": "Security",
+      "headline": "Bitcoin nears $40,000 on AI-cryptography fears, then rebounds",
+      "summary": "Bitcoin lost roughly a fifth of its value over a few days, briefly nearing $40,000, amid fears that AI-driven math advances could break the cryptography that secures it. Coinbase CEO Brian Armstrong's 'code red' warning, Elon Musk posts endorsing claims of an OpenAI cryptography discovery, and a Standard Chartered target cut fed the slide. It bounced to around $45,000 Sunday after Anthropic and OpenAI said the weaknesses their researchers found do not affect NIST's post-quantum standards, and Musk later called Bitcoin an excellent design.",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/12/06/elon-musk-declares-the-ai-singularity-is-here-as-bitcoin-price-goes-into-sudden-free-fall/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "CIA says it flagged concerns about Alice Huang to policymakers",
+      "summary": "CIA Director John Ratcliffe said the agency identified national security concerns about Alice Huang, whom US officials have described as a Chinese intelligence asset, and made sure policymakers knew. It adds pressure on Nvidia CEO Jensen Huang, who acknowledged a relationship with her during nearly 11 hours of testimony. Transcripts released Saturday also show President Trump first sought a 50% cut of Nvidia's China chip sales before settling at 25%.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html"
+    },
     {
       "tag": "Chips",
       "headline": "Nvidia flags Taiwan shipments in compliance review as filing delay drags on",
@@ -18,11 +32,11 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
     },
     {
-      "tag": "Policy",
-      "headline": "Huang testimony transcript: Trump sought 50% cut of China chip sales",
-      "summary": "Transcripts of Jensen Huang's 11-hour Senate hearing were released Saturday. According to The Information, Huang said President Trump initially asked for half of Nvidia's China chip revenue, Huang countered with 15%, and they settled on 25%. Bloomberg's takeaways also note Huang acknowledged leaving devices holding nonpublic Nvidia information unattended in Shanghai, a detail likely to fuel the board's investigation.",
-      "source": "The Information / Bloomberg",
-      "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales"
+      "tag": "Big Tech",
+      "headline": "Apple weighs an App Store for AI agents",
+      "summary": "Apple is discussing a dedicated storefront for AI agents, Bloomberg's Mark Gurman reported Sunday, and is exploring a replacement for its TechWoven accessory material. The report also says OpenAI's upcoming device is built around a 'Dots' design. An agent store would let Apple take a cut as assistants start acting on users' behalf instead of through traditional apps.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
     },
     {
       "tag": "AI",
@@ -32,11 +46,18 @@
       "url": "https://bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
     },
     {
-      "tag": "Policy",
-      "headline": "MI6 chief calls for AI crisis hotlines with China",
-      "summary": "The head of Britain's MI6 urged Western governments and China to set up AI 'crisis hotlines,' similar to Cold War nuclear channels, warning that advanced AI could enable broad cyber disruption. It echoes a New York Times report Saturday that the US and China have widened their AI lead, pushing other countries into rival camps.",
+      "tag": "Security",
+      "headline": "Fired CTO allegedly used Claude in plot to steal startup's code",
+      "summary": "A Bloomberg investigation says a since-fired CTO at Danish startup Float allegedly used Anthropic's Claude to help try to take the company's codebase. The case shows how AI coding tools can speed up insider threats, a growing worry for security teams.",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup"
+    },
+    {
+      "tag": "Software",
+      "headline": "Meta removed 1.5 million teen accounts under Australia's ban",
+      "summary": "In the first year of Australia's under-16 social media ban, Meta says it removed more than 1 million Instagram accounts and about 477,000 Facebook accounts. Other countries are watching the results as they weigh similar age limits.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
     },
     {
       "tag": "Security",
@@ -44,32 +65,11 @@
       "summary": "Google said Chrome will drop trust in ECDSA P-256 certificates by March 15, 2027, pushing site operators to stronger or quantum-resistant options. Ars Technica estimates well over 100 million certificates are affected. The move follows this week's NSA and CISA push for post-quantum encryption, which also rattled crypto markets.",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia supplier Ibiden bets $12.5 billion on AI chip substrates",
-      "summary": "Japan's Ibiden plans four new factories starting in 2030, a roughly $12.5 billion investment in the package substrates that AI processors sit on, Nikkei Asia reported. It is a sign suppliers still expect years of AI chip demand despite this week's market jitters.",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Amazon takes aim at Microsoft 365 with AI-first office apps",
-      "summary": "Amazon is adding document, spreadsheet and slide apps to its AWS Quick workplace AI service, pitching them as 'agent-first' tools where AI assistants do much of the drafting and analysis. It is Amazon's most direct challenge yet to Microsoft 365 and Google Workspace in business productivity software. Analysts are skeptical it can quickly dent Microsoft's entrenched position, but it adds pressure on pricing for AI add-ons.",
-      "source": "Capital Brief",
-      "url": "https://www.capitalbrief.com/briefing/amazon-takes-aim-at-microsoft-with-ai-agent-first-office-apps-7bebdc54-7a5a-4c0e-bf6e-07ea1313d787/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic to join the Nasdaq-100 on Dec. 21",
-      "summary": "Nasdaq said Anthropic, which began trading Nov. 19, will enter the Nasdaq-100 before the open on Dec. 21 under fast-entry rules. Inclusion will force index funds to buy the shares. The stock slipped Friday along with other AI names.",
-      "source": "Bloomberg",
-      "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
     }
   ],
   "markets": {
-    "asOf": "market close, Fri Dec 4 (weekend; futures reopen Sunday evening)",
-    "summary": "Stocks ended the week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names, while yields eased after the weak November jobs report; trading resumes Monday.",
+    "asOf": "market close, Fri Dec 4 (Bitcoin as of Sunday morning; futures reopen Sunday evening)",
+    "summary": "Stocks ended the week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names, while Bitcoin slid toward $40,000 over the weekend before recovering to about $45,000; trading resumes Monday.",
     "indexes": [
       {
         "name": "Dow",
@@ -98,8 +98,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$49,400",
-        "change": "-3.6%"
+        "value": "$45,000",
+        "change": ""
       }
     ],
     "movers": [
@@ -153,11 +153,11 @@
       "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
     },
     {
-      "tag": "World",
-      "headline": "US F-16 pilot rescued after ejecting over Strait of Hormuz",
-      "summary": "An Air Force F-16 pilot was rescued after ejecting over the Strait of Hormuz, according to Stars and Stripes; the cause was not immediately detailed.",
-      "source": "Stars and Stripes",
-      "url": "https://www.stripes.com/branches/air_force/2026-12-05/f-16-strait-of-hormuz-23667595.html"
+      "tag": "Health",
+      "headline": "New 'Perijove' COVID variant gains ground in the US",
+      "summary": "The PJ.2.1 variant, nicknamed Perijove, is driving a rise in infections in the US and Canada and has been found in at least 18 countries. The WHO rates the overall risk as low, and symptoms so far resemble earlier strains.",
+      "source": "Axios",
+      "url": "https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
     },
     {
       "tag": "World",
@@ -165,6 +165,13 @@
       "summary": "An explosion and fire at the Sarov nuclear research center killed five people. Officials called it an accident in an experimental munitions shop and said no radiation was released.",
       "source": "AP",
       "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "Business",
+      "headline": "Drake's Fortnite concert draws record 19 million players",
+      "summary": "Epic Games said its one-time 'Out of Time' event with a Drake concert drew more than 19 million players, a record for a digital concert.",
+      "source": "Variety",
+      "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/"
     },
     {
       "tag": "US",
