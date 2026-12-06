@@ -1,28 +1,28 @@
 {
   "date": "2026-12-06",
   "dateLabel": "Sunday, December 6, 2026",
-  "updated": "11:15 AM CT, Dec 6",
+  "updated": "4:14 PM CT, Dec 6",
   "glance": [
-    "Bitcoin briefly neared $40,000 over the weekend on fears AI could crack its cryptography before bouncing to about $45,000 Sunday.",
-    "CIA Director Ratcliffe says the agency flagged national security concerns about Alice Huang, the woman tied to Nvidia CEO Jensen Huang's testimony.",
-    "Nvidia's troubles widen: it is reviewing some Taiwan shipments for US export-law compliance, with its late 10-Q due by Dec. 9.",
+    "Attorney General Todd Blanche said Sunday there is no evidence so far that Jensen Huang or Nvidia committed a crime, though the investigation continues.",
+    "Bitcoin climbed back above $46,000 Sunday, briefly near $47,250, after Anthropic and OpenAI said the crypto flaws their AI found pose no immediate threat.",
+    "CIA Director Ratcliffe says the agency told congressional leaders about Alice Huang's Chinese intelligence ties.",
     "Apple is reportedly weighing an App Store for AI agents, per Bloomberg's Mark Gurman.",
-    "Markets reopen Monday after Friday's AI sell-off (Nasdaq -2.4%); the Fed meets Dec. 9."
+    "Stock futures reopen tonight after Friday's AI sell-off (Nasdaq -2.4%); Nvidia's late 10-Q is due by Dec. 9, when the Fed also meets."
   ],
   "tech": [
     {
-      "tag": "Security",
-      "headline": "Bitcoin nears $40,000 on AI-cryptography fears, then rebounds",
-      "summary": "Bitcoin lost roughly a fifth of its value over a few days, briefly nearing $40,000, amid fears that AI-driven math advances could break the cryptography that secures it. Coinbase CEO Brian Armstrong's 'code red' warning, Elon Musk posts endorsing claims of an OpenAI cryptography discovery, and a Standard Chartered target cut fed the slide. It bounced to around $45,000 Sunday after Anthropic and OpenAI said the weaknesses their researchers found do not affect NIST's post-quantum standards, and Musk later called Bitcoin an excellent design.",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/digital-assets/2026/12/06/elon-musk-declares-the-ai-singularity-is-here-as-bitcoin-price-goes-into-sudden-free-fall/"
+      "tag": "Policy",
+      "headline": "AG Blanche: no evidence of a crime by Huang or Nvidia so far",
+      "summary": "Attorney General Todd Blanche said on the Sunday shows that investigators have not found evidence that Nvidia CEO Jensen Huang or the company broke the law, but that the probe is ongoing. It comes a day after CIA Director John Ratcliffe said the agency flagged Alice Huang's ties to Chinese intelligence to congressional leaders. Transcripts released Saturday also show President Trump first sought a 50% cut of Nvidia's China chip sales before settling at 25%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
     },
     {
-      "tag": "Policy",
-      "headline": "CIA says it flagged concerns about Alice Huang to policymakers",
-      "summary": "CIA Director John Ratcliffe said the agency identified national security concerns about Alice Huang, whom US officials have described as a Chinese intelligence asset, and made sure policymakers knew. It adds pressure on Nvidia CEO Jensen Huang, who acknowledged a relationship with her during nearly 11 hours of testimony. Transcripts released Saturday also show President Trump first sought a 50% cut of Nvidia's China chip sales before settling at 25%.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html"
+      "tag": "Security",
+      "headline": "Bitcoin climbs back above $46,000 after AI-cryptography scare",
+      "summary": "Bitcoin rose to around $46,400 Sunday, briefly touching about $47,250 on a short squeeze, after nearing $40,000 earlier in the weekend. Buyers returned after Anthropic and OpenAI said the cryptographic weaknesses their AI models found are not an immediate public threat and do not affect NIST's post-quantum standards. The coin is still down roughly 23% on the week, a slide that began with the Dec. 2 NSA warning and Coinbase CEO Brian Armstrong's 'code red' message.",
+      "source": "Bitcoin Magazine via Cryptonews",
+      "url": "https://cryptonews.net/news/bitcoin/33858639/"
     },
     {
       "tag": "Chips",
@@ -68,8 +68,8 @@
     }
   ],
   "markets": {
-    "asOf": "market close, Fri Dec 4 (Bitcoin as of Sunday morning; futures reopen Sunday evening)",
-    "summary": "Stocks ended the week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names, while Bitcoin slid toward $40,000 over the weekend before recovering to about $45,000; trading resumes Monday.",
+    "asOf": "market close, Fri Dec 4 (Bitcoin as of late Sunday morning ET; futures reopen 5 PM CT Sunday)",
+    "summary": "Stocks ended last week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names; Bitcoin has recovered to about $46,400 after nearing $40,000, and trading resumes Monday ahead of the Dec. 9 Fed meeting.",
     "indexes": [
       {
         "name": "Dow",
@@ -98,7 +98,7 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$45,000",
+        "value": "$46,400",
         "change": ""
       }
     ],
@@ -146,11 +146,25 @@
       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
     },
     {
+      "tag": "World",
+      "headline": "Militants storm Barrick's Reko Diq mine project in Pakistan",
+      "summary": "Separatist militants attacked Barrick's Reko Diq copper-gold project in Balochistan late in the week and took hostages, with reports of several people killed before hostages were freed and work halted. The attack raises doubts about one of Pakistan's biggest foreign investments.",
+      "source": "CP24 / Reuters",
+      "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+    },
+    {
       "tag": "Business",
       "headline": "US unexpectedly lost 6,000 jobs in November",
       "summary": "Employers cut 6,000 jobs versus forecasts for about 90,000 gains, and September and October were revised down by a combined 78,000. Unemployment slipped to 4.0% as people left the labor force. The Fed meets Dec. 9 with markets still pricing a rate move.",
       "source": "AP",
       "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Pentagon says China tested a weapon in orbit",
+      "summary": "US defense officials say China tested a space-based weapon in late October, and Pacific commander Adm. Samuel Paparo called it brazen. President Trump responded that the US does similar things.",
+      "source": "ABC News",
+      "url": "https://abc7news.com/story/pentagon-says-china-recently-tested-space-weapon/20110543/"
     },
     {
       "tag": "Health",
@@ -165,13 +179,6 @@
       "summary": "An explosion and fire at the Sarov nuclear research center killed five people. Officials called it an accident in an experimental munitions shop and said no radiation was released.",
       "source": "AP",
       "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
-    },
-    {
-      "tag": "Business",
-      "headline": "Drake's Fortnite concert draws record 19 million players",
-      "summary": "Epic Games said its one-time 'Out of Time' event with a Drake concert drew more than 19 million players, a record for a digital concert.",
-      "source": "Variety",
-      "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/"
     },
     {
       "tag": "US",
