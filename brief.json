@@ -1,21 +1,28 @@
 {
-  "date": "2026-12-05",
-  "dateLabel": "Saturday, December 5, 2026",
-  "updated": "4:14 PM CT, Dec 5",
+  "date": "2026-12-06",
+  "dateLabel": "Sunday, December 6, 2026",
+  "updated": "6:20 AM CT, Dec 6",
   "glance": [
-    "Nvidia fallout deepens: a late-filing notice tied the delayed 10-Q to internal-control weaknesses linked to the board's probe of Jensen Huang; filing now targeted by Dec. 9.",
-    "The Army executed Fort Hood gunman Nidal Hasan by firing squad Saturday afternoon, its first execution since 1961.",
-    "Google's Chrome will stop trusting widely used P-256 HTTPS certificates in March 2027 as the post-quantum push accelerates.",
-    "Friday's AI sell-off left the Nasdaq down 2.4% and the S&P 500 down 1.5%; Bitcoin sits near $49,000, its lowest since 2024.",
-    "Trump broke ground on TSMC's next Arizona chip-plant phase, part of a pledged $265 billion US investment."
+    "Nvidia's troubles widen: a filing says it is reviewing some Taiwan product shipments for US export-law compliance, on top of its late 10-Q (now due by Dec. 9).",
+    "Released transcripts of Jensen Huang's 11-hour Senate testimony show Trump first sought a 50% cut of Nvidia's China chip sales before settling at 25%.",
+    "Britain's MI6 chief urged AI 'crisis hotlines' between the West and China, warning of widespread cyber disruption.",
+    "Markets reopen Monday after Friday's AI sell-off (Nasdaq -2.4%); Bitcoin is near two-year lows around $49,000 and the Fed meets Dec. 9.",
+    "The Army executed Fort Hood gunman Nidal Hasan by firing squad Saturday, its first execution since 1961."
   ],
   "tech": [
     {
       "tag": "Chips",
-      "headline": "Nvidia's late 10-Q tied to internal-control weaknesses",
-      "summary": "Nvidia missed its quarterly filing deadline for the first time since 2006, and its late-filing notice reportedly flagged material weaknesses in internal controls linked to the board's investigation involving CEO Jensen Huang. The company says it expects to file by Dec. 9. Separately, Bloomberg reported Huang told senators he did not know whether Nvidia chips diverted to China were being used to train AI models. Shares fell about 7.8% Friday, and the filing date is now the key watch item for Monday.",
+      "headline": "Nvidia flags Taiwan shipments in compliance review as filing delay drags on",
+      "summary": "A new Nvidia filing says the company is reevaluating some product shipments from Taiwan to make sure they comply with US law, Bloomberg reported Saturday. That adds to the late 10-Q, which reportedly cited internal-control weaknesses tied to the board's probe involving CEO Jensen Huang; Nvidia says it expects to file by Dec. 9. Shares fell about 7.8% Friday, and Monday's open is the next test.",
       "source": "Bloomberg",
-      "url": "https://bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Huang testimony transcript: Trump sought 50% cut of China chip sales",
+      "summary": "Transcripts of Jensen Huang's 11-hour Senate hearing were released Saturday. According to The Information, Huang said President Trump initially asked for half of Nvidia's China chip revenue, Huang countered with 15%, and they settled on 25%. Bloomberg's takeaways also note Huang acknowledged leaving devices holding nonpublic Nvidia information unattended in Shanghai, a detail likely to fuel the board's investigation.",
+      "source": "The Information / Bloomberg",
+      "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales"
     },
     {
       "tag": "AI",
@@ -23,6 +30,13 @@
       "summary": "After reports that OpenAI ended November near a $50 billion annualized revenue run rate, roughly 20% below internal targets, Bloomberg reported executives told staff to prioritize revenue growth ahead of a possible IPO, replacing user-count metrics. The news hit OpenAI suppliers Friday: Oracle fell more than 8% to close below $100 for the first time since 2023, and CoreWeave dropped about 12%.",
       "source": "Bloomberg",
       "url": "https://bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+    },
+    {
+      "tag": "Policy",
+      "headline": "MI6 chief calls for AI crisis hotlines with China",
+      "summary": "The head of Britain's MI6 urged Western governments and China to set up AI 'crisis hotlines,' similar to Cold War nuclear channels, warning that advanced AI could enable broad cyber disruption. It echoes a New York Times report Saturday that the US and China have widened their AI lead, pushing other countries into rival camps.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
     },
     {
       "tag": "Security",
@@ -33,10 +47,10 @@
     },
     {
       "tag": "Chips",
-      "headline": "Trump breaks ground on TSMC's next Arizona expansion",
-      "summary": "President Trump attended a groundbreaking Friday for a new phase of TSMC's Arizona chipmaking campus, which the White House says will create more than 12,000 construction jobs. TSMC has pledged $265 billion in total US investment; Apple's Tim Cook and AMD's Lisa Su were among executives attending. It is the centerpiece of the administration's push to bring advanced chip production home.",
-      "source": "Reuters",
-      "url": "https://reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04"
+      "headline": "Nvidia supplier Ibiden bets $12.5 billion on AI chip substrates",
+      "summary": "Japan's Ibiden plans four new factories starting in 2030, a roughly $12.5 billion investment in the package substrates that AI processors sit on, Nikkei Asia reported. It is a sign suppliers still expect years of AI chip demand despite this week's market jitters.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
     },
     {
       "tag": "Big Tech",
@@ -46,29 +60,15 @@
       "url": "https://www.capitalbrief.com/briefing/amazon-takes-aim-at-microsoft-with-ai-agent-first-office-apps-7bebdc54-7a5a-4c0e-bf6e-07ea1313d787/"
     },
     {
-      "tag": "Security",
-      "headline": "Woolworths breach exposes up to 14 million customer records",
-      "summary": "Australian grocer Woolworths confirmed a cyber incident exposed a database with up to 14 million member records, including names and contact details, though it said payment data and passwords were not taken. It comes weeks after a similar incident at rival Coles.",
-      "source": "Reuters",
-      "url": "https://reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04"
-    },
-    {
       "tag": "AI",
       "headline": "Anthropic to join the Nasdaq-100 on Dec. 21",
       "summary": "Nasdaq said Anthropic, which began trading Nov. 19, will enter the Nasdaq-100 before the open on Dec. 21 under fast-entry rules. Inclusion will force index funds to buy the shares. The stock slipped Friday along with other AI names.",
       "source": "Bloomberg",
       "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Cognition raises over $3 billion at a $78 billion valuation",
-      "summary": "AI coding startup Cognition raised more than $3 billion led by Founders Fund, roughly tripling its valuation from May. Annualized revenue reportedly hit $1.4 billion. It shows investors still paying up for AI apps with real revenue even as infrastructure stocks wobble.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 4 (markets closed for the weekend; yield and Bitcoin late Friday)",
+    "asOf": "market close, Fri Dec 4 (weekend; futures reopen Sunday evening)",
     "summary": "Stocks ended the week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names, while yields eased after the weak November jobs report; trading resumes Monday.",
     "indexes": [
       {
@@ -146,18 +146,18 @@
       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
     },
     {
-      "tag": "World",
-      "headline": "US F-16 pilot rescued after ejecting over Strait of Hormuz",
-      "summary": "An Air Force F-16 pilot was rescued after ejecting over the Strait of Hormuz, according to Stars and Stripes; the cause was not immediately detailed.",
-      "source": "Stars and Stripes",
-      "url": "https://www.stripes.com/branches/air_force/2026-12-05/f-16-strait-of-hormuz-23667595.html"
-    },
-    {
       "tag": "Business",
       "headline": "US unexpectedly lost 6,000 jobs in November",
       "summary": "Employers cut 6,000 jobs versus forecasts for about 90,000 gains, and September and October were revised down by a combined 78,000. Unemployment slipped to 4.0% as people left the labor force. The Fed meets Dec. 9 with markets still pricing a rate move.",
       "source": "AP",
       "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+    },
+    {
+      "tag": "World",
+      "headline": "US F-16 pilot rescued after ejecting over Strait of Hormuz",
+      "summary": "An Air Force F-16 pilot was rescued after ejecting over the Strait of Hormuz, according to Stars and Stripes; the cause was not immediately detailed.",
+      "source": "Stars and Stripes",
+      "url": "https://www.stripes.com/branches/air_force/2026-12-05/f-16-strait-of-hormuz-23667595.html"
     },
     {
       "tag": "World",
