@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-07",
+  "dateLabel": "Monday, December 7, 2026",
+  "updated": "6:16 AM CT, Dec 7",
+  "glance": [
+    "Stock futures are slightly lower to start a busy week, with Nvidia down about 3.5% before the bell after flagging accounting weaknesses that delayed its quarterly filing.",
+    "The Fed is widely expected to raise rates by a quarter point on Wednesday; November CPI follows Thursday.",
+    "Anthropic CEO Dario Amodei renewed his call for a global AI slowdown Sunday night, weighing on AI-linked shares overnight.",
+    "Bitcoin has steadied near $48,000 after a roughly 20% five-day slide on AI-cryptography fears.",
+    "Nasdaq and several other exchanges began 23-hour weekday stock trading Sunday night."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Nvidia slides again before the bell as accounting questions linger",
+      "summary": "Nvidia shares were down about 3.5% in early premarket trading Monday after the company said Friday it can't file its third-quarter 10-Q yet because of material weaknesses in internal accounting controls and an independent board probe of executive conduct. Attorney General Todd Blanche said Sunday investigators have seen no evidence that Jensen Huang or Nvidia broke the law, though Justice Department probes of intermediaries continue. Huang returns Thursday for a classified House Intelligence Committee hearing.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
+    },
+    {
+      "tag": "AI",
+      "headline": "Amodei renews call for a global slowdown in AI development",
+      "summary": "Anthropic CEO Dario Amodei posted Sunday evening repeating his call for a worldwide slowdown in AI development, while also arguing the US shouldn't pause unless China does too. The post landed on already shaky tech sentiment and was cited as a drag on AI stocks in overnight trading.",
+      "source": "Investing.com",
+      "url": "https://in.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5742732"
+    },
+    {
+      "tag": "Security",
+      "headline": "NSA weighs limits on AI cryptography research",
+      "summary": "Reuters reports the NSA is considering rules that could require security clearances for AI-industry staff doing sensitive cryptography work and limit commercial users' ability to probe encryption weaknesses. Google, OpenAI and Anthropic have reportedly paused that research after the two AI labs said unreleased models found weaknesses in the math behind some internet encryption. They say there's no immediate threat and plan to move to post-quantum cryptography in the first half of 2027.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
+    },
+    {
+      "tag": "Software",
+      "headline": "Wall Street launches 23-hour stock trading",
+      "summary": "Nasdaq, NYSE Arca, Cboe EDGX and other venues began trading US stocks nearly around the clock on weekdays starting Sunday at 9 p.m. ET, while the main NYSE floor keeps traditional hours. Supporters say it serves global investors; critics worry about thin liquidity and wider price swings overnight.",
+      "source": "Axios",
+      "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google's Gemini 4 Neon becomes a developer favorite",
+      "summary": "Google's cheaper Gemini 4 Neon model, launched in November, is being adopted as the default by a number of AI companies, and OpenRouter says Google's models overtook Anthropic's in usage for the first time this year. Sundar Pichai said Gemini usage is at all-time highs.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "YouTube to stop paying subscription royalties on fully AI-made music",
+      "summary": "YouTube says songs generated entirely by AI will be excluded from its subscription royalty pool, though such uploads can still earn ad revenue. The move is pitched as protecting human artists as AI music floods streaming platforms.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Chip earnings week: Broadcom and Adobe on deck",
+      "summary": "Broadcom and Adobe report later this week, a key test for AI spending after Friday's sell-off knocked semiconductor ETFs down more than 6%. Investors will look for signs that AI infrastructure demand is holding up despite OpenAI's reported revenue shortfall.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 7 (index levels are Friday Dec 4 close; Bitcoin ~6:30 AM ET)",
+    "summary": "Futures are modestly lower, led by the Nasdaq, as Nvidia's filing troubles and an expected Fed rate hike Wednesday keep investors cautious after Friday's AI sell-off.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,761",
+        "change": "-0.8%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "-1.5%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,187",
+        "change": "-2.4%"
+      },
+      {
+        "name": "S&P futures",
+        "value": "",
+        "change": "-0.1%"
+      },
+      {
+        "name": "Nasdaq-100 futures",
+        "value": "",
+        "change": "-0.5%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.02%",
+        "change": "-0.05"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$83.62",
+        "change": "+0.6%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$48,060",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-3.5%",
+        "note": "Premarket; delayed 10-Q over accounting control weaknesses"
+      },
+      {
+        "symbol": "IONQ",
+        "name": "IonQ",
+        "change": "+4%",
+        "note": "Overnight; UK government quantum contract with Infleqtion"
+      },
+      {
+        "symbol": "GLXY",
+        "name": "Galaxy Digital",
+        "change": "+3%",
+        "note": "Overnight; crypto stocks rebound as Bitcoin steadies"
+      },
+      {
+        "symbol": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "change": "-6.6%",
+        "note": "Friday; chip stocks routed by Nvidia news"
+      }
+    ],
+    "source": "Fortune / Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "US says F-16 lost near Hormuz was downed by friendly fire",
+      "summary": "Central Command said Sunday the F-16 that went down near the Strait of Hormuz on Friday was hit after incorrect targeting by another US aircraft; the pilot ejected and was rescued in good condition. Separately, Iran says five tankers caught fire after explosions in the strait, and CIA Director Ratcliffe said Iran's oil revenue outside the US blockade will run dry by year's end.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    },
+    {
+      "tag": "US",
+      "headline": "Tornadoes tear through the South",
+      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging or destroying more than 200 buildings and injuring at least 25 people. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.",
+      "source": "AP",
+      "url": "https://apnews.com/"
+    },
+    {
+      "tag": "US",
+      "headline": "Congress unveils five-year farm bill text",
+      "summary": "House and Senate agriculture committees released the bill Sunday. It reauthorizes SNAP with new anti-fraud rules, allows year-round E15 gasoline sales and delays state cost-sharing for SNAP by two years; no votes are scheduled yet.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed expected to hike rates despite job losses",
+      "summary": "Markets put about 95% odds on a quarter-point increase Wednesday even after November payrolls unexpectedly fell by 6,000, as inflation and 5% Treasury yields keep pressure on the Fed. President Trump has called for a large cut instead.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
+    },
+    {
+      "tag": "World",
+      "headline": "Eisenkot moves to form Israeli emergency government",
+      "summary": "Gadi Eisenkot told Israel's president he is ready to form a minority emergency government, a step toward replacing Prime Minister Netanyahu; a confidence vote would have to follow within seven days.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news"
+    },
+    {
+      "tag": "World",
+      "headline": "Houthis and Saudi Arabia trade threats as Lebanon unrest grows",
+      "summary": "The Houthis claimed strikes on Saudi targets and threatened Aramco's Riyadh headquarters, while pro-Hezbollah protests in Beirut have injured more than 80 soldiers and security personnel, prompting President Aoun to urge calm.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    }
+  ]
+}

@@ -1,79 +1,72 @@
 {
-  "date": "2026-12-06",
-  "dateLabel": "Sunday, December 6, 2026",
-  "updated": "4:14 PM CT, Dec 6",
+  "date": "2026-12-07",
+  "dateLabel": "Monday, December 7, 2026",
+  "updated": "6:16 AM CT, Dec 7",
   "glance": [
-    "Attorney General Todd Blanche said Sunday there is no evidence so far that Jensen Huang or Nvidia committed a crime, though the investigation continues.",
-    "Bitcoin climbed back above $46,000 Sunday, briefly near $47,250, after Anthropic and OpenAI said the crypto flaws their AI found pose no immediate threat.",
-    "CIA Director Ratcliffe says the agency told congressional leaders about Alice Huang's Chinese intelligence ties.",
-    "Apple is reportedly weighing an App Store for AI agents, per Bloomberg's Mark Gurman.",
-    "Stock futures reopen tonight after Friday's AI sell-off (Nasdaq -2.4%); Nvidia's late 10-Q is due by Dec. 9, when the Fed also meets."
+    "Stock futures are slightly lower to start a busy week, with Nvidia down about 3.5% before the bell after flagging accounting weaknesses that delayed its quarterly filing.",
+    "The Fed is widely expected to raise rates by a quarter point on Wednesday; November CPI follows Thursday.",
+    "Anthropic CEO Dario Amodei renewed his call for a global AI slowdown Sunday night, weighing on AI-linked shares overnight.",
+    "Bitcoin has steadied near $48,000 after a roughly 20% five-day slide on AI-cryptography fears.",
+    "Nasdaq and several other exchanges began 23-hour weekday stock trading Sunday night."
   ],
   "tech": [
     {
-      "tag": "Policy",
-      "headline": "AG Blanche: no evidence of a crime by Huang or Nvidia so far",
-      "summary": "Attorney General Todd Blanche said on the Sunday shows that investigators have not found evidence that Nvidia CEO Jensen Huang or the company broke the law, but that the probe is ongoing. It comes a day after CIA Director John Ratcliffe said the agency flagged Alice Huang's ties to Chinese intelligence to congressional leaders. Transcripts released Saturday also show President Trump first sought a 50% cut of Nvidia's China chip sales before settling at 25%.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
-    },
-    {
-      "tag": "Security",
-      "headline": "Bitcoin climbs back above $46,000 after AI-cryptography scare",
-      "summary": "Bitcoin rose to around $46,400 Sunday, briefly touching about $47,250 on a short squeeze, after nearing $40,000 earlier in the weekend. Buyers returned after Anthropic and OpenAI said the cryptographic weaknesses their AI models found are not an immediate public threat and do not affect NIST's post-quantum standards. The coin is still down roughly 23% on the week, a slide that began with the Dec. 2 NSA warning and Coinbase CEO Brian Armstrong's 'code red' message.",
-      "source": "Bitcoin Magazine via Cryptonews",
-      "url": "https://cryptonews.net/news/bitcoin/33858639/"
-    },
-    {
       "tag": "Chips",
-      "headline": "Nvidia flags Taiwan shipments in compliance review as filing delay drags on",
-      "summary": "A new Nvidia filing says the company is reevaluating some product shipments from Taiwan to make sure they comply with US law, Bloomberg reported Saturday. That adds to the late 10-Q, which reportedly cited internal-control weaknesses tied to the board's probe involving CEO Jensen Huang; Nvidia says it expects to file by Dec. 9. Shares fell about 7.8% Friday, and Monday's open is the next test.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Apple weighs an App Store for AI agents",
-      "summary": "Apple is discussing a dedicated storefront for AI agents, Bloomberg's Mark Gurman reported Sunday, and is exploring a replacement for its TechWoven accessory material. The report also says OpenAI's upcoming device is built around a 'Dots' design. An agent store would let Apple take a cut as assistants start acting on users' behalf instead of through traditional apps.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+      "headline": "Nvidia slides again before the bell as accounting questions linger",
+      "summary": "Nvidia shares were down about 3.5% in early premarket trading Monday after the company said Friday it can't file its third-quarter 10-Q yet because of material weaknesses in internal accounting controls and an independent board probe of executive conduct. Attorney General Todd Blanche said Sunday investigators have seen no evidence that Jensen Huang or Nvidia broke the law, though Justice Department probes of intermediaries continue. Huang returns Thursday for a classified House Intelligence Committee hearing.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI tells staff revenue is the 'north star' as growth stalls",
-      "summary": "After reports that OpenAI ended November near a $50 billion annualized revenue run rate, roughly 20% below internal targets, Bloomberg reported executives told staff to prioritize revenue growth ahead of a possible IPO, replacing user-count metrics. The news hit OpenAI suppliers Friday: Oracle fell more than 8% to close below $100 for the first time since 2023, and CoreWeave dropped about 12%.",
-      "source": "Bloomberg",
-      "url": "https://bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+      "headline": "Amodei renews call for a global slowdown in AI development",
+      "summary": "Anthropic CEO Dario Amodei posted Sunday evening repeating his call for a worldwide slowdown in AI development, while also arguing the US shouldn't pause unless China does too. The post landed on already shaky tech sentiment and was cited as a drag on AI stocks in overnight trading.",
+      "source": "Investing.com",
+      "url": "https://in.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5742732"
     },
     {
       "tag": "Security",
-      "headline": "Fired CTO allegedly used Claude in plot to steal startup's code",
-      "summary": "A Bloomberg investigation says a since-fired CTO at Danish startup Float allegedly used Anthropic's Claude to help try to take the company's codebase. The case shows how AI coding tools can speed up insider threats, a growing worry for security teams.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup"
+      "headline": "NSA weighs limits on AI cryptography research",
+      "summary": "Reuters reports the NSA is considering rules that could require security clearances for AI-industry staff doing sensitive cryptography work and limit commercial users' ability to probe encryption weaknesses. Google, OpenAI and Anthropic have reportedly paused that research after the two AI labs said unreleased models found weaknesses in the math behind some internet encryption. They say there's no immediate threat and plan to move to post-quantum cryptography in the first half of 2027.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
     },
     {
       "tag": "Software",
-      "headline": "Meta removed 1.5 million teen accounts under Australia's ban",
-      "summary": "In the first year of Australia's under-16 social media ban, Meta says it removed more than 1 million Instagram accounts and about 477,000 Facebook accounts. Other countries are watching the results as they weigh similar age limits.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
+      "headline": "Wall Street launches 23-hour stock trading",
+      "summary": "Nasdaq, NYSE Arca, Cboe EDGX and other venues began trading US stocks nearly around the clock on weekdays starting Sunday at 9 p.m. ET, while the main NYSE floor keeps traditional hours. Supporters say it serves global investors; critics worry about thin liquidity and wider price swings overnight.",
+      "source": "Axios",
+      "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
     },
     {
-      "tag": "Security",
-      "headline": "Chrome will stop trusting popular P-256 HTTPS certificates in 2027",
-      "summary": "Google said Chrome will drop trust in ECDSA P-256 certificates by March 15, 2027, pushing site operators to stronger or quantum-resistant options. Ars Technica estimates well over 100 million certificates are affected. The move follows this week's NSA and CISA push for post-quantum encryption, which also rattled crypto markets.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march"
+      "tag": "AI",
+      "headline": "Google's Gemini 4 Neon becomes a developer favorite",
+      "summary": "Google's cheaper Gemini 4 Neon model, launched in November, is being adopted as the default by a number of AI companies, and OpenRouter says Google's models overtook Anthropic's in usage for the first time this year. Sundar Pichai said Gemini usage is at all-time highs.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "YouTube to stop paying subscription royalties on fully AI-made music",
+      "summary": "YouTube says songs generated entirely by AI will be excluded from its subscription royalty pool, though such uploads can still earn ad revenue. The move is pitched as protecting human artists as AI music floods streaming platforms.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Chip earnings week: Broadcom and Adobe on deck",
+      "summary": "Broadcom and Adobe report later this week, a key test for AI spending after Friday's sell-off knocked semiconductor ETFs down more than 6%. Investors will look for signs that AI infrastructure demand is holding up despite OpenAI's reported revenue shortfall.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
     }
   ],
   "markets": {
-    "asOf": "market close, Fri Dec 4 (Bitcoin as of late Sunday morning ET; futures reopen 5 PM CT Sunday)",
-    "summary": "Stocks ended last week on a sharp down day as Nvidia's filing delay and OpenAI's stalled revenue hit AI names; Bitcoin has recovered to about $46,400 after nearing $40,000, and trading resumes Monday ahead of the Dec. 9 Fed meeting.",
+    "asOf": "pre-market, Dec 7 (index levels are Friday Dec 4 close; Bitcoin ~6:30 AM ET)",
+    "summary": "Futures are modestly lower, led by the Nasdaq, as Nvidia's filing troubles and an expected Fed rate hike Wednesday keep investors cautious after Friday's AI sell-off.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,760",
+        "value": "50,761",
         "change": "-0.8%"
       },
       {
@@ -83,116 +76,106 @@
       },
       {
         "name": "Nasdaq",
-        "value": "24,186",
+        "value": "24,187",
         "change": "-2.4%"
       },
       {
+        "name": "S&P futures",
+        "value": "",
+        "change": "-0.1%"
+      },
+      {
+        "name": "Nasdaq-100 futures",
+        "value": "",
+        "change": "-0.5%"
+      },
+      {
         "name": "10-yr yield",
-        "value": "5.01%",
-        "change": "-0.06"
+        "value": "5.02%",
+        "change": "-0.05"
       },
       {
         "name": "WTI oil",
-        "value": "$82.94",
-        "change": "-1.7%"
+        "value": "$83.62",
+        "change": "+0.6%"
       },
       {
         "name": "Bitcoin",
-        "value": "$46,400",
+        "value": "$48,060",
         "change": ""
       }
     ],
     "movers": [
       {
-        "symbol": "CRWV",
-        "name": "CoreWeave",
-        "change": "-12.2%",
-        "note": "AI cloud sell-off on OpenAI revenue report"
-      },
-      {
-        "symbol": "NBIS",
-        "name": "Nebius Group",
-        "change": "-11.5%",
-        "note": "Neocloud stocks hit by OpenAI growth worries"
-      },
-      {
-        "symbol": "ORCL",
-        "name": "Oracle",
-        "change": "-9.5%",
-        "note": "Large data-center deal with OpenAI"
-      },
-      {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-7.8%",
-        "note": "Report of another delayed 10-Q filing"
+        "change": "-3.5%",
+        "note": "Premarket; delayed 10-Q over accounting control weaknesses"
       },
       {
-        "symbol": "ULTA",
-        "name": "Ulta Beauty",
-        "change": "+5.9%",
-        "note": "Quarterly beat and raised full-year outlook"
+        "symbol": "IONQ",
+        "name": "IonQ",
+        "change": "+4%",
+        "note": "Overnight; UK government quantum contract with Infleqtion"
+      },
+      {
+        "symbol": "GLXY",
+        "name": "Galaxy Digital",
+        "change": "+3%",
+        "note": "Overnight; crypto stocks rebound as Bitcoin steadies"
+      },
+      {
+        "symbol": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "change": "-6.6%",
+        "note": "Friday; chip stocks routed by Nvidia news"
       }
     ],
-    "source": "Unusual Whales / Kiplinger",
-    "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    "source": "Fortune / Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
   },
   "other": [
     {
-      "tag": "US",
-      "headline": "Army executes Fort Hood gunman Nidal Hasan by firing squad",
-      "summary": "Former Army Maj. Nidal Hasan was executed by firing squad Saturday at Fort Hood, where he killed 13 people in the 2009 attack, the military confirmed. Courts turned aside last-minute appeals, including a Supreme Court request. It was the first US military execution since 1961.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+      "tag": "World",
+      "headline": "US says F-16 lost near Hormuz was downed by friendly fire",
+      "summary": "Central Command said Sunday the F-16 that went down near the Strait of Hormuz on Friday was hit after incorrect targeting by another US aircraft; the pilot ejected and was rescued in good condition. Separately, Iran says five tankers caught fire after explosions in the strait, and CIA Director Ratcliffe said Iran's oil revenue outside the US blockade will run dry by year's end.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
     },
     {
-      "tag": "World",
-      "headline": "Militants storm Barrick's Reko Diq mine project in Pakistan",
-      "summary": "Separatist militants attacked Barrick's Reko Diq copper-gold project in Balochistan late in the week and took hostages, with reports of several people killed before hostages were freed and work halted. The attack raises doubts about one of Pakistan's biggest foreign investments.",
-      "source": "CP24 / Reuters",
-      "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+      "tag": "US",
+      "headline": "Tornadoes tear through the South",
+      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging or destroying more than 200 buildings and injuring at least 25 people. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.",
+      "source": "AP",
+      "url": "https://apnews.com/"
+    },
+    {
+      "tag": "US",
+      "headline": "Congress unveils five-year farm bill text",
+      "summary": "House and Senate agriculture committees released the bill Sunday. It reauthorizes SNAP with new anti-fraud rules, allows year-round E15 gasoline sales and delays state cost-sharing for SNAP by two years; no votes are scheduled yet.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/"
     },
     {
       "tag": "Business",
-      "headline": "US unexpectedly lost 6,000 jobs in November",
-      "summary": "Employers cut 6,000 jobs versus forecasts for about 90,000 gains, and September and October were revised down by a combined 78,000. Unemployment slipped to 4.0% as people left the labor force. The Fed meets Dec. 9 with markets still pricing a rate move.",
-      "source": "AP",
-      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
+      "headline": "Fed expected to hike rates despite job losses",
+      "summary": "Markets put about 95% odds on a quarter-point increase Wednesday even after November payrolls unexpectedly fell by 6,000, as inflation and 5% Treasury yields keep pressure on the Fed. President Trump has called for a large cut instead.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
     },
     {
       "tag": "World",
-      "headline": "Pentagon says China tested a weapon in orbit",
-      "summary": "US defense officials say China tested a space-based weapon in late October, and Pacific commander Adm. Samuel Paparo called it brazen. President Trump responded that the US does similar things.",
-      "source": "ABC News",
-      "url": "https://abc7news.com/story/pentagon-says-china-recently-tested-space-weapon/20110543/"
-    },
-    {
-      "tag": "Health",
-      "headline": "New 'Perijove' COVID variant gains ground in the US",
-      "summary": "The PJ.2.1 variant, nicknamed Perijove, is driving a rise in infections in the US and Canada and has been found in at least 18 countries. The WHO rates the overall risk as low, and symptoms so far resemble earlier strains.",
-      "source": "Axios",
-      "url": "https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
+      "headline": "Eisenkot moves to form Israeli emergency government",
+      "summary": "Gadi Eisenkot told Israel's president he is ready to form a minority emergency government, a step toward replacing Prime Minister Netanyahu; a confidence vote would have to follow within seven days.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news"
     },
     {
       "tag": "World",
-      "headline": "Blast at Russia's main nuclear weapons lab kills five",
-      "summary": "An explosion and fire at the Sarov nuclear research center killed five people. Officials called it an accident in an experimental munitions shop and said no radiation was released.",
-      "source": "AP",
-      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
-    },
-    {
-      "tag": "US",
-      "headline": "John Bolton sentenced to six months in prison",
-      "summary": "Former national security adviser John Bolton was sentenced in Maryland federal court for keeping classified information, after pleading guilty. The judge said probation would not be enough.",
-      "source": "AP",
-      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-10-24-a-m-est/article_528f1df5-c84d-594b-9df2-12539cfbceb9.html"
-    },
-    {
-      "tag": "Kentucky",
-      "headline": "TeraWulf seeks billions in debt for Kentucky AI data center",
-      "summary": "TeraWulf is raising billions in debt to build its Kentucky data-center campus, which is leased to Anthropic under a 20-year deal valued around $19 billion, with Google backstopping the rent.",
-      "source": "Bloomberg Law",
-      "url": "https://news.bloomberglaw.com/artificial-intelligence/terawulf-eyes-3-5-billion-for-anthropic-leased-data-center"
+      "headline": "Houthis and Saudi Arabia trade threats as Lebanon unrest grows",
+      "summary": "The Houthis claimed strikes on Saudi targets and threatened Aramco's Riyadh headquarters, while pro-Hezbollah protests in Beirut have injured more than 80 soldiers and security personnel, prompting President Aoun to urge calm.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
     }
   ]
 }
