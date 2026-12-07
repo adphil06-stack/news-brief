@@ -1,28 +1,42 @@
 {
   "date": "2026-12-07",
   "dateLabel": "Monday, December 7, 2026",
-  "updated": "6:16 AM CT, Dec 7",
+  "updated": "11:20 AM CT, Dec 7",
   "glance": [
-    "Stock futures are slightly lower to start a busy week, with Nvidia down about 3.5% before the bell after flagging accounting weaknesses that delayed its quarterly filing.",
-    "The Fed is widely expected to raise rates by a quarter point on Wednesday; November CPI follows Thursday.",
-    "Anthropic CEO Dario Amodei renewed his call for a global AI slowdown Sunday night, weighing on AI-linked shares overnight.",
-    "Bitcoin has steadied near $48,000 after a roughly 20% five-day slide on AI-cryptography fears.",
-    "Nasdaq and several other exchanges began 23-hour weekday stock trading Sunday night."
+    "Tesla is down roughly 10% or more after merger talks with SpaceX ended over valuation; SpaceX shares fell about 3%.",
+    "Tech leads the market lower: the Nasdaq is off about 1.6% and the S&P 500 about 0.8% mid-morning, while the Dow is flat.",
+    "Nvidia's slide continues as it reviews chip shipments to Taiwan amid its delayed filing; TSMC fell about 5% overseas.",
+    "Israel's Knesset must vote by Dec. 14 on whether Gadi Eisenkot can form a government and unseat Netanyahu.",
+    "The Fed is widely expected to raise rates by a quarter point Wednesday; November CPI follows Thursday."
   ],
   "tech": [
     {
+      "tag": "Big Tech",
+      "headline": "Tesla and SpaceX call off merger talks; Tesla shares tumble",
+      "summary": "Tesla ended talks to combine with SpaceX after the two sides could not agree on valuation, and its stock fell roughly 9% to 12% in early trading Monday, by different reports. SpaceX shares slipped about 3%. The collapse removes a deal many investors had priced in and adds to pressure on AI- and Musk-linked stocks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html"
+    },
+    {
       "tag": "Chips",
-      "headline": "Nvidia slides again before the bell as accounting questions linger",
-      "summary": "Nvidia shares were down about 3.5% in early premarket trading Monday after the company said Friday it can't file its third-quarter 10-Q yet because of material weaknesses in internal accounting controls and an independent board probe of executive conduct. Attorney General Todd Blanche said Sunday investigators have seen no evidence that Jensen Huang or Nvidia broke the law, though Justice Department probes of intermediaries continue. Huang returns Thursday for a classified House Intelligence Committee hearing.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
+      "headline": "Nvidia extends its slide, reviews chip shipments to Taiwan",
+      "summary": "Nvidia fell further Monday, after dropping about 6% in the new overnight session, as it reviews chip shipments to Taiwan on top of the delayed quarterly filing over accounting-control weaknesses. TSMC dropped about 5% in Taipei and dragged Asian markets. Jensen Huang faces a classified House Intelligence Committee hearing Thursday.",
+      "source": "The Private Banker",
+      "url": "https://leprivatebanker.com/2026/12/07/nasdaq-drops-1-2-at-the-open-as-nvidia-extends-its-slide-into-a-week-with-a-fed-hike-and-cpi/"
     },
     {
       "tag": "AI",
-      "headline": "Amodei renews call for a global slowdown in AI development",
-      "summary": "Anthropic CEO Dario Amodei posted Sunday evening repeating his call for a worldwide slowdown in AI development, while also arguing the US shouldn't pause unless China does too. The post landed on already shaky tech sentiment and was cited as a drag on AI stocks in overnight trading.",
-      "source": "Investing.com",
-      "url": "https://in.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5742732"
+      "headline": "Report: OpenAI revenue falls short of internal targets",
+      "summary": "The Wall Street Journal reports OpenAI's annualized revenue was about $50 billion at the end of November, roughly flat for two months and nearly 20% below internal projections. Fourth-quarter revenue reportedly missed targets, partly blamed on a lukewarm reception for GPT-6.2, adding to questions about AI growth.",
+      "source": "WorldAttention (citing WSJ)",
+      "url": "https://worldattention.com/daily-briefing/2026-12-07"
+    },
+    {
+      "tag": "Security",
+      "headline": "Chrome will distrust P-256 certificates in a quantum-safety push",
+      "summary": "Google said that starting March 15, 2027, Chrome will stop trusting certificate chains that use ECDSA P-256 keys, showing a full-page warning on affected sites until they move to quantum-resistant encryption. The move follows last week's warnings from OpenAI and Anthropic that AI models found weaknesses in some widely used cryptography.",
+      "source": "WorldAttention",
+      "url": "https://worldattention.com/daily-briefing/2026-12-07"
     },
     {
       "tag": "Security",
@@ -32,109 +46,92 @@
       "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
     },
     {
-      "tag": "Software",
-      "headline": "Wall Street launches 23-hour stock trading",
-      "summary": "Nasdaq, NYSE Arca, Cboe EDGX and other venues began trading US stocks nearly around the clock on weekdays starting Sunday at 9 p.m. ET, while the main NYSE floor keeps traditional hours. Supporters say it serves global investors; critics worry about thin liquidity and wider price swings overnight.",
-      "source": "Axios",
-      "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+      "tag": "Security",
+      "headline": "DoorDash confirms breach carried out with AI tools",
+      "summary": "DoorDash confirmed a November breach in which attackers used automated AI tools to get into its systems. Names, emails, phone numbers and delivery addresses of users in four countries were exposed.",
+      "source": "WorldAttention",
+      "url": "https://worldattention.com/daily-briefing/2026-12-07"
     },
     {
       "tag": "AI",
-      "headline": "Google's Gemini 4 Neon becomes a developer favorite",
-      "summary": "Google's cheaper Gemini 4 Neon model, launched in November, is being adopted as the default by a number of AI companies, and OpenRouter says Google's models overtook Anthropic's in usage for the first time this year. Sundar Pichai said Gemini usage is at all-time highs.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "YouTube to stop paying subscription royalties on fully AI-made music",
-      "summary": "YouTube says songs generated entirely by AI will be excluded from its subscription royalty pool, though such uploads can still earn ad revenue. The move is pitched as protecting human artists as AI music floods streaming platforms.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Chip earnings week: Broadcom and Adobe on deck",
-      "summary": "Broadcom and Adobe report later this week, a key test for AI spending after Friday's sell-off knocked semiconductor ETFs down more than 6%. Investors will look for signs that AI infrastructure demand is holding up despite OpenAI's reported revenue shortfall.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+      "headline": "Gemini 4 Neon passes 100 trillion API tokens",
+      "summary": "Sundar Pichai said Google's Gemini 4 Neon topped 100 trillion cumulative API tokens two weeks after launch, about 50% faster than any previous Google model. It is now available to AI Pro and Ultra subscribers in Search's AI Mode.",
+      "source": "WorldAttention",
+      "url": "https://worldattention.com/daily-briefing/2026-12-07"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 7 (index levels are Friday Dec 4 close; Bitcoin ~6:30 AM ET)",
-    "summary": "Futures are modestly lower, led by the Nasdaq, as Nvidia's filing troubles and an expected Fed rate hike Wednesday keep investors cautious after Friday's AI sell-off.",
+    "asOf": "about 9:30 AM CT, Dec 7 (intraday; index levels not confirmed)",
+    "summary": "Tech is dragging stocks lower as Tesla and Nvidia slide ahead of an expected Fed rate hike Wednesday, while the Dow holds near flat.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,761",
-        "change": "-0.8%"
+        "value": "",
+        "change": "+0.1%"
       },
       {
         "name": "S&P 500",
-        "value": "7,297",
-        "change": "-1.5%"
+        "value": "",
+        "change": "-0.8%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,187",
-        "change": "-2.4%"
-      },
-      {
-        "name": "S&P futures",
         "value": "",
-        "change": "-0.1%"
-      },
-      {
-        "name": "Nasdaq-100 futures",
-        "value": "",
-        "change": "-0.5%"
+        "change": "-1.6%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.02%",
-        "change": "-0.05"
+        "value": "5.01%",
+        "change": ""
       },
       {
-        "name": "WTI oil",
-        "value": "$83.62",
-        "change": "+0.6%"
+        "name": "Brent oil",
+        "value": "$92",
+        "change": ""
       },
       {
         "name": "Bitcoin",
-        "value": "$48,060",
-        "change": ""
+        "value": "$46,900",
+        "change": "+0.5%"
       }
     ],
     "movers": [
       {
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "change": "-10%",
+        "note": "Approx.; SpaceX merger talks ended over valuation"
+      },
+      {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-3.5%",
-        "note": "Premarket; delayed 10-Q over accounting control weaknesses"
+        "change": "-5.8%",
+        "note": "Overnight session; filing delay, Taiwan shipment review"
       },
       {
-        "symbol": "IONQ",
-        "name": "IonQ",
-        "change": "+4%",
-        "note": "Overnight; UK government quantum contract with Infleqtion"
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "change": "-6%",
+        "note": "Filed a mixed shelf offering of undisclosed size"
       },
       {
-        "symbol": "GLXY",
-        "name": "Galaxy Digital",
-        "change": "+3%",
-        "note": "Overnight; crypto stocks rebound as Bitcoin steadies"
-      },
-      {
-        "symbol": "SOXX",
-        "name": "iShares Semiconductor ETF",
-        "change": "-6.6%",
-        "note": "Friday; chip stocks routed by Nvidia news"
+        "symbol": "GEV",
+        "name": "GE Vernova",
+        "change": "-5%",
+        "note": "Premarket; JPMorgan downgrade on peaking AI capex"
       }
     ],
-    "source": "Fortune / Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+    "source": "El Fondo / The Private Banker / Fortune",
+    "url": "https://www.el-fondo.com/en/news/sp-500-falls-083-amid-tech-drag-and-fed-rate-expectations"
   },
   "other": [
+    {
+      "tag": "World",
+      "headline": "Knesset must vote by Dec. 14 on Eisenkot government",
+      "summary": "Israel's parliament speaker formally said Monday that opposition leader Gadi Eisenkot is ready to form a government, starting a seven-day clock for a vote that could oust Netanyahu. Eisenkot lacks a 61-seat majority and is courting the ultra-Orthodox United Torah Judaism party, which could test his pledge to end their military exemption.",
+      "source": "AP via News4JAX",
+      "url": "https://www.news4jax.com/business/2026/12/07/israels-parliament-to-vote-within-7-days-on-a-coalition-government-and-other-mideast-news/"
+    },
     {
       "tag": "World",
       "headline": "US says F-16 lost near Hormuz was downed by friendly fire",
@@ -143,18 +140,11 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
     },
     {
-      "tag": "US",
-      "headline": "Tornadoes tear through the South",
-      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging or destroying more than 200 buildings and injuring at least 25 people. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.",
-      "source": "AP",
-      "url": "https://apnews.com/"
-    },
-    {
-      "tag": "US",
-      "headline": "Congress unveils five-year farm bill text",
-      "summary": "House and Senate agriculture committees released the bill Sunday. It reauthorizes SNAP with new anti-fraud rules, allows year-round E15 gasoline sales and delays state cost-sharing for SNAP by two years; no votes are scheduled yet.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/"
+      "tag": "World",
+      "headline": "Houthis say Saudi strikes kill five in Yemen",
+      "summary": "Houthi officials said two strikes they blamed on Saudi Arabia killed five people, including two at a Sanaa market; Saudi Arabia had not commented. Fighting has escalated in recent months after the 2022 truce broke down, as pro-Hezbollah unrest also grows in Lebanon.",
+      "source": "AP via News4JAX",
+      "url": "https://www.news4jax.com/business/2026/12/07/israels-parliament-to-vote-within-7-days-on-a-coalition-government-and-other-mideast-news/"
     },
     {
       "tag": "Business",
@@ -164,18 +154,18 @@
       "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
     },
     {
-      "tag": "World",
-      "headline": "Eisenkot moves to form Israeli emergency government",
-      "summary": "Gadi Eisenkot told Israel's president he is ready to form a minority emergency government, a step toward replacing Prime Minister Netanyahu; a confidence vote would have to follow within seven days.",
-      "source": "BBC",
-      "url": "https://www.bbc.com/news"
+      "tag": "US",
+      "headline": "Congress unveils five-year farm bill text",
+      "summary": "House and Senate agriculture committees released the bill Sunday. It reauthorizes SNAP with new anti-fraud rules, allows year-round E15 gasoline sales and delays state cost-sharing for SNAP by two years; no votes are scheduled yet.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/"
     },
     {
-      "tag": "World",
-      "headline": "Houthis and Saudi Arabia trade threats as Lebanon unrest grows",
-      "summary": "The Houthis claimed strikes on Saudi targets and threatened Aramco's Riyadh headquarters, while pro-Hezbollah protests in Beirut have injured more than 80 soldiers and security personnel, prompting President Aoun to urge calm.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+      "tag": "US",
+      "headline": "Tornadoes tear through the South",
+      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging or destroying more than 200 buildings and injuring at least 25 people. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.",
+      "source": "AP",
+      "url": "https://apnews.com/"
     }
   ]
 }
