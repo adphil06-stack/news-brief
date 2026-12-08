@@ -1,26 +1,33 @@
 {
   "date": "2026-12-08",
   "dateLabel": "Tuesday, December 8, 2026",
-  "updated": "6:15 AM CT, Dec 8",
+  "updated": "11:20 AM CT, Dec 8",
   "glance": [
-    "Stock futures point higher (Nasdaq-100 +0.9%, S&P +0.55%) as chip stocks bounce after Monday's tech selloff.",
-    "The Fed opens a two-day meeting today; markets see a quarter-point rate hike Wednesday as all but certain.",
-    "Nvidia's delayed quarterly filing is due Wednesday, with shareholder suits over its board's oversight piling up.",
-    "Trump threatens to halt Ukraine aid and pull troops from Europe if Congress misses Friday's funding deadline.",
-    "Israel's ultra-Orthodox UTJ moves toward talks with Gadi Eisenkot, boosting his bid to replace Netanyahu."
+    "NYT: Anthropic and OpenAI models found a serious elliptic-curve crypto flaw, fueling the quantum-safe scramble.",
+    "Stocks edge up then fade toward flat; Microsoft and Meta lead AI rebound, Tesla slides again.",
+    "Fed's two-day meeting is underway; a quarter-point hike Wednesday is widely expected, CPI Thursday.",
+    "Zelenskyy urges US pressure on Russia after Trump ties Ukraine aid to Friday's funding deadline.",
+    "Nvidia's delayed quarterly filing is due Wednesday after a 16% four-day drop."
   ],
   "tech": [
     {
+      "tag": "Security",
+      "headline": "Anthropic and OpenAI models found a 'serious' flaw in elliptic-curve crypto",
+      "summary": "The New York Times reports that Anthropic's unreleased models uncovered a weakness in elliptic-curve cryptography in October, and OpenAI independently reproduced it in November. How dangerous it is remains disputed: some sources say it could be exploited without quantum computers, while another says it hits only a weaker variant of the standard. The companies say NIST's post-quantum standards are unaffected, and the finding explains the recent rush toward quantum-safe encryption.",
+      "source": "The Block (citing NYT)",
+      "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+    },
+    {
       "tag": "Chips",
-      "headline": "Nvidia steadies premarket ahead of delayed filing",
-      "summary": "Nvidia shares rose about 2% in early trading after a nearly 6% drop Monday to about $131. Its late quarterly report is due Wednesday, and investors are watching for details on internal-control weaknesses and the board's export-compliance review. Shareholder lawsuits accusing the company and CEO Jensen Huang of misleading investors are also mounting.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      "headline": "Nvidia flat as hyperscalers lead tech rebound",
+      "summary": "Microsoft (+2.4%) and Meta (+1.3%) led a partial recovery in AI stocks Tuesday morning, while Nvidia hovered near flat after falling more than 16% over four sessions. Its delayed quarterly filing is due Wednesday, with investors watching for details on internal-control issues and the board's export-compliance review, and shareholder suits are piling up.",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
     },
     {
       "tag": "Big Tech",
       "headline": "Tesla's SpaceX breakup wipes out a record $168B",
-      "summary": "Tesla lost a record amount of market value Monday after it and SpaceX called off merger talks over disagreements on valuation. The stock was down roughly 2% more before the open Tuesday, as investors reassess how much of Tesla's value rested on the combination.",
+      "summary": "Tesla lost a record amount of market value Monday, about 10%, after it and SpaceX called off merger talks over valuation. Shares fell another roughly 3% Tuesday morning as investors question how Tesla will fund its robotaxi and humanoid-robot ambitions on its own.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     },
@@ -32,11 +39,11 @@
       "url": "https://interoperable-context.org/letter"
     },
     {
-      "tag": "Security",
-      "headline": "NATO chief warns AI could break encryption sooner than expected",
-      "summary": "Secretary-General Mark Rutte said AI advances could put alliance encryption at risk faster than planned. It follows an NSA alert last week urging an immediate move to quantum-safe encryption, and companies are now compressing multi-year security upgrades into months.",
-      "source": "Anadolu Agency",
-      "url": "https://aa.com.tr/en/world/nato-chief-warns-ai-could-threaten-encryption-systems-sooner-than-expected/4150999"
+      "tag": "Startups",
+      "headline": "DatologyAI raises $100M at a $1B valuation",
+      "summary": "The startup, which helps companies pick the best training data for custom AI models, closed a Series B led by Bain Capital Ventures and NEA. Separately, Cohere released open-weight Transcribe 2 speech-recognition models covering 14 languages.",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
     },
     {
       "tag": "Policy",
@@ -47,90 +54,90 @@
     },
     {
       "tag": "Gadgets",
-      "headline": "Wing and DoorDash scale up drone delivery",
-      "summary": "Alphabet's Wing and DoorDash are expanding their drone delivery partnership as the service moves from pilot programs toward mainstream use in more US markets.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
-    },
-    {
-      "tag": "Security",
-      "headline": "Study: AI agents can breach weak networks in minutes",
-      "summary": "In more than 200 controlled tests on deliberately vulnerable corporate-style networks, security firm Silverfort found autonomous AI attackers reached full compromise in a median of under 12 minutes after getting a foothold. The vendor says the results expose weak identity controls, not how every real company would fare.",
-      "source": "Silverfort",
-      "url": "https://www.silverfort.com/the-ai-attack-lab-report/"
+      "headline": "Nothing unveils $199 Ear Note AI earbuds",
+      "summary": "Nothing's new earbuds are pitched at office workers, recording and transcribing meetings through its Essential app. A free tier covers 300 minutes a month, with paid plans for more; a ship date hasn't been announced.",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/nothing-ear-note-price-release-date-2000849852"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 8 (about 3:15 AM CT)",
-    "summary": "Futures are rebounding as chipmakers recover from two days of AI-driven selling, with the Fed's rate decision Wednesday and CPI Thursday in focus; Monday the S&P 500 fell 1.0% to 7,223 and the Nasdaq 1.5% to 23,826.",
+    "asOf": "intraday, Dec 8 (indexes 9:07 AM CT; yield, oil, bitcoin 7:50 AM CT)",
+    "summary": "Stocks opened modestly higher as Microsoft and Meta led a bounce in AI names, but gains faded toward flat by late morning (S&P about +0.1%) as investors turned cautious before Wednesday's expected Fed hike.",
     "indexes": [
       {
-        "name": "Dow futures",
-        "value": "50,615",
-        "change": "+0.27%"
+        "name": "Dow",
+        "value": "50,495",
+        "change": "+0.15%"
       },
       {
-        "name": "S&P 500 futures",
-        "value": "7,271",
-        "change": "+0.55%"
+        "name": "S&P 500",
+        "value": "7,235",
+        "change": "+0.18%"
       },
       {
-        "name": "Nasdaq-100 futures",
-        "value": "26,726",
-        "change": "+0.89%"
+        "name": "Nasdaq",
+        "value": "23,915",
+        "change": "+0.37%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.00%",
-        "change": "-0.02"
+        "value": "4.99%",
+        "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$81.73",
-        "change": "+0.2%"
+        "value": "$82.40",
+        "change": "+1.0%"
       },
       {
         "name": "Bitcoin",
-        "value": "$47,900",
-        "change": "-0.3%"
+        "value": "$47,815",
+        "change": "-0.04%"
       }
     ],
     "movers": [
       {
-        "symbol": "TOL",
-        "name": "Toll Brothers",
-        "change": "-9.1%",
-        "note": "Quarterly miss, orders down 15%, 2027 delivery outlook cut"
+        "symbol": "CHTR",
+        "name": "Charter",
+        "change": "+9.9%",
+        "note": "Cable stocks rally; Comcast also up about 6.5%"
       },
       {
-        "symbol": "NYT",
-        "name": "New York Times",
-        "change": "+3.1%",
-        "note": "Agreed to buy Letterboxd for $330 million"
-      },
-      {
-        "symbol": "AMD",
-        "name": "AMD",
-        "change": "+3.0%",
-        "note": "Chip stocks rebound after Monday's selloff"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "+1.9%",
-        "note": "Bounces after ~6% drop; delayed 10-Q due Wednesday"
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "change": "+2.4%",
+        "note": "Hyperscalers lead rebound after AI selloff"
       },
       {
         "symbol": "TSLA",
         "name": "Tesla",
-        "change": "-1.9%",
-        "note": "More selling after SpaceX merger talks ended"
+        "change": "-3.3%",
+        "note": "Extends slide after SpaceX merger talks collapsed"
+      },
+      {
+        "symbol": "TOL",
+        "name": "Toll Brothers",
+        "change": "-4.7%",
+        "note": "Lower quarterly profit; demand slowing"
+      },
+      {
+        "symbol": "T",
+        "name": "AT&T",
+        "change": "-3.2%",
+        "note": "Warned fiber revenue per subscriber will dip"
       }
     ],
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    "source": "Reuters via MarketScreener; Schwab",
+    "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
   },
   "other": [
+    {
+      "tag": "World",
+      "headline": "Zelenskyy presses US on Russia after Trump aid threat",
+      "summary": "Speaking at a European summit in Helsinki on winter preparedness, Zelenskyy urged Washington to step up pressure on Moscow after Trump threatened to cut Ukraine aid if Congress misses Friday's funding deadline. Allies pledged about $124 million for bomb shelters as Russian strikes hit several Ukrainian cities.",
+      "source": "AP via PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+    },
     {
       "tag": "US",
       "headline": "Trump ties Ukraine aid and troops to Friday funding deadline",
@@ -140,10 +147,10 @@
     },
     {
       "tag": "Business",
-      "headline": "Fed opens two-day meeting with a rate hike expected",
-      "summary": "Policymakers begin meeting today, and markets see a quarter-point increase Wednesday as nearly locked in amid high inflation and a steady job market. New projections come with the decision, followed by November CPI on Thursday.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      "headline": "Fed meeting underway; hike expected Wednesday",
+      "summary": "Policymakers opened their two-day meeting today, and markets see a quarter-point rate increase Wednesday as nearly certain amid high inflation. New projections come with the decision, followed by November CPI on Thursday; Broadcom and Adobe report earnings Wednesday.",
+      "source": "Kiplinger",
+      "url": "https://kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
     },
     {
       "tag": "World",
@@ -165,13 +172,6 @@
       "summary": "Severe winter weather has damaged or flooded more than 103,000 tents sheltering displaced Palestinians, affecting over 220,000 people, according to local authorities.",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
-    },
-    {
-      "tag": "World",
-      "headline": "133 nations reaffirm the rules of war",
-      "summary": "Countries representing over 80% of the world's population signed a declaration in Jordan upholding international humanitarian law; Israel and Myanmar did not sign.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/"
     }
   ]
 }
