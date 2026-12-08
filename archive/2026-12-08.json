@@ -1,177 +1,48 @@
 {
   "date": "2026-12-08",
   "dateLabel": "Tuesday, December 8, 2026",
-  "updated": "11:20 AM CT, Dec 8",
+  "updated": "4:15 PM CT, Dec 8",
   "glance": [
-    "NYT: Anthropic and OpenAI models found a serious elliptic-curve crypto flaw, fueling the quantum-safe scramble.",
-    "Stocks edge up then fade toward flat; Microsoft and Meta lead AI rebound, Tesla slides again.",
-    "Fed's two-day meeting is underway; a quarter-point hike Wednesday is widely expected, CPI Thursday.",
-    "Zelenskyy urges US pressure on Russia after Trump ties Ukraine aid to Friday's funding deadline.",
-    "Nvidia's delayed quarterly filing is due Wednesday after a 16% four-day drop."
+    "Stocks close higher as software rallies: Dow +0.6%, S&P 500 +0.5%, Nasdaq +0.8% ahead of Wednesday's Fed decision.",
+    "Germany: AfD's Ulrich Siegmund elected Saxony-Anhalt premier, the far right's first state leader since WWII.",
+    "Anthropic, OpenAI and Google reportedly pause AI code-breaking research after federal warnings over an elliptic-curve flaw.",
+    "Microsoft's Brad Smith asks Congress for power to halt dangerous frontier AI releases.",
+    "Nvidia shareholder sues board over reinstating Jensen Huang; delayed quarterly filing still due Wednesday."
   ],
   "tech": [
-    {
-      "tag": "Security",
-      "headline": "Anthropic and OpenAI models found a 'serious' flaw in elliptic-curve crypto",
-      "summary": "The New York Times reports that Anthropic's unreleased models uncovered a weakness in elliptic-curve cryptography in October, and OpenAI independently reproduced it in November. How dangerous it is remains disputed: some sources say it could be exploited without quantum computers, while another says it hits only a weaker variant of the standard. The companies say NIST's post-quantum standards are unaffected, and the finding explains the recent rush toward quantum-safe encryption.",
-      "source": "The Block (citing NYT)",
-      "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia flat as hyperscalers lead tech rebound",
-      "summary": "Microsoft (+2.4%) and Meta (+1.3%) led a partial recovery in AI stocks Tuesday morning, while Nvidia hovered near flat after falling more than 16% over four sessions. Its delayed quarterly filing is due Wednesday, with investors watching for details on internal-control issues and the board's export-compliance review, and shareholder suits are piling up.",
-      "source": "Reuters via MarketScreener",
-      "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Tesla's SpaceX breakup wipes out a record $168B",
-      "summary": "Tesla lost a record amount of market value Monday, about 10%, after it and SpaceX called off merger talks over valuation. Shares fell another roughly 3% Tuesday morning as investors question how Tesla will fund its robotaxi and humanoid-robot ambitions on its own.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI, Microsoft, Nvidia and Notion back shared AI-agent standards",
-      "summary": "The four companies signed a joint letter committing to expand open standards so instructions, skills and work products can move between different AI agents. It is a pledge rather than a finished specification, but it signals that major players want agents from rival vendors to work together.",
-      "source": "Interoperable Context",
-      "url": "https://interoperable-context.org/letter"
-    },
-    {
-      "tag": "Startups",
-      "headline": "DatologyAI raises $100M at a $1B valuation",
-      "summary": "The startup, which helps companies pick the best training data for custom AI models, closed a Series B led by Bain Capital Ventures and NEA. Separately, Cohere released open-weight Transcribe 2 speech-recognition models covering 14 languages.",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Sen. Slotkin proposes pause on frontier AI and a new safety agency",
-      "summary": "Michigan Democrat Elissa Slotkin released an AI roadmap calling for pauses on frontier model development and data-center construction until guardrails are in place, plus tighter limits on top-end chip sales to China. It also proposes an independent AI safety agency and an AI Bill of Rights; it is a plan, not legislation yet.",
-      "source": "Office of Sen. Slotkin",
-      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Nothing unveils $199 Ear Note AI earbuds",
-      "summary": "Nothing's new earbuds are pitched at office workers, recording and transcribing meetings through its Essential app. A free tier covers 300 minutes a month, with paid plans for more; a ship date hasn't been announced.",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/nothing-ear-note-price-release-date-2000849852"
-    }
+    {"tag": "Security", "headline": "AI labs reportedly pause cryptography research after federal warnings", "summary": "Following reports that Anthropic and OpenAI models uncovered structural weaknesses in elliptic-curve cryptography, the companies and Google have reportedly paused that line of research while the NSA drafts controls, including clearances for researchers and an early government look at code-breaking findings. The flaw is described as mathematical rather than a software bug and does not affect NIST's post-quantum standards, but labs have pulled forward their own quantum-safe migration deadlines.", "source": "The Primary", "url": "https://theprimary.com/ai-tech/2026-12-08/anthropic-openai-google-freeze-encryption-research"},
+    {"tag": "Policy", "headline": "Microsoft asks Congress for power to stop dangerous AI releases", "summary": "In a long policy post, Microsoft president Brad Smith urged lawmakers to give the government authority to block frontier AI models with dangerous capabilities, specifically citing the ability to break encryption. He called for bipartisan legislation in the first half of 2027, adding a major industry voice to a week of AI-safety proposals on Capitol Hill.", "source": "The Next Web", "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"},
+    {"tag": "Chips", "headline": "Nvidia investor sues board over Huang's reinstatement", "summary": "A shareholder filed a derivative suit in Delaware alleging Nvidia's directors breached their duties by restoring Jensen Huang before an outside investigation finished. It adds to pressure on the chipmaker, whose stock closed roughly flat Tuesday after a 16% four-day drop, with its delayed quarterly filing expected Wednesday.", "source": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang"},
+    {"tag": "AI", "headline": "OpenAI claims it disproved a century-old math conjecture", "summary": "OpenAI says its systems produced a disproof of the smooth four-dimensional Poincare conjecture, one of topology's oldest open problems. The claim has not yet been independently verified, but it would be the most significant AI-assisted math result to date if it holds up.", "source": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"},
+    {"tag": "AI", "headline": "Google launches Nano Banana 3 image model", "summary": "Google released the third version of its popular image generation and editing model, aiming to widen access without raising costs. It is also coming to Search with step-by-step editing and transparent-background output.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"},
+    {"tag": "Policy", "headline": "New York Times sues SpaceX's AI unit over Grok", "summary": "The Times filed suit in San Francisco federal court alleging Grok was trained on its articles without permission, mirroring its 2023 case against OpenAI. It is the latest major copyright fight over AI training data.", "source": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"},
+    {"tag": "Startups", "headline": "State officials ask index providers to delay adding Anthropic", "summary": "Five state treasurers and comptrollers asked Nasdaq and FTSE Russell to hold off on including newly public Anthropic in indexes this month, citing the volatility that followed SpaceX's listing. Index inclusion would force passive funds to buy the stock.", "source": "Reuters via Unite.AI", "url": "https://www.unite.ai/state-officials-ask-index-providers-to-delay-anthropics-inclusion/"}
   ],
   "markets": {
-    "asOf": "intraday, Dec 8 (indexes 9:07 AM CT; yield, oil, bitcoin 7:50 AM CT)",
-    "summary": "Stocks opened modestly higher as Microsoft and Meta led a bounce in AI names, but gains faded toward flat by late morning (S&P about +0.1%) as investors turned cautious before Wednesday's expected Fed hike.",
+    "asOf": "market close, Dec 8 (oil and bitcoin late afternoon)",
+    "summary": "Stocks closed higher as software and tech names rebounded from the recent chip-led selloff, with investors awaiting Wednesday's Fed decision, where a quarter-point hike is widely expected.",
     "indexes": [
-      {
-        "name": "Dow",
-        "value": "50,495",
-        "change": "+0.15%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "7,235",
-        "change": "+0.18%"
-      },
-      {
-        "name": "Nasdaq",
-        "value": "23,915",
-        "change": "+0.37%"
-      },
-      {
-        "name": "10-yr yield",
-        "value": "4.99%",
-        "change": "-0.01"
-      },
-      {
-        "name": "WTI oil",
-        "value": "$82.40",
-        "change": "+1.0%"
-      },
-      {
-        "name": "Bitcoin",
-        "value": "$47,815",
-        "change": "-0.04%"
-      }
+      {"name": "Dow", "value": "50,739", "change": "+0.63%"},
+      {"name": "S&P 500", "value": "7,257", "change": "+0.48%"},
+      {"name": "Nasdaq", "value": "24,026", "change": "+0.84%"},
+      {"name": "10-yr yield", "value": "", "change": ""},
+      {"name": "WTI oil", "value": "$82.32", "change": "+0.9%"},
+      {"name": "Bitcoin", "value": "$47,409", "change": "-0.55%"}
     ],
     "movers": [
-      {
-        "symbol": "CHTR",
-        "name": "Charter",
-        "change": "+9.9%",
-        "note": "Cable stocks rally; Comcast also up about 6.5%"
-      },
-      {
-        "symbol": "MSFT",
-        "name": "Microsoft",
-        "change": "+2.4%",
-        "note": "Hyperscalers lead rebound after AI selloff"
-      },
-      {
-        "symbol": "TSLA",
-        "name": "Tesla",
-        "change": "-3.3%",
-        "note": "Extends slide after SpaceX merger talks collapsed"
-      },
-      {
-        "symbol": "TOL",
-        "name": "Toll Brothers",
-        "change": "-4.7%",
-        "note": "Lower quarterly profit; demand slowing"
-      },
-      {
-        "symbol": "T",
-        "name": "AT&T",
-        "change": "-3.2%",
-        "note": "Warned fiber revenue per subscriber will dip"
-      }
+      {"symbol": "SAIL", "name": "SailPoint", "change": "+11.1%", "note": "Results met estimates; security demand after crypto warnings"},
+      {"symbol": "MSFT", "name": "Microsoft", "change": "+4%", "note": "Led software rally; Palantir and CrowdStrike also rose"},
+      {"symbol": "AZO", "name": "AutoZone", "change": "-6.1%", "note": "Fell after quarterly results"},
+      {"symbol": "TSLA", "name": "Tesla", "change": "", "note": "Lower after BNP Paribas downgrade to underperform"},
+      {"symbol": "NVDA", "name": "Nvidia", "change": "", "note": "About flat ahead of delayed filing due Wednesday"}
     ],
-    "source": "Reuters via MarketScreener; Schwab",
-    "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
+    "source": "Yahoo Finance; Reuters", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   "other": [
-    {
-      "tag": "World",
-      "headline": "Zelenskyy presses US on Russia after Trump aid threat",
-      "summary": "Speaking at a European summit in Helsinki on winter preparedness, Zelenskyy urged Washington to step up pressure on Moscow after Trump threatened to cut Ukraine aid if Congress misses Friday's funding deadline. Allies pledged about $124 million for bomb shelters as Russian strikes hit several Ukrainian cities.",
-      "source": "AP via PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
-    },
-    {
-      "tag": "US",
-      "headline": "Trump ties Ukraine aid and troops to Friday funding deadline",
-      "summary": "Trump has threatened to suspend military aid to Ukraine and pull US troops from overseas if Congress doesn't reach a funding deal by Friday, and Defense Secretary Hegseth has drafted an unsigned order to do so. Democrats want limits on Iran war spending while Republicans seek more defense money.",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
-    },
-    {
-      "tag": "Business",
-      "headline": "Fed meeting underway; hike expected Wednesday",
-      "summary": "Policymakers opened their two-day meeting today, and markets see a quarter-point rate increase Wednesday as nearly certain amid high inflation. New projections come with the decision, followed by November CPI on Thursday; Broadcom and Adobe report earnings Wednesday.",
-      "source": "Kiplinger",
-      "url": "https://kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
-    },
-    {
-      "tag": "World",
-      "headline": "Ultra-Orthodox party moves toward Eisenkot coalition",
-      "summary": "A top UTJ rabbi told the Haredi party to advance talks with opposition leader Gadi Eisenkot, a possible path to the majority he needs. The Knesset must hold a confidence vote by Dec. 14, and Netanyahu is urging lawmakers to reject the new government.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
-    },
-    {
-      "tag": "World",
-      "headline": "German state votes on whether to seat first far-right premier",
-      "summary": "Saxony-Anhalt's parliament votes today on a state premier; AfD's Ulrich Siegmund needs three votes beyond his party's 39 of 83 seats. The CDU, SPD and Greens have united behind caretaker minister Tamara Zieschang to block him.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd"
-    },
-    {
-      "tag": "World",
-      "headline": "Storms flood over 100,000 tents in Gaza",
-      "summary": "Severe winter weather has damaged or flooded more than 103,000 tents sheltering displaced Palestinians, affecting over 220,000 people, according to local authorities.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
-    }
+    {"tag": "World", "headline": "AfD wins first German state premiership since WWII", "summary": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund as state premier after he fell short in an earlier round, making him the first far-right head of a German state government since the Nazi era. The vote breaks the long-standing 'firewall' other parties kept against the AfD and drew protests.", "source": "CBS News", "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"},
+    {"tag": "Business", "headline": "Fed meeting underway; hike expected Wednesday", "summary": "The Federal Reserve began its two-day meeting, with markets widely expecting a quarter-point rate increase Wednesday afternoon. November CPI follows on Thursday.", "source": "Kiplinger", "url": "https://kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"},
+    {"tag": "US", "headline": "Trump ties Ukraine aid and troops to Friday funding deadline", "summary": "With government funding expiring Friday, President Trump signaled that military and foreign-aid spending, including support for Ukraine, would be part of the fight over a deal.", "source": "Wall Street Journal", "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"},
+    {"tag": "World", "headline": "Zelenskyy presses US on Russia after aid threat", "summary": "Ukraine's president urged Washington to keep pressure on Moscow after Trump threatened to cut aid, as peace talks remain stalled.", "source": "AP via PBS NewsHour", "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"},
+    {"tag": "World", "headline": "Storms flood over 100,000 tents in Gaza", "summary": "Severe winter weather flooded shelters for displaced Palestinians across Gaza, aid groups said, worsening humanitarian conditions.", "source": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"}
   ]
 }
