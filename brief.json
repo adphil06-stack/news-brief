@@ -1,184 +1,177 @@
 {
-  "date": "2026-12-07",
-  "dateLabel": "Monday, December 7, 2026",
-  "updated": "4:15 PM CT, Dec 7",
+  "date": "2026-12-08",
+  "dateLabel": "Tuesday, December 8, 2026",
+  "updated": "6:15 AM CT, Dec 8",
   "glance": [
-    "Stocks closed lower: Nasdaq -1.5%, S&P 500 -1%, Dow -0.65%, as Tesla sank about 10% after calling off SpaceX merger talks.",
-    "Nvidia fell about 5% more as it delays its quarterly filing and re-checks Taiwan chip shipments for export compliance.",
-    "Deal day in tech: Verizon buys Fidium for about $6.5B, the NYT buys Letterboxd for $330M, and Blue Origin raises $10B+.",
-    "Israel's Knesset must vote by Dec. 14 on whether Gadi Eisenkot can form a government and unseat Netanyahu.",
-    "The Fed announces its rate decision Wednesday, with November CPI on Thursday."
+    "Stock futures point higher (Nasdaq-100 +0.9%, S&P +0.55%) as chip stocks bounce after Monday's tech selloff.",
+    "The Fed opens a two-day meeting today; markets see a quarter-point rate hike Wednesday as all but certain.",
+    "Nvidia's delayed quarterly filing is due Wednesday, with shareholder suits over its board's oversight piling up.",
+    "Trump threatens to halt Ukraine aid and pull troops from Europe if Congress misses Friday's funding deadline.",
+    "Israel's ultra-Orthodox UTJ moves toward talks with Gadi Eisenkot, boosting his bid to replace Netanyahu."
   ],
   "tech": [
     {
-      "tag": "Big Tech",
-      "headline": "Tesla ends SpaceX merger talks; stock drops 10%",
-      "summary": "Special committees at Tesla and SpaceX could not agree on terms, including valuation, and ended talks on combining the two Musk companies. Tesla closed down about 10%, its worst day in months, while SpaceX shares slipped about 1%. The deal had been a major driver of Tesla's recent rally.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
-    },
-    {
       "tag": "Chips",
-      "headline": "Nvidia slide deepens amid filing delay and export probe",
-      "summary": "Nvidia fell roughly 5% Monday after last week's disclosure that it will miss its 10-Q deadline while its board probes CEO Jensen Huang's export-control practices and weaknesses in financial controls. It is also re-evaluating some Taiwan shipments for compliance. Separately, CBS reported on a 2020 agreement with China tied to the Mellanox deal, and the attorney general said he has seen no evidence Huang is a security risk.",
-      "source": "Reuters via The Standard",
-      "url": "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Blue Origin raises $10B+ at a $140B+ valuation",
-      "summary": "Jeff Bezos' rocket company took its first outside funding, with investors reportedly including Amazon, Coatue, Accel, OpenAI and Nvidia. The raise sets up Blue Origin as a better-funded rival to SpaceX just as the Tesla-SpaceX combination collapsed.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3"
+      "headline": "Nvidia steadies premarket ahead of delayed filing",
+      "summary": "Nvidia shares rose about 2% in early trading after a nearly 6% drop Monday to about $131. Its late quarterly report is due Wednesday, and investors are watching for details on internal-control weaknesses and the board's export-compliance review. Shareholder lawsuits accusing the company and CEO Jensen Huang of misleading investors are also mounting.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     },
     {
       "tag": "Big Tech",
-      "headline": "Verizon to buy Fidium for about $6.5 billion",
-      "summary": "Verizon agreed to acquire the private-equity-owned fiber provider and, separately, to buy mid-band spectrum licenses in 98 US markets from Array for $1.5 billion. The moves deepen its push into home broadband and boost wireless capacity.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion"
+      "headline": "Tesla's SpaceX breakup wipes out a record $168B",
+      "summary": "Tesla lost a record amount of market value Monday after it and SpaceX called off merger talks over disagreements on valuation. The stock was down roughly 2% more before the open Tuesday, as investors reassess how much of Tesla's value rested on the combination.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     },
     {
       "tag": "AI",
-      "headline": "Jane Street puts $3B more into CoreWeave",
-      "summary": "The trading firm's added investment helps fund CoreWeave's backlog through 2027, and the AI cloud company also raised $650 million. CoreWeave stock still fell about 5% after it filed a mixed shelf offering.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave"
-    },
-    {
-      "tag": "AI",
-      "headline": "Meta launches Muse AI agent in the EU",
-      "summary": "Meta's personal AI agent is now available to adults in Europe on iOS, Android and the web, with support for its AI glasses planned. The launch extends Meta's agent push into a market where regulation has slowed its AI rollouts.",
-      "source": "Meta Newsroom",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      "headline": "OpenAI, Microsoft, Nvidia and Notion back shared AI-agent standards",
+      "summary": "The four companies signed a joint letter committing to expand open standards so instructions, skills and work products can move between different AI agents. It is a pledge rather than a finished specification, but it signals that major players want agents from rival vendors to work together.",
+      "source": "Interoperable Context",
+      "url": "https://interoperable-context.org/letter"
     },
     {
       "tag": "Security",
-      "headline": "LG Energy Solution restarts most plants after cyberattack",
-      "summary": "The battery maker resumed production at 10 of 15 plants it had suspended worldwide after a cyberattack. Affiliate LG CNS reported suspected intrusions at other group companies. Separately, the NSA is weighing limits on AI-powered cryptography research, Reuters reported.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/"
+      "headline": "NATO chief warns AI could break encryption sooner than expected",
+      "summary": "Secretary-General Mark Rutte said AI advances could put alliance encryption at risk faster than planned. It follows an NSA alert last week urging an immediate move to quantum-safe encryption, and companies are now compressing multi-year security upgrades into months.",
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/world/nato-chief-warns-ai-could-threaten-encryption-systems-sooner-than-expected/4150999"
     },
     {
-      "tag": "Software",
-      "headline": "New York Times to buy Letterboxd for $330 million",
-      "summary": "The Times is adding the social film-review app to its growing bundle of games, cooking and sports products. The deal is expected to close by early 2027.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
+      "tag": "Policy",
+      "headline": "Sen. Slotkin proposes pause on frontier AI and a new safety agency",
+      "summary": "Michigan Democrat Elissa Slotkin released an AI roadmap calling for pauses on frontier model development and data-center construction until guardrails are in place, plus tighter limits on top-end chip sales to China. It also proposes an independent AI safety agency and an AI Bill of Rights; it is a plan, not legislation yet.",
+      "source": "Office of Sen. Slotkin",
+      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Wing and DoorDash scale up drone delivery",
+      "summary": "Alphabet's Wing and DoorDash are expanding their drone delivery partnership as the service moves from pilot programs toward mainstream use in more US markets.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Study: AI agents can breach weak networks in minutes",
+      "summary": "In more than 200 controlled tests on deliberately vulnerable corporate-style networks, security firm Silverfort found autonomous AI attackers reached full compromise in a median of under 12 minutes after getting a foothold. The vendor says the results expose weak identity controls, not how every real company would fare.",
+      "source": "Silverfort",
+      "url": "https://www.silverfort.com/the-ai-attack-lab-report/"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 7",
-    "summary": "Tech led a broad selloff as Tesla and Nvidia slumped and AI-spending worries resurfaced ahead of Wednesday's Fed decision.",
+    "asOf": "pre-market, Dec 8 (about 3:15 AM CT)",
+    "summary": "Futures are rebounding as chipmakers recover from two days of AI-driven selling, with the Fed's rate decision Wednesday and CPI Thursday in focus; Monday the S&P 500 fell 1.0% to 7,223 and the Nasdaq 1.5% to 23,826.",
     "indexes": [
       {
-        "name": "Dow",
-        "value": "50,431",
-        "change": "-0.65%"
+        "name": "Dow futures",
+        "value": "50,615",
+        "change": "+0.27%"
       },
       {
-        "name": "S&P 500",
-        "value": "7,223",
-        "change": "-1.0%"
+        "name": "S&P 500 futures",
+        "value": "7,271",
+        "change": "+0.55%"
       },
       {
-        "name": "Nasdaq",
-        "value": "23,827",
-        "change": "-1.5%"
+        "name": "Nasdaq-100 futures",
+        "value": "26,726",
+        "change": "+0.89%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.01%",
-        "change": ""
+        "value": "5.00%",
+        "change": "-0.02"
       },
       {
-        "name": "Brent oil",
-        "value": "$91.48",
-        "change": "-0.1%"
+        "name": "WTI oil",
+        "value": "$81.73",
+        "change": "+0.2%"
       },
       {
         "name": "Bitcoin",
-        "value": "$47,000",
-        "change": ""
+        "value": "$47,900",
+        "change": "-0.3%"
       }
     ],
     "movers": [
       {
-        "symbol": "TSLA",
-        "name": "Tesla",
-        "change": "-10.4%",
-        "note": "Ended merger talks with SpaceX over valuation"
+        "symbol": "TOL",
+        "name": "Toll Brothers",
+        "change": "-9.1%",
+        "note": "Quarterly miss, orders down 15%, 2027 delivery outlook cut"
+      },
+      {
+        "symbol": "NYT",
+        "name": "New York Times",
+        "change": "+3.1%",
+        "note": "Agreed to buy Letterboxd for $330 million"
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "+3.0%",
+        "note": "Chip stocks rebound after Monday's selloff"
       },
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-5%",
-        "note": "Approx.; filing delay and export-compliance review"
+        "change": "+1.9%",
+        "note": "Bounces after ~6% drop; delayed 10-Q due Wednesday"
       },
       {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "-6.7%",
-        "note": "Chip stocks sold off with AI trade"
-      },
-      {
-        "symbol": "CRWD",
-        "name": "CrowdStrike",
-        "change": "-8.2%",
-        "note": "Fell with broad tech selloff"
-      },
-      {
-        "symbol": "COIN",
-        "name": "Coinbase",
-        "change": "+7.9%",
-        "note": "Rebounded as bitcoin recovered toward $47,000"
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "change": "-1.9%",
+        "note": "More selling after SpaceX merger talks ended"
       }
     ],
-    "source": "Reuters via MarketScreener / Invezz / AP",
-    "url": "https://www.marketscreener.com/news/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dc8df422"
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   "other": [
     {
-      "tag": "World",
-      "headline": "Knesset must vote by Dec. 14 on Eisenkot government",
-      "summary": "Israel's parliament speaker said opposition leader Gadi Eisenkot is ready to form a government, starting a seven-day clock for a vote that could end Netanyahu's tenure. Eisenkot says he has a coalition deal for an emergency government, while Netanyahu's allies have called for protests.",
-      "source": "AP via News4JAX",
-      "url": "https://www.news4jax.com/business/2026/12/07/israels-parliament-to-vote-within-7-days-on-a-coalition-government-and-other-mideast-news/"
-    },
-    {
-      "tag": "World",
-      "headline": "Houthi drones hit Riyadh landmark tower",
-      "summary": "The Houthis claimed a drone attack on Riyadh's Faisaliah tower; Saudi officials said several drones were intercepted but one projectile struck the building. Houthi officials also said Saudi strikes killed five in Yemen.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/"
-    },
-    {
       "tag": "US",
-      "headline": "F-16 lost near Hormuz was downed by friendly fire",
-      "summary": "Central Command said the F-16 that went down near the Strait of Hormuz was hit after incorrect targeting by another US aircraft. The pilot ejected and is in good condition.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+      "headline": "Trump ties Ukraine aid and troops to Friday funding deadline",
+      "summary": "Trump has threatened to suspend military aid to Ukraine and pull US troops from overseas if Congress doesn't reach a funding deal by Friday, and Defense Secretary Hegseth has drafted an unsigned order to do so. Democrats want limits on Iran war spending while Republicans seek more defense money.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
     },
     {
       "tag": "Business",
-      "headline": "Fed decision Wednesday, CPI Thursday",
-      "summary": "Traders have priced in a quarter-point hike, per Fortune, even after November payrolls unexpectedly fell by 6,000, as inflation and 5% Treasury yields keep pressure on the Fed. November CPI follows Thursday.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks"
+      "headline": "Fed opens two-day meeting with a rate hike expected",
+      "summary": "Policymakers begin meeting today, and markets see a quarter-point increase Wednesday as nearly locked in amid high inflation and a steady job market. New projections come with the decision, followed by November CPI on Thursday.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     },
     {
       "tag": "World",
-      "headline": "Russian strikes hit Kharkiv and Kryvyi Rih",
-      "summary": "Russian attacks injured 10 people in Kharkiv, including two children, and killed one person in Kryvyi Rih. The Kremlin also questioned the quality of US intelligence on Ukraine.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/russian-strikes-kill-one-injure-over-dozen-ukraine-2026-12-07/"
+      "headline": "Ultra-Orthodox party moves toward Eisenkot coalition",
+      "summary": "A top UTJ rabbi told the Haredi party to advance talks with opposition leader Gadi Eisenkot, a possible path to the majority he needs. The Knesset must hold a confidence vote by Dec. 14, and Netanyahu is urging lawmakers to reject the new government.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
     },
     {
-      "tag": "US",
-      "headline": "Tornadoes tear through the South",
-      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging more than 200 buildings and injuring at least 25 people. Other twisters were reported across several Southern states.",
-      "source": "AP via Yahoo",
-      "url": "https://www.yahoo.com/news/weather-news/article/powerful-tornado-rips-through-northwest-arkansas-damaging-more-than-200-buildings-and-injuring-at-least-25-people-150044031.html"
+      "tag": "World",
+      "headline": "German state votes on whether to seat first far-right premier",
+      "summary": "Saxony-Anhalt's parliament votes today on a state premier; AfD's Ulrich Siegmund needs three votes beyond his party's 39 of 83 seats. The CDU, SPD and Greens have united behind caretaker minister Tamara Zieschang to block him.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd"
+    },
+    {
+      "tag": "World",
+      "headline": "Storms flood over 100,000 tents in Gaza",
+      "summary": "Severe winter weather has damaged or flooded more than 103,000 tents sheltering displaced Palestinians, affecting over 220,000 people, according to local authorities.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+    },
+    {
+      "tag": "World",
+      "headline": "133 nations reaffirm the rules of war",
+      "summary": "Countries representing over 80% of the world's population signed a declaration in Jordan upholding international humanitarian law; Israel and Myanmar did not sign.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/"
     }
   ]
 }

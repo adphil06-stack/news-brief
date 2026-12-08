@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-08",
+  "dateLabel": "Tuesday, December 8, 2026",
+  "updated": "6:15 AM CT, Dec 8",
+  "glance": [
+    "Stock futures point higher (Nasdaq-100 +0.9%, S&P +0.55%) as chip stocks bounce after Monday's tech selloff.",
+    "The Fed opens a two-day meeting today; markets see a quarter-point rate hike Wednesday as all but certain.",
+    "Nvidia's delayed quarterly filing is due Wednesday, with shareholder suits over its board's oversight piling up.",
+    "Trump threatens to halt Ukraine aid and pull troops from Europe if Congress misses Friday's funding deadline.",
+    "Israel's ultra-Orthodox UTJ moves toward talks with Gadi Eisenkot, boosting his bid to replace Netanyahu."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Nvidia steadies premarket ahead of delayed filing",
+      "summary": "Nvidia shares rose about 2% in early trading after a nearly 6% drop Monday to about $131. Its late quarterly report is due Wednesday, and investors are watching for details on internal-control weaknesses and the board's export-compliance review. Shareholder lawsuits accusing the company and CEO Jensen Huang of misleading investors are also mounting.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Tesla's SpaceX breakup wipes out a record $168B",
+      "summary": "Tesla lost a record amount of market value Monday after it and SpaceX called off merger talks over disagreements on valuation. The stock was down roughly 2% more before the open Tuesday, as investors reassess how much of Tesla's value rested on the combination.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI, Microsoft, Nvidia and Notion back shared AI-agent standards",
+      "summary": "The four companies signed a joint letter committing to expand open standards so instructions, skills and work products can move between different AI agents. It is a pledge rather than a finished specification, but it signals that major players want agents from rival vendors to work together.",
+      "source": "Interoperable Context",
+      "url": "https://interoperable-context.org/letter"
+    },
+    {
+      "tag": "Security",
+      "headline": "NATO chief warns AI could break encryption sooner than expected",
+      "summary": "Secretary-General Mark Rutte said AI advances could put alliance encryption at risk faster than planned. It follows an NSA alert last week urging an immediate move to quantum-safe encryption, and companies are now compressing multi-year security upgrades into months.",
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/world/nato-chief-warns-ai-could-threaten-encryption-systems-sooner-than-expected/4150999"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Sen. Slotkin proposes pause on frontier AI and a new safety agency",
+      "summary": "Michigan Democrat Elissa Slotkin released an AI roadmap calling for pauses on frontier model development and data-center construction until guardrails are in place, plus tighter limits on top-end chip sales to China. It also proposes an independent AI safety agency and an AI Bill of Rights; it is a plan, not legislation yet.",
+      "source": "Office of Sen. Slotkin",
+      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Wing and DoorDash scale up drone delivery",
+      "summary": "Alphabet's Wing and DoorDash are expanding their drone delivery partnership as the service moves from pilot programs toward mainstream use in more US markets.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Study: AI agents can breach weak networks in minutes",
+      "summary": "In more than 200 controlled tests on deliberately vulnerable corporate-style networks, security firm Silverfort found autonomous AI attackers reached full compromise in a median of under 12 minutes after getting a foothold. The vendor says the results expose weak identity controls, not how every real company would fare.",
+      "source": "Silverfort",
+      "url": "https://www.silverfort.com/the-ai-attack-lab-report/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 8 (about 3:15 AM CT)",
+    "summary": "Futures are rebounding as chipmakers recover from two days of AI-driven selling, with the Fed's rate decision Wednesday and CPI Thursday in focus; Monday the S&P 500 fell 1.0% to 7,223 and the Nasdaq 1.5% to 23,826.",
+    "indexes": [
+      {
+        "name": "Dow futures",
+        "value": "50,615",
+        "change": "+0.27%"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "7,271",
+        "change": "+0.55%"
+      },
+      {
+        "name": "Nasdaq-100 futures",
+        "value": "26,726",
+        "change": "+0.89%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.00%",
+        "change": "-0.02"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$81.73",
+        "change": "+0.2%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$47,900",
+        "change": "-0.3%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "TOL",
+        "name": "Toll Brothers",
+        "change": "-9.1%",
+        "note": "Quarterly miss, orders down 15%, 2027 delivery outlook cut"
+      },
+      {
+        "symbol": "NYT",
+        "name": "New York Times",
+        "change": "+3.1%",
+        "note": "Agreed to buy Letterboxd for $330 million"
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "+3.0%",
+        "note": "Chip stocks rebound after Monday's selloff"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "+1.9%",
+        "note": "Bounces after ~6% drop; delayed 10-Q due Wednesday"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "change": "-1.9%",
+        "note": "More selling after SpaceX merger talks ended"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  },
+  "other": [
+    {
+      "tag": "US",
+      "headline": "Trump ties Ukraine aid and troops to Friday funding deadline",
+      "summary": "Trump has threatened to suspend military aid to Ukraine and pull US troops from overseas if Congress doesn't reach a funding deal by Friday, and Defense Secretary Hegseth has drafted an unsigned order to do so. Democrats want limits on Iran war spending while Republicans seek more defense money.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed opens two-day meeting with a rate hike expected",
+      "summary": "Policymakers begin meeting today, and markets see a quarter-point increase Wednesday as nearly locked in amid high inflation and a steady job market. New projections come with the decision, followed by November CPI on Thursday.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Ultra-Orthodox party moves toward Eisenkot coalition",
+      "summary": "A top UTJ rabbi told the Haredi party to advance talks with opposition leader Gadi Eisenkot, a possible path to the majority he needs. The Knesset must hold a confidence vote by Dec. 14, and Netanyahu is urging lawmakers to reject the new government.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+    },
+    {
+      "tag": "World",
+      "headline": "German state votes on whether to seat first far-right premier",
+      "summary": "Saxony-Anhalt's parliament votes today on a state premier; AfD's Ulrich Siegmund needs three votes beyond his party's 39 of 83 seats. The CDU, SPD and Greens have united behind caretaker minister Tamara Zieschang to block him.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd"
+    },
+    {
+      "tag": "World",
+      "headline": "Storms flood over 100,000 tents in Gaza",
+      "summary": "Severe winter weather has damaged or flooded more than 103,000 tents sheltering displaced Palestinians, affecting over 220,000 people, according to local authorities.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+    },
+    {
+      "tag": "World",
+      "headline": "133 nations reaffirm the rules of war",
+      "summary": "Countries representing over 80% of the world's population signed a declaration in Jordan upholding international humanitarian law; Israel and Myanmar did not sign.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/"
+    }
+  ]
+}
