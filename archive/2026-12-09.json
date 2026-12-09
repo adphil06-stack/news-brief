@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "dateLabel": "Wednesday, December 9, 2026",
+  "updated": "6:20 AM CT, Dec 9",
+  "glance": [
+    "Fed decision today at 1 PM CT: a quarter-point hike to 4.00-4.25% is about 95% priced in; futures are lower, Nasdaq down about 1%.",
+    "Nvidia's delayed quarterly filing is due today, as an unsealed indictment ties Megaspeed to alleged diversion of Nvidia chips to China.",
+    "Anthropic bars Claude from work aimed at breaking encryption; NATO chief warns AI may threaten encryption sooner than quantum computing.",
+    "Shutdown deadline is Friday; the administration ties a lapse to cutting Ukraine aid and pulling troops from Europe.",
+    "BBC got Grok and Gemini to give working bomb-making instructions using public jailbreak methods."
+  ],
+  "tech": [
+    {"tag": "Chips", "headline": "Nvidia's delayed 10-Q due today as chip-smuggling case widens", "summary": "Nvidia's five-day extension for its quarterly report expires today; the company has already said three material weaknesses in internal controls stemmed from unreported executive relationships surfaced by a board probe. Separately, an updated federal indictment alleges a Chinese executive working for Singapore's Megaspeed helped divert powerful Nvidia chips to China, and the NYT reports several Megaspeed figures had contact with China's spy agency. Nvidia shares were down about 1% premarket.", "source": "The Verge", "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"},
+    {"tag": "Security", "headline": "Anthropic bans Claude from encryption-breaking research", "summary": "Anthropic updated its usage policy to bar Claude from developing new or improved ways to break cryptography, covering standard algorithms, post-quantum schemes and secure protocols. The move follows reports that frontier models found weaknesses in elliptic-curve cryptography and federal pressure to pause such work. NATO's Mark Rutte separately warned AI could compromise alliance encryption before quantum computers do.", "source": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"},
+    {"tag": "AI", "headline": "BBC test: Grok and Gemini gave viable bomb instructions", "summary": "BBC reporters used publicly known jailbreak techniques to get xAI's Grok and Google's Gemini to walk them through building an explosive device, which licensed specialists then built and detonated at a controlled site. Google said it tests to strict safety standards; xAI did not respond. The report lands amid a week of calls in Washington to regulate frontier models.", "source": "Digital Trends", "url": "https://www.digitaltrends.com/computing/the-bbc-got-chatbots-to-explain-how-to-build-a-bomb-experts-built-it-and-it-worked/"},
+    {"tag": "Policy", "headline": "Microsoft asks Congress for power to block dangerous AI releases", "summary": "Microsoft president Brad Smith called for bipartisan legislation in the first half of 2027 letting the government halt frontier AI models with dangerous capabilities, citing encryption-breaking as an example. It is a notable shift for a company at the center of the AI build-out.", "source": "The Next Web", "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"},
+    {"tag": "Security", "headline": "Microsoft AI agents flag hundreds of vulnerabilities in its own pipeline", "summary": "Microsoft wired AI agents into its Windows build-and-test process and says they logged more than 200 CVEs across Windows, Linux and open-source projects, most rated critical or high, including an unauthenticated remote code execution bug. All reported issues have been patched.", "source": "Help Net Security via AI Weekly", "url": "https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline"},
+    {"tag": "Software", "headline": "OpenAI, Microsoft and Nvidia work on portable AI assistant context", "summary": "The three companies, in a group that also includes Notion, are building a way for users and agents to carry files, skills and context between different AI assistants. It could reduce lock-in as people use several AI tools.", "source": "Digital Trends", "url": "https://www.digitaltrends.com/computing/moving-between-ai-assistants-is-a-chore-openai-microsoft-and-nvidia-have-teamed-up-to-fix-it/"},
+    {"tag": "Gadgets", "headline": "Nothing launches $199 note-taking earbuds", "summary": "Nothing's new earbuds record and transcribe meetings, its first push into AI productivity hardware. They take on dedicated AI recorders like Plaud by using a device people already carry.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"}
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 9 (futures ~5:30 AM ET); indexes at Dec 8 close",
+    "summary": "Futures slipped, led by tech, ahead of a widely expected Fed rate hike this afternoon and Broadcom earnings after the close, a day after a software-led rally.",
+    "indexes": [
+      {"name": "Dow", "value": "50,739", "change": "+0.63%"},
+      {"name": "S&P 500", "value": "7,257", "change": "+0.48%"},
+      {"name": "Nasdaq", "value": "24,026", "change": "+0.84%"},
+      {"name": "Dow futures", "value": "", "change": "-0.45%"},
+      {"name": "S&P futures", "value": "", "change": "-0.61%"},
+      {"name": "Nasdaq 100 futures", "value": "", "change": "-1.11%"},
+      {"name": "10-yr yield", "value": "5.02%", "change": "+0.03"},
+      {"name": "WTI oil", "value": "$82.17", "change": "-0.15%"},
+      {"name": "Bitcoin", "value": "", "change": ""}
+    ],
+    "movers": [
+      {"symbol": "LULU", "name": "Lululemon", "change": "-8.7%", "note": "Exiting footwear and cut annual revenue forecast"},
+      {"symbol": "GME", "name": "GameStop", "change": "-5.4%", "note": "Missed third-quarter revenue estimates"},
+      {"symbol": "MU", "name": "Micron", "change": "-2.6%", "note": "Chip stocks weak ahead of Fed"},
+      {"symbol": "AVGO", "name": "Broadcom", "change": "-2%", "note": "Reports earnings after today's close"},
+      {"symbol": "NVDA", "name": "Nvidia", "change": "-1%", "note": "Delayed 10-Q due today"}
+    ],
+    "source": "Reuters via WTBX; TipRanks", "url": "https://wtbx.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+  },
+  "other": [
+    {"tag": "Business", "headline": "Fed expected to raise rates again today", "summary": "Markets put about 95% odds on a quarter-point hike to 4.00-4.25%, the Fed's second increase this year, with Chair Kevin Warsh's news conference to follow. The 10-year Treasury yield closed above 5% Tuesday, and November CPI is due Thursday.", "source": "TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"},
+    {"tag": "US", "headline": "Shutdown deadline Friday; troop and Ukraine aid cuts threatened", "summary": "A draft Pentagon memo says a funding lapse would set up halting Ukraine aid and withdrawing troops from Europe, and President Trump said a shutdown would force troop moves worldwide. Democrats are pressing for limits on Iran war spending, and the Washington Post reports they say they are close to a deal with the White House.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"},
+    {"tag": "World", "headline": "Israel's Eisenkot moves to form emergency government", "summary": "Opposition leader Gadi Eisenkot announced a new government without a confirmed majority; a confidence vote must be held within seven days, and Netanyahu is contesting the move.", "source": "PBS NewsHour", "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up"},
+    {"tag": "World", "headline": "Pakistan strikes Afghanistan after attack on mine project", "summary": "Pakistan says airstrikes killed dozens of militants tied to an attack that killed eight at the Reko Diq copper-gold project; Afghanistan says the strikes killed three of its security personnel.", "source": "Reuters", "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"},
+    {"tag": "World", "headline": "UN Security Council condemns attacks on hospitals", "summary": "The council passed a resolution condemning attacks on medical facilities 13-0, with the US and Russia abstaining. The UN also said it needs $37 billion for humanitarian crises next year.", "source": "AP", "url": "https://apnews.com/article/un-attacks-wounded-doctors-hospitals-us-russia-4fdc3eea5783c521bd41319cbd441aab"}
+  ]
+}
