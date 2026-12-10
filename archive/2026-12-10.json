@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "dateLabel": "Thursday, December 10, 2026",
+  "updated": "6:21 AM CT, Dec 10",
+  "glance": [
+    "Stock futures fall about 0.7% (Nasdaq-100 about 1.1%) as markets digest the Fed's hike and hawkish 2027 signal; November CPI is due this morning.",
+    "Nvidia's late 10-Q flags possible Taiwan export fines and funding risk at 'neocloud' customers; CoreWeave and Nebius slip.",
+    "Adobe drops after hours on a 2027 sales outlook below forecasts, deepening a software selloff.",
+    "Senate moves to take up the House stopgap funding the government to March 19, with a shutdown deadline at midnight Friday.",
+    "Israel's Knesset is set to vote today on Gadi Eisenkot's government, which would unseat Netanyahu."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Nvidia filing flags Taiwan fines, neocloud risk; Huang takes $1 salary",
+      "summary": "Nvidia's delayed quarterly report warns it could face material fines tied to possible US export-rule violations involving deliveries to one unnamed buyer through Taiwan, an amount it can't yet estimate. It also cautions about funding risks and adverse conditions at the smaller 'neocloud' GPU providers that buy its chips, sending CoreWeave, Nebius and IREN lower overnight. The filing shows CEO Jensen Huang will take a $1 salary with no bonus or stock awards through fiscal 2028, while retention awards went to the CFO and general counsel. Nvidia shares rose 2.3% Wednesday after the filing landed.",
+      "source": "Stocktwits / AP",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj"
+    },
+    {
+      "tag": "Software",
+      "headline": "Adobe slides on soft 2027 outlook as AI competition bites",
+      "summary": "Adobe beat fourth-quarter estimates but guided 2027 sales below Wall Street's expectations, and the stock fell more than 4.5% in overnight trading, with some reports showing a deeper after-hours drop. Investors are worried that generative AI tools from rivals are eroding demand for its creative software. ServiceNow and other software names also kept sliding in a broader sector selloff.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google opens Gemini Agent to OpenAI and Anthropic models",
+      "summary": "Google's Gemini Agent now lets users tap models from rivals OpenAI and Anthropic alongside Gemini, according to a report. It caps a busy week for Google AI that also brought the Nano Banana 3 image model and Gemini 'minis' work assistants. The move positions Google as a hub for enterprise agents regardless of which model customers prefer.",
+      "source": "Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent"
+    },
+    {
+      "tag": "AI",
+      "headline": "Gemini 4 Live and Live Translate promise near-instant voice",
+      "summary": "Google released Gemini 4 Live and a Live Translate feature for real-time spoken conversation and translation, citing response latency of about 0.39 seconds. Faster voice is a key battleground as assistants move toward always-on conversation on phones and earbuds.",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Cohere and Meta ship smaller, cheaper models",
+      "summary": "Cohere released Transcribe 2.0, an open speech-recognition model, plus a compact 450-million-parameter 'Nano' version. Meta separately put out Muse Ember 1.1, a small model it says runs about 30% cheaper and is built for subtasks inside AI agents. Both reflect a push toward efficient models for high-volume work.",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Asian chip stocks rally after Broadcom's blowout",
+      "summary": "SK Hynix rose 3.2%, Samsung 2.5% and SoftBank 4.8% in Asia on Thursday, helped by Broadcom's strong AI-driven results and outlook, and Broadcom itself gained more than 2% in extended trading. The rally contrasts with weakness in US futures after the Fed's hike.",
+      "source": "AP via KSAT",
+      "url": "https://www.ksat.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Rivian details driverless R2 'D2' with cabin cameras",
+      "summary": "Rivian said the driverless version of its R2, called the D2, will carry interior cameras that check for items riders leave behind, a detail aimed at robotaxi service. Shares rose about 1.5% overnight.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 10 (futures vs. Dec 9 close)",
+    "summary": "Futures are lower after the Fed's quarter-point hike and signal of more increases in 2027, with tech leading declines ahead of this morning's November CPI report.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,735",
+        "change": "-0.7%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,258",
+        "change": "-0.7%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,063",
+        "change": "-1.1%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.94%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$82.10",
+        "change": "+0.1%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$48,900",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "ADBE",
+        "name": "Adobe",
+        "change": "-4.5%",
+        "note": "2027 sales outlook below estimates"
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": "+2%",
+        "note": "Q4 beat and strong Q1 sales guidance"
+      },
+      {
+        "symbol": "RIVN",
+        "name": "Rivian",
+        "change": "+1.5%",
+        "note": "Details on driverless D2 vehicle"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "+2.3%",
+        "note": "Wednesday close after filing late 10-Q"
+      }
+    ],
+    "source": "AP / Stocktwits",
+    "url": "https://finwire.io/news/stock-markets-news/premarket-us-futures-sink-after-the-fed-hikes-rates"
+  },
+  "other": [
+    {
+      "tag": "US",
+      "headline": "Senate turns to House stopgap as shutdown deadline nears",
+      "summary": "After the House passed a bill 344-74 funding the government through March 19, the Senate fell short (45-50) on its own broader package that included Iran war-powers limits and a farm bill. Majority Leader Thune then moved to take up the House measure, possibly as soon as today; funding lapses after midnight Friday.",
+      "source": "Reuters via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+    },
+    {
+      "tag": "Business",
+      "headline": "Trump criticizes Fed hike; CPI due this morning",
+      "summary": "President Trump criticized the Fed's unanimous quarter-point increase to 4.00-4.25%, saying rates should be cut. November consumer prices are expected to dip 0.1% for the month, with annual inflation near 3.7%.",
+      "source": "AP via KSAT",
+      "url": "https://www.ksat.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+    },
+    {
+      "tag": "World",
+      "headline": "Knesset votes today on Eisenkot government",
+      "summary": "Israel's parliament is scheduled to hold a confidence vote Thursday on the government formed by former army chief Gadi Eisenkot, which would end Benjamin Netanyahu's tenure if approved. Eisenkot has been lining up support from several parties for what may be a minority coalition.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
+    },
+    {
+      "tag": "World",
+      "headline": "Asia gains, Europe slips; ECB seen hiking too",
+      "summary": "Japan's Nikkei rose 0.8% and South Korea's Kospi 1.7%, while London, Frankfurt and Paris opened down about 0.3-0.4%. The European Central Bank is broadly expected to raise rates later this month, and the yen weakened past 161 per dollar.",
+      "source": "AP via Finwire",
+      "url": "https://finwire.io/news/stock-markets-news/premarket-us-futures-sink-after-the-fed-hikes-rates"
+    }
+  ]
+}
