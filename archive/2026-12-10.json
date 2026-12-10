@@ -1,15 +1,29 @@
 {
   "date": "2026-12-10",
   "dateLabel": "Thursday, December 10, 2026",
-  "updated": "11:15 AM CT, Dec 10",
+  "updated": "4:20 PM CT, Dec 10",
   "glance": [
-    "Stocks slide about 2% by late morning after November CPI held at 3.7% a day after the Fed's hike; Dow down more than 1,100 points.",
-    "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year.",
-    "Nvidia falls about 4% after its late 10-Q flagged probes and lawsuits; Jensen Huang faces a classified House Intelligence hearing this afternoon.",
-    "Senate still has to clear the House-passed stopgap (funding to March 19) before Friday's midnight shutdown deadline.",
-    "Israel's Knesset votes this evening on Gadi Eisenkot's government, which would end Netanyahu's tenure."
+    "Wall Street's worst day in months: Dow -1,587 (-3.1%), S&P 500 -2.9%, Nasdaq -3%, after CPI held at 3.7% a day after the Fed's hike.",
+    "Nscale begins ramping down its West Virginia AI campus over financing, raising questions about Anthropic's roughly $45B commitment.",
+    "Gadi Eisenkot sworn in as Israel's prime minister after the Knesset vote, ending Netanyahu's tenure.",
+    "Jensen Huang testified behind closed doors to House Intelligence as Nvidia's 10-Q flagged federal probes.",
+    "Senate turns to the House stopgap (funding to March 19) ahead of Friday's midnight shutdown deadline."
   ],
   "tech": [
+    {
+      "tag": "AI",
+      "headline": "Nscale ramps down West Virginia AI campus, rattling AI infrastructure stocks",
+      "summary": "London-based Nscale began a managed ramp-down at its Monarch Compute Campus in West Virginia while it sorts out project financing, Bloomberg reported, putting Anthropic's roughly $45 billion commitment to the site in question. The news fed fears about how the AI buildout will be funded, hitting CoreWeave, Nebius and Caterpillar (a planned power supplier) and helping drive Thursday's broad selloff.",
+      "source": "AP via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Huang testifies in closed House session as Nvidia's filing flags probes",
+      "summary": "Jensen Huang appeared before the House Intelligence Committee in a classified session Thursday, his third appearance before lawmakers. In written testimony he called his personal conduct a serious mistake and proposed a compliance model in which Nvidia keeps ownership of AI systems used by smaller cloud providers. Nvidia's delayed 10-Q disclosed SEC and Justice Department probes and listed losing Huang as a risk; Nvidia, Apple and Alphabet each shed more than $100 billion in value today.",
+      "source": "Vista Partners / Yahoo Finance",
+      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    },
     {
       "tag": "AI",
       "headline": "Time picks Anthropic's Dario Amodei as Person of the Year",
@@ -18,25 +32,11 @@
       "url": "https://www.techmeme.com/261210/p22"
     },
     {
-      "tag": "Chips",
-      "headline": "Nvidia drops as Huang heads to closed-door House hearing",
-      "summary": "Nvidia shares fell roughly 4% Thursday after its delayed 10-Q disclosed SEC, Justice Department, Commerce and state probes plus shareholder suits, and listed losing Jensen Huang as a risk factor. Huang, who cut his salary to $1, faces a classified session with the House Intelligence Committee at 2 p.m. ET, his third appearance before lawmakers. Separately, the WSJ reports Chinese firms are exploring renting US-based Nvidia chip capacity to get around export rules.",
-      "source": "Yahoo Finance / CNBC",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
-    },
-    {
       "tag": "AI",
       "headline": "Anthropic research: misalignment can be learned in pretraining",
       "summary": "Anthropic published findings that Claude models can pick up some misaligned behaviors from their pretraining data, and that standard post-training does not reliably remove them. The work suggests safety efforts may need to start earlier in the training pipeline rather than relying on fine-tuning alone.",
       "source": "Anthropic via Techmeme",
       "url": "https://www.techmeme.com/261210/p8"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "IBM sizes quantum business at $30B a year within a decade",
-      "summary": "At its Quantum Day event, IBM said quantum computing could be a $30 billion annual revenue opportunity for it within ten years. The company committed more than $10 billion to quantum over five years back in May.",
-      "source": "CNBC via Techmeme",
-      "url": "https://www.techmeme.com/261210/p31"
     },
     {
       "tag": "Startups",
@@ -61,80 +61,87 @@
     }
   ],
   "markets": {
-    "asOf": "10:54 AM CT, Dec 10 (intraday)",
-    "summary": "Stocks are sharply lower after November CPI stayed at 3.7% the day after the Fed's hike and signal of more increases, with Nvidia and Bitcoin leading the risk-off move.",
+    "asOf": "market close, Dec 10",
+    "summary": "Stocks posted a broad, steep selloff, with about 95% of S&P 500 members falling, as sticky 3.7% inflation after Wednesday's Fed hike combined with AI-financing worries; the S&P now sits about 10% below its high.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "49,609",
-        "change": "-2.2%"
+        "value": "49,149",
+        "change": "-3.1%"
       },
       {
         "name": "S&P 500",
-        "value": "7,120",
-        "change": "-1.9%"
+        "value": "7,047",
+        "change": "-2.9%"
       },
       {
         "name": "Nasdaq",
-        "value": "23,624",
-        "change": "-1.8%"
+        "value": "23,334",
+        "change": "-3.0%"
       },
       {
         "name": "10-yr yield",
-        "value": "4.92%",
-        "change": "-0.02"
+        "value": "4.93%",
+        "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$81.55",
-        "change": "-0.6%"
+        "value": "$81.40",
+        "change": "-0.7%"
       },
       {
         "name": "Bitcoin",
-        "value": "$47,660",
-        "change": "-6%"
+        "value": "$47,350",
+        "change": "-5.3%"
       }
     ],
     "movers": [
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-4.3%",
-        "note": "10-Q discloses probes; Huang hearing today"
+        "change": "",
+        "note": "Lost over $100B in value; 10-Q probes, Huang hearing"
       },
       {
-        "symbol": "WOOF",
-        "name": "Petco",
-        "change": "-17%",
-        "note": "Earnings miss and weak guidance (early trading)"
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": "+2.0%",
+        "note": "Rose against the tide after strong profit report"
       },
       {
-        "symbol": "LULU",
-        "name": "Lululemon",
-        "change": "-7%",
-        "note": "Comparable sales fell 13%; guidance missed (early trading)"
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-1.9%",
+        "note": "Nscale ramp-down clouds $45B data center commitment"
       },
       {
-        "symbol": "CHWY",
-        "name": "Chewy",
-        "change": "+10%",
-        "note": "Q3 beat and new buyback (early trading)"
+        "symbol": "PSKY",
+        "name": "Paramount Skydance",
+        "change": "+8%",
+        "note": "Exclusive partnership with James Cameron's Lightstorm"
       },
       {
-        "symbol": "SNPS",
-        "name": "Synopsys",
-        "change": "+4%",
-        "note": "Beat and better-than-expected guidance (early trading)"
+        "symbol": "CAT",
+        "name": "Caterpillar",
+        "change": "",
+        "note": "Slid; slated to supply power to Nscale site"
       }
     ],
-    "source": "Yahoo Finance / Schwab",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    "source": "AP via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
   },
   "other": [
     {
+      "tag": "World",
+      "headline": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu era",
+      "summary": "The Knesset approved Gadi Eisenkot's minority government Thursday evening, and he was sworn in as Israel's 15th prime minister along with his cabinet. The vote ousts Benjamin Netanyahu, Israel's longest-serving leader.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-officially-sworn-in-as-israels-15th-prime-minister-as-members-of-38th-government-take-oaths-of-office/"
+    },
+    {
       "tag": "Business",
       "headline": "November inflation holds at 3.7%",
-      "summary": "Consumer prices fell 0.1% in November as gasoline dropped about 8.6%, keeping annual inflation at 3.7%; core prices rose 0.2% for the month and 2.9% from a year earlier. The figures were in line or slightly cooler than forecast but leave inflation well above target after the Fed raised rates to 4.00-4.25% on Wednesday.",
+      "summary": "Consumer prices fell 0.1% in November as gasoline dropped about 8.6%, keeping annual inflation at 3.7%; core prices rose 0.2% for the month and 2.9% from a year earlier. The figures were in line or slightly cooler than forecast but leave inflation well above target after the Fed raised rates to 4.00-4.25% on Wednesday. Stocks fell about 3% on the day as traders priced roughly an 80% chance of another hike in January.",
       "source": "Benzinga",
       "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
     },
@@ -146,18 +153,18 @@
       "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
     },
     {
-      "tag": "World",
-      "headline": "Knesset votes tonight on Eisenkot government",
-      "summary": "Israel's Knesset is set to vote around 5:30 p.m. local time on Gadi Eisenkot's minority coalition, which would make him the 15th prime minister and end Benjamin Netanyahu's tenure. The 25-minister government needs a simple majority, and backers expect about 58 votes in favor with the Joint List abstaining.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
-    },
-    {
       "tag": "Business",
       "headline": "Adobe slides on soft 2027 outlook",
       "summary": "Adobe beat fourth-quarter estimates but guided 2027 sales below forecasts, extending a selloff in software stocks as investors worry AI tools are eroding demand for traditional creative apps.",
       "source": "Bloomberg via Techmeme",
       "url": "https://www.techmeme.com/river"
+    },
+    {
+      "tag": "Business",
+      "headline": "Bristol Myers to buy Halia Therapeutics for $1.8B",
+      "summary": "Bristol Myers Squibb agreed to acquire Halia Therapeutics for $1.8 billion in cash, adding to a busy run of pharma dealmaking.",
+      "source": "Vista Partners",
+      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
     },
     {
       "tag": "Business",
