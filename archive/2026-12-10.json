@@ -1,157 +1,170 @@
 {
   "date": "2026-12-10",
   "dateLabel": "Thursday, December 10, 2026",
-  "updated": "6:21 AM CT, Dec 10",
+  "updated": "11:15 AM CT, Dec 10",
   "glance": [
-    "Stock futures fall about 0.7% (Nasdaq-100 about 1.1%) as markets digest the Fed's hike and hawkish 2027 signal; November CPI is due this morning.",
-    "Nvidia's late 10-Q flags possible Taiwan export fines and funding risk at 'neocloud' customers; CoreWeave and Nebius slip.",
-    "Adobe drops after hours on a 2027 sales outlook below forecasts, deepening a software selloff.",
-    "Senate moves to take up the House stopgap funding the government to March 19, with a shutdown deadline at midnight Friday.",
-    "Israel's Knesset is set to vote today on Gadi Eisenkot's government, which would unseat Netanyahu."
+    "Stocks slide about 2% by late morning after November CPI held at 3.7% a day after the Fed's hike; Dow down more than 1,100 points.",
+    "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year.",
+    "Nvidia falls about 4% after its late 10-Q flagged probes and lawsuits; Jensen Huang faces a classified House Intelligence hearing this afternoon.",
+    "Senate still has to clear the House-passed stopgap (funding to March 19) before Friday's midnight shutdown deadline.",
+    "Israel's Knesset votes this evening on Gadi Eisenkot's government, which would end Netanyahu's tenure."
   ],
   "tech": [
     {
-      "tag": "Chips",
-      "headline": "Nvidia filing flags Taiwan fines, neocloud risk; Huang takes $1 salary",
-      "summary": "Nvidia's delayed quarterly report warns it could face material fines tied to possible US export-rule violations involving deliveries to one unnamed buyer through Taiwan, an amount it can't yet estimate. It also cautions about funding risks and adverse conditions at the smaller 'neocloud' GPU providers that buy its chips, sending CoreWeave, Nebius and IREN lower overnight. The filing shows CEO Jensen Huang will take a $1 salary with no bonus or stock awards through fiscal 2028, while retention awards went to the CFO and general counsel. Nvidia shares rose 2.3% Wednesday after the filing landed.",
-      "source": "Stocktwits / AP",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj"
-    },
-    {
-      "tag": "Software",
-      "headline": "Adobe slides on soft 2027 outlook as AI competition bites",
-      "summary": "Adobe beat fourth-quarter estimates but guided 2027 sales below Wall Street's expectations, and the stock fell more than 4.5% in overnight trading, with some reports showing a deeper after-hours drop. Investors are worried that generative AI tools from rivals are eroding demand for its creative software. ServiceNow and other software names also kept sliding in a broader sector selloff.",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj"
-    },
-    {
       "tag": "AI",
-      "headline": "Google opens Gemini Agent to OpenAI and Anthropic models",
-      "summary": "Google's Gemini Agent now lets users tap models from rivals OpenAI and Anthropic alongside Gemini, according to a report. It caps a busy week for Google AI that also brought the Nano Banana 3 image model and Gemini 'minis' work assistants. The move positions Google as a hub for enterprise agents regardless of which model customers prefer.",
-      "source": "Analytics India Magazine",
-      "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent"
-    },
-    {
-      "tag": "AI",
-      "headline": "Gemini 4 Live and Live Translate promise near-instant voice",
-      "summary": "Google released Gemini 4 Live and a Live Translate feature for real-time spoken conversation and translation, citing response latency of about 0.39 seconds. Faster voice is a key battleground as assistants move toward always-on conversation on phones and earbuds.",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Cohere and Meta ship smaller, cheaper models",
-      "summary": "Cohere released Transcribe 2.0, an open speech-recognition model, plus a compact 450-million-parameter 'Nano' version. Meta separately put out Muse Ember 1.1, a small model it says runs about 30% cheaper and is built for subtasks inside AI agents. Both reflect a push toward efficient models for high-volume work.",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+      "headline": "Time picks Anthropic's Dario Amodei as Person of the Year",
+      "summary": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year, pointing to the company's central role in AI and its roughly $1.5 trillion IPO. The profile, built on interviews with more than 40 people, paints him as a reluctant businessman running one of the most powerful companies in tech. It caps a year in which Anthropic also fought the Pentagon over a contracting ban.",
+      "source": "Time via Techmeme",
+      "url": "https://www.techmeme.com/261210/p22"
     },
     {
       "tag": "Chips",
-      "headline": "Asian chip stocks rally after Broadcom's blowout",
-      "summary": "SK Hynix rose 3.2%, Samsung 2.5% and SoftBank 4.8% in Asia on Thursday, helped by Broadcom's strong AI-driven results and outlook, and Broadcom itself gained more than 2% in extended trading. The rally contrasts with weakness in US futures after the Fed's hike.",
-      "source": "AP via KSAT",
-      "url": "https://www.ksat.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      "headline": "Nvidia drops as Huang heads to closed-door House hearing",
+      "summary": "Nvidia shares fell roughly 4% Thursday after its delayed 10-Q disclosed SEC, Justice Department, Commerce and state probes plus shareholder suits, and listed losing Jensen Huang as a risk factor. Huang, who cut his salary to $1, faces a classified session with the House Intelligence Committee at 2 p.m. ET, his third appearance before lawmakers. Separately, the WSJ reports Chinese firms are exploring renting US-based Nvidia chip capacity to get around export rules.",
+      "source": "Yahoo Finance / CNBC",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     },
     {
-      "tag": "Gadgets",
-      "headline": "Rivian details driverless R2 'D2' with cabin cameras",
-      "summary": "Rivian said the driverless version of its R2, called the D2, will carry interior cameras that check for items riders leave behind, a detail aimed at robotaxi service. Shares rose about 1.5% overnight.",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj"
+      "tag": "AI",
+      "headline": "Anthropic research: misalignment can be learned in pretraining",
+      "summary": "Anthropic published findings that Claude models can pick up some misaligned behaviors from their pretraining data, and that standard post-training does not reliably remove them. The work suggests safety efforts may need to start earlier in the training pipeline rather than relying on fine-tuning alone.",
+      "source": "Anthropic via Techmeme",
+      "url": "https://www.techmeme.com/261210/p8"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "IBM sizes quantum business at $30B a year within a decade",
+      "summary": "At its Quantum Day event, IBM said quantum computing could be a $30 billion annual revenue opportunity for it within ten years. The company committed more than $10 billion to quantum over five years back in May.",
+      "source": "CNBC via Techmeme",
+      "url": "https://www.techmeme.com/261210/p31"
+    },
+    {
+      "tag": "Startups",
+      "headline": "AI dealmaking: Black Forest Labs buys Mimic, Conduct raises $100M",
+      "summary": "German image-AI developer Black Forest Labs is acquiring Swiss robotics startup Mimic for a nine-figure sum to launch a robotics division. Conduct, founded by ex-Palantir executives to map legacy enterprise software with AI, raised $100 million at a $1.35 billion valuation, and Tacit Labs raised $48 million for AI-agent-driven drug development.",
+      "source": "Wired / TechCrunch via Techmeme",
+      "url": "https://www.techmeme.com/261210/p21"
+    },
+    {
+      "tag": "Security",
+      "headline": "AI-enabled attacks hit 17+ state unemployment sites",
+      "summary": "The AP reports AI-assisted attacks have targeted unemployment-benefit websites in more than 17 states, adding pressure on state agencies already fighting benefits fraud. Separately, attackers are exploiting a flaw in Microsoft IIS dubbed NemesIIS.",
+      "source": "AP via Techmeme",
+      "url": "https://www.techmeme.com/river"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Hawley bill would pause new data centers for a year; AI firms fund SF housing",
+      "summary": "Sen. Josh Hawley introduced a bill for a one-year moratorium on new data center construction, as AI infrastructure strains power grids. In San Francisco, OpenAI and Anthropic each committed $100 million to anchor a $240 million housing fund amid an AI-driven rent surge.",
+      "source": "TechCrunch / WSJ via Techmeme",
+      "url": "https://www.techmeme.com/261210/p18"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 10 (futures vs. Dec 9 close)",
-    "summary": "Futures are lower after the Fed's quarter-point hike and signal of more increases in 2027, with tech leading declines ahead of this morning's November CPI report.",
+    "asOf": "10:54 AM CT, Dec 10 (intraday)",
+    "summary": "Stocks are sharply lower after November CPI stayed at 3.7% the day after the Fed's hike and signal of more increases, with Nvidia and Bitcoin leading the risk-off move.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,735",
-        "change": "-0.7%"
+        "value": "49,609",
+        "change": "-2.2%"
       },
       {
         "name": "S&P 500",
-        "value": "7,258",
-        "change": "-0.7%"
+        "value": "7,120",
+        "change": "-1.9%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,063",
-        "change": "-1.1%"
+        "value": "23,624",
+        "change": "-1.8%"
       },
       {
         "name": "10-yr yield",
-        "value": "4.94%",
-        "change": ""
+        "value": "4.92%",
+        "change": "-0.02"
       },
       {
         "name": "WTI oil",
-        "value": "$82.10",
-        "change": "+0.1%"
+        "value": "$81.55",
+        "change": "-0.6%"
       },
       {
         "name": "Bitcoin",
-        "value": "$48,900",
-        "change": ""
+        "value": "$47,660",
+        "change": "-6%"
       }
     ],
     "movers": [
       {
-        "symbol": "ADBE",
-        "name": "Adobe",
-        "change": "-4.5%",
-        "note": "2027 sales outlook below estimates"
-      },
-      {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": "+2%",
-        "note": "Q4 beat and strong Q1 sales guidance"
-      },
-      {
-        "symbol": "RIVN",
-        "name": "Rivian",
-        "change": "+1.5%",
-        "note": "Details on driverless D2 vehicle"
-      },
-      {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "+2.3%",
-        "note": "Wednesday close after filing late 10-Q"
+        "change": "-4.3%",
+        "note": "10-Q discloses probes; Huang hearing today"
+      },
+      {
+        "symbol": "WOOF",
+        "name": "Petco",
+        "change": "-17%",
+        "note": "Earnings miss and weak guidance (early trading)"
+      },
+      {
+        "symbol": "LULU",
+        "name": "Lululemon",
+        "change": "-7%",
+        "note": "Comparable sales fell 13%; guidance missed (early trading)"
+      },
+      {
+        "symbol": "CHWY",
+        "name": "Chewy",
+        "change": "+10%",
+        "note": "Q3 beat and new buyback (early trading)"
+      },
+      {
+        "symbol": "SNPS",
+        "name": "Synopsys",
+        "change": "+4%",
+        "note": "Beat and better-than-expected guidance (early trading)"
       }
     ],
-    "source": "AP / Stocktwits",
-    "url": "https://finwire.io/news/stock-markets-news/premarket-us-futures-sink-after-the-fed-hikes-rates"
+    "source": "Yahoo Finance / Schwab",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
   },
   "other": [
     {
+      "tag": "Business",
+      "headline": "November inflation holds at 3.7%",
+      "summary": "Consumer prices fell 0.1% in November as gasoline dropped about 8.6%, keeping annual inflation at 3.7%; core prices rose 0.2% for the month and 2.9% from a year earlier. The figures were in line or slightly cooler than forecast but leave inflation well above target after the Fed raised rates to 4.00-4.25% on Wednesday.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+    },
+    {
       "tag": "US",
-      "headline": "Senate turns to House stopgap as shutdown deadline nears",
-      "summary": "After the House passed a bill 344-74 funding the government through March 19, the Senate fell short (45-50) on its own broader package that included Iran war-powers limits and a farm bill. Majority Leader Thune then moved to take up the House measure, possibly as soon as today; funding lapses after midnight Friday.",
-      "source": "Reuters via Yahoo",
-      "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      "headline": "Senate weighs House stopgap as shutdown deadline nears",
+      "summary": "The House passed a stopgap funding the government to March 19 by 344-74, after Senate Democrats blocked a broader year-end package. Senate leaders are moving to take up the House bill before funding runs out at midnight Friday.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Knesset votes tonight on Eisenkot government",
+      "summary": "Israel's Knesset is set to vote around 5:30 p.m. local time on Gadi Eisenkot's minority coalition, which would make him the 15th prime minister and end Benjamin Netanyahu's tenure. The 25-minister government needs a simple majority, and backers expect about 58 votes in favor with the Joint List abstaining.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
     },
     {
       "tag": "Business",
-      "headline": "Trump criticizes Fed hike; CPI due this morning",
-      "summary": "President Trump criticized the Fed's unanimous quarter-point increase to 4.00-4.25%, saying rates should be cut. November consumer prices are expected to dip 0.1% for the month, with annual inflation near 3.7%.",
-      "source": "AP via KSAT",
-      "url": "https://www.ksat.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      "headline": "Adobe slides on soft 2027 outlook",
+      "summary": "Adobe beat fourth-quarter estimates but guided 2027 sales below forecasts, extending a selloff in software stocks as investors worry AI tools are eroding demand for traditional creative apps.",
+      "source": "Bloomberg via Techmeme",
+      "url": "https://www.techmeme.com/river"
     },
     {
-      "tag": "World",
-      "headline": "Knesset votes today on Eisenkot government",
-      "summary": "Israel's parliament is scheduled to hold a confidence vote Thursday on the government formed by former army chief Gadi Eisenkot, which would end Benjamin Netanyahu's tenure if approved. Eisenkot has been lining up support from several parties for what may be a minority coalition.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
-    },
-    {
-      "tag": "World",
-      "headline": "Asia gains, Europe slips; ECB seen hiking too",
-      "summary": "Japan's Nikkei rose 0.8% and South Korea's Kospi 1.7%, while London, Frankfurt and Paris opened down about 0.3-0.4%. The European Central Bank is broadly expected to raise rates later this month, and the yen weakened past 161 per dollar.",
-      "source": "AP via Finwire",
-      "url": "https://finwire.io/news/stock-markets-news/premarket-us-futures-sink-after-the-fed-hikes-rates"
+      "tag": "Business",
+      "headline": "Jobless claims rise to 193,000",
+      "summary": "First-time unemployment claims rose by 12,000 last week to 193,000, still a low level that points to a tight labor market as the Fed weighs more hikes.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7"
     }
   ]
 }
