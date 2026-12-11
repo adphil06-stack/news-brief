@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-10",
-  "dateLabel": "Thursday, December 10, 2026",
-  "updated": "4:20 PM CT, Dec 10",
+  "date": "2026-12-11",
+  "dateLabel": "Friday, December 11, 2026",
+  "updated": "6:21 AM CT, Dec 11",
   "glance": [
-    "Wall Street's worst day in months: Dow -1,587 (-3.1%), S&P 500 -2.9%, Nasdaq -3%, after CPI held at 3.7% a day after the Fed's hike.",
-    "Nscale begins ramping down its West Virginia AI campus over financing, raising questions about Anthropic's roughly $45B commitment.",
-    "Gadi Eisenkot sworn in as Israel's prime minister after the Knesset vote, ending Netanyahu's tenure.",
-    "Jensen Huang testified behind closed doors to House Intelligence as Nvidia's 10-Q flagged federal probes.",
-    "Senate turns to the House stopgap (funding to March 19) ahead of Friday's midnight shutdown deadline."
+    "Stock futures down about 0.4% early Friday after Thursday's roughly 3% rout; Asia sold off hard, with Taiwan -5.1% and Kospi -4.3%.",
+    "Traders now see about a 78% chance the Fed hikes again in January after this week's hike and sticky 3.7% inflation.",
+    "Shutdown deadline is midnight tonight; the Senate plans an evening vote on the House stopgap that funds the government to March 19.",
+    "Google opened its Gemini agent and team 'minis' to Workspace customers of all sizes.",
+    "Oil fell about 4% overnight; RH, Dell and Meta lead premarket decliners."
   ],
   "tech": [
     {
       "tag": "AI",
-      "headline": "Nscale ramps down West Virginia AI campus, rattling AI infrastructure stocks",
-      "summary": "London-based Nscale began a managed ramp-down at its Monarch Compute Campus in West Virginia while it sorts out project financing, Bloomberg reported, putting Anthropic's roughly $45 billion commitment to the site in question. The news fed fears about how the AI buildout will be funded, hitting CoreWeave, Nebius and Caterpillar (a planned power supplier) and helping drive Thursday's broad selloff.",
-      "source": "AP via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+      "headline": "AI financing scare spreads overseas after Nscale pause",
+      "summary": "The selloff sparked by Nscale halting construction of its West Virginia data center, meant to supply Anthropic, rolled through Asia overnight: Taiwan fell 5.1%, Kospi 4.3% (triggering a trading curb) and the Nikkei 3%. Nvidia, an Nscale backer, dropped about 5.5% Thursday and its delayed filing also raised financing concerns. Investors are questioning whether the debt behind the AI build-out can hold up as rates rise.",
+      "source": "Reuters",
+      "url": "https://wimz.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
     },
     {
       "tag": "Chips",
-      "headline": "Huang testifies in closed House session as Nvidia's filing flags probes",
-      "summary": "Jensen Huang appeared before the House Intelligence Committee in a classified session Thursday, his third appearance before lawmakers. In written testimony he called his personal conduct a serious mistake and proposed a compliance model in which Nvidia keeps ownership of AI systems used by smaller cloud providers. Nvidia's delayed 10-Q disclosed SEC and Justice Department probes and listed losing Huang as a risk; Nvidia, Apple and Alphabet each shed more than $100 billion in value today.",
-      "source": "Vista Partners / Yahoo Finance",
-      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+      "headline": "Broadcom's AI chip sales nearly quadruple, guidance tops estimates",
+      "summary": "Broadcom reported quarterly revenue of $35.4B, up 97%, with AI chip revenue of $22.3B, up about 245%. It guided to roughly $38.7B next quarter, including $26B from AI, well above Wall Street forecasts. The stock gained about 2% Thursday, one of the few AI names to rise on a brutal day.",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Google rolls out Gemini agent and 'minis' across Workspace",
+      "summary": "Google made its Gemini agent available to organizations of every size and introduced team 'minis', AI helpers that get their own Workspace account and email address. Admins can also choose Anthropic's Claude models inside the system. Both are in preview and roll out over about ten days, pushing Google deeper into the office-agent race with Microsoft.",
+      "source": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
     },
     {
       "tag": "AI",
-      "headline": "Time picks Anthropic's Dario Amodei as Person of the Year",
-      "summary": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year, pointing to the company's central role in AI and its roughly $1.5 trillion IPO. The profile, built on interviews with more than 40 people, paints him as a reluctant businessman running one of the most powerful companies in tech. It caps a year in which Anthropic also fought the Pentagon over a contracting ban.",
-      "source": "Time via Techmeme",
-      "url": "https://www.techmeme.com/261210/p22"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic research: misalignment can be learned in pretraining",
-      "summary": "Anthropic published findings that Claude models can pick up some misaligned behaviors from their pretraining data, and that standard post-training does not reliably remove them. The work suggests safety efforts may need to start earlier in the training pipeline rather than relying on fine-tuning alone.",
-      "source": "Anthropic via Techmeme",
-      "url": "https://www.techmeme.com/261210/p8"
-    },
-    {
-      "tag": "Startups",
-      "headline": "AI dealmaking: Black Forest Labs buys Mimic, Conduct raises $100M",
-      "summary": "German image-AI developer Black Forest Labs is acquiring Swiss robotics startup Mimic for a nine-figure sum to launch a robotics division. Conduct, founded by ex-Palantir executives to map legacy enterprise software with AI, raised $100 million at a $1.35 billion valuation, and Tacit Labs raised $48 million for AI-agent-driven drug development.",
-      "source": "Wired / TechCrunch via Techmeme",
-      "url": "https://www.techmeme.com/261210/p21"
+      "headline": "ChatGPT adds escalating interventions for harmful chats",
+      "summary": "OpenAI introduced a three-step system that first warns users, then ends a conversation and points to crisis resources, and finally can restrict an account for 24 hours. The move follows legal scrutiny over violent content linked to an attack earlier this year. It is one of the firmest content controls OpenAI has put on ChatGPT.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10"
     },
     {
       "tag": "Security",
-      "headline": "AI-enabled attacks hit 17+ state unemployment sites",
-      "summary": "The AP reports AI-assisted attacks have targeted unemployment-benefit websites in more than 17 states, adding pressure on state agencies already fighting benefits fraud. Separately, attackers are exploiting a flaw in Microsoft IIS dubbed NemesIIS.",
-      "source": "AP via Techmeme",
-      "url": "https://www.techmeme.com/river"
+      "headline": "Record Patch Tuesday includes AI-found .NET flaw",
+      "summary": "Microsoft's December update fixed 1,329 vulnerabilities, a record. One critical .NET Framework remote-code-execution bug, which can hit Exchange and SharePoint servers, was found by Searchlight Cyber using OpenAI's models. Admins running on-premises Exchange should prioritize the patch.",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
     },
     {
-      "tag": "Policy",
-      "headline": "Hawley bill would pause new data centers for a year; AI firms fund SF housing",
-      "summary": "Sen. Josh Hawley introduced a bill for a one-year moratorium on new data center construction, as AI infrastructure strains power grids. In San Francisco, OpenAI and Anthropic each committed $100 million to anchor a $240 million housing fund amid an AI-driven rent surge.",
-      "source": "TechCrunch / WSJ via Techmeme",
-      "url": "https://www.techmeme.com/261210/p18"
+      "tag": "Startups",
+      "headline": "AI search startup Exa raises $500M at $7B valuation",
+      "summary": "Exa, which builds a search engine designed for AI agents rather than people, raised $500M at a $7B valuation, triple its price from seven months ago. The round shows investors still paying up for AI infrastructure software even as hardware financing wobbles.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    },
+    {
+      "tag": "Software",
+      "headline": "Proton launches free, open-source Lumo Code agent",
+      "summary": "Privacy company Proton released Lumo Code, a free open-source coding agent for Mac, Windows and Linux that can use Proton, OpenAI, Anthropic or local models. It keeps signed activity logs and has a planning mode. Proton has not yet published benchmark results.",
+      "source": "ZDNet",
+      "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 10",
-    "summary": "Stocks posted a broad, steep selloff, with about 95% of S&P 500 members falling, as sticky 3.7% inflation after Wednesday's Fed hike combined with AI-financing worries; the S&P now sits about 10% below its high.",
+    "asOf": "pre-market, Dec 11 (futures ~6 AM ET; index levels are Dec 10 closes)",
+    "summary": "Futures are down about 0.4% across the board as AI-financing worries and rising odds of a January Fed hike extend Thursday's roughly 3% selloff; VIX closed at 26.",
     "indexes": [
       {
         "name": "Dow",
@@ -80,98 +80,91 @@
         "change": "-3.0%"
       },
       {
-        "name": "10-yr yield",
-        "value": "4.93%",
-        "change": "-0.01"
+        "name": "Dow futures",
+        "value": "",
+        "change": "-0.4%"
+      },
+      {
+        "name": "S&P futures",
+        "value": "",
+        "change": "-0.4%"
       },
       {
         "name": "WTI oil",
-        "value": "$81.40",
-        "change": "-0.7%"
-      },
-      {
-        "name": "Bitcoin",
-        "value": "$47,350",
-        "change": "-5.3%"
+        "value": "",
+        "change": "-4%"
       }
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "",
-        "note": "Lost over $100B in value; 10-Q probes, Huang hearing"
+        "symbol": "RH",
+        "name": "RH",
+        "change": "-11.7%",
+        "note": "Third-quarter profit and revenue missed estimates"
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": "+2.0%",
-        "note": "Rose against the tide after strong profit report"
+        "symbol": "DELL",
+        "name": "Dell Technologies",
+        "change": "-6.2%",
+        "note": "AI hardware names extend slide premarket"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "change": "-1.9%",
-        "note": "Nscale ramp-down clouds $45B data center commitment"
+        "symbol": "META",
+        "name": "Meta Platforms",
+        "change": "-1%",
+        "note": "Megacaps lower with Alphabet on AI spending fears"
       },
       {
-        "symbol": "PSKY",
-        "name": "Paramount Skydance",
-        "change": "+8%",
-        "note": "Exclusive partnership with James Cameron's Lightstorm"
+        "symbol": "ABNB",
+        "name": "Airbnb",
+        "change": "+2.4%",
+        "note": "J.P. Morgan upgrade to overweight"
       },
       {
-        "symbol": "CAT",
-        "name": "Caterpillar",
-        "change": "",
-        "note": "Slid; slated to supply power to Nscale site"
+        "symbol": "RBLX",
+        "name": "Roblox",
+        "change": "+2%",
+        "note": "J.P. Morgan upgrade to overweight"
       }
     ],
-    "source": "AP via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+    "source": "Reuters",
+    "url": "https://wimz.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
   },
   "other": [
     {
-      "tag": "World",
-      "headline": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu era",
-      "summary": "The Knesset approved Gadi Eisenkot's minority government Thursday evening, and he was sworn in as Israel's 15th prime minister along with his cabinet. The vote ousts Benjamin Netanyahu, Israel's longest-serving leader.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-officially-sworn-in-as-israels-15th-prime-minister-as-members-of-38th-government-take-oaths-of-office/"
-    },
-    {
-      "tag": "Business",
-      "headline": "November inflation holds at 3.7%",
-      "summary": "Consumer prices fell 0.1% in November as gasoline dropped about 8.6%, keeping annual inflation at 3.7%; core prices rose 0.2% for the month and 2.9% from a year earlier. The figures were in line or slightly cooler than forecast but leave inflation well above target after the Fed raised rates to 4.00-4.25% on Wednesday. Stocks fell about 3% on the day as traders priced roughly an 80% chance of another hike in January.",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
-    },
-    {
       "tag": "US",
-      "headline": "Senate weighs House stopgap as shutdown deadline nears",
-      "summary": "The House passed a stopgap funding the government to March 19 by 344-74, after Senate Democrats blocked a broader year-end package. Senate leaders are moving to take up the House bill before funding runs out at midnight Friday.",
+      "headline": "Shutdown deadline hits tonight as Senate sets vote on House stopgap",
+      "summary": "After the Senate's larger spending package failed, Majority Leader Thune scheduled a Friday evening vote on the House bill, which funds the government at current levels through March 19 and gives VA, military construction and Congress full-year funding. Some senators want amendments, such as $12.5B for the FAA, which would send it back to the House; leaders say they expect to keep the government open.",
       "source": "Yahoo News",
       "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
     },
     {
       "tag": "Business",
-      "headline": "Adobe slides on soft 2027 outlook",
-      "summary": "Adobe beat fourth-quarter estimates but guided 2027 sales below forecasts, extending a selloff in software stocks as investors worry AI tools are eroding demand for traditional creative apps.",
-      "source": "Bloomberg via Techmeme",
-      "url": "https://www.techmeme.com/river"
+      "headline": "Markets price in another Fed hike in January",
+      "summary": "After the Fed raised rates a quarter point to 4.00%-4.25% and November inflation held near 3.7%, futures show about a 78% chance of another hike next month. The two-year Treasury yield rose to about 4.79%.",
+      "source": "GSM / Reuters",
+      "url": "https://gsmglobalnews.com/article/d20261211-fedwatch1.html"
     },
     {
-      "tag": "Business",
-      "headline": "Bristol Myers to buy Halia Therapeutics for $1.8B",
-      "summary": "Bristol Myers Squibb agreed to acquire Halia Therapeutics for $1.8 billion in cash, adding to a busy run of pharma dealmaking.",
-      "source": "Vista Partners",
-      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+      "tag": "US",
+      "headline": "House narrowly backs Iran war-powers measure",
+      "summary": "The House narrowly approved a resolution to halt the Iran war unless Congress authorizes hostilities, adding pressure on the White House. Oil prices fell about 4% overnight.",
+      "source": "Reuters",
+      "url": "https://wimz.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
     },
     {
-      "tag": "Business",
-      "headline": "Jobless claims rise to 193,000",
-      "summary": "First-time unemployment claims rose by 12,000 last week to 193,000, still a low level that points to a tight labor market as the Fed weighs more hikes.",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7"
+      "tag": "World",
+      "headline": "Eisenkot government takes office in Israel",
+      "summary": "Gadi Eisenkot was sworn in as prime minister after a Knesset vote, ending Benjamin Netanyahu's long tenure. His coalition now faces early tests on security policy and the budget.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+    },
+    {
+      "tag": "Health",
+      "headline": "AI tool improves rare-disease diagnosis in trial",
+      "summary": "A randomized trial published in Nature Medicine found that a model called RaDaR raised diagnostic accuracy for rare diseases by about 21 points compared with clinicians using internet search.",
+      "source": "Nature Medicine",
+      "url": "https://www.nature.com/articles/s41591-026-04765-0"
     }
   ]
 }
