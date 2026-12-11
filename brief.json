@@ -1,21 +1,35 @@
 {
   "date": "2026-12-11",
   "dateLabel": "Friday, December 11, 2026",
-  "updated": "11:15 AM CT, Dec 11",
+  "updated": "4:15 PM CT, Dec 11",
   "glance": [
-    "Stocks steady near flat midday after Thursday's roughly 3% AI-led rout; Nasdaq edges up while energy shares slide.",
-    "Oil plunges about 7% to near $76 after the House narrowly voted to curb the Iran war and Israel's new government took office.",
-    "Senate votes today on the House stopgap funding the government to March 19; a brief weekend lapse is possible if the vote slips past midnight.",
-    "Broadcom and Meta rally while Alphabet, Dell and GameStop drop; Bitcoin falls toward $46,000.",
-    "Markets still see a strong chance of another Fed hike in January after sticky 3.7% inflation."
+    "Stocks finish mixed: Nasdaq up about 1% on a chip rebound, Dow slightly lower, but all three post weekly losses near 3%.",
+    "Oil drops about 6% to near $77, its lowest since August, after the House Iran war vote and Israel's change of government; airlines soar.",
+    "Senate moved the House stopgap funding the government to March 19, with reports of final passage 85-14, avoiding a weekend shutdown.",
+    "Anthropic raises its own misalignment risk rating; Time names CEO Dario Amodei Person of the Year.",
+    "House rejection of the defense bill rule stalls three bills to tighten AI chip exports to China."
   ],
   "tech": [
     {
       "tag": "AI",
-      "headline": "AI stocks find footing after Nscale-triggered selloff",
-      "summary": "After Thursday's roughly 3% drop sparked by Nscale pausing its West Virginia data center for Anthropic, US tech shares stabilized Friday morning, with the Nasdaq slightly higher. Overseas markets took the hit overnight, with Taiwan down 5.1% and Korea's Kospi down 4.3%. AI hardware names like Dell kept falling, a sign investors are still repricing the debt-funded build-out as rates rise.",
-      "source": "Reuters",
-      "url": "https://1027wbow.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+      "headline": "Chip stocks bounce back after Thursday's AI rout",
+      "summary": "Semiconductors led a Friday rebound, with the chip index up about 3.5% and Broadcom and Micron gaining more than 6%, after Thursday's roughly 3% selloff tied to Nscale pausing a data center for Anthropic. AI-financing worries lingered: neocloud providers CoreWeave, IREN and Nebius fell 6% to 9%, and the Nasdaq still logged a weekly loss.",
+      "source": "Reuters via Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic raises its misalignment risk rating; Amodei is Time's Person of the Year",
+      "summary": "Anthropic updated its Risk Report to rate catastrophic misalignment risk 'low' instead of 'very low' and called automated AI research risk uncertain, citing capabilities of an internal model rather than any incident. Separately, Time named CEO Dario Amodei its 2026 Person of the Year following the company's November IPO.",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Defense bill setback stalls AI chip export curbs",
+      "summary": "The House voted down the rule for debating the annual defense bill, with 14 Republicans joining Democrats. That stalls three bundled measures, including the Chip Security Act, that would restrict advanced AI chips, tools and remote computing access for China.",
+      "source": "AI Weekly / CNBC",
+      "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle"
     },
     {
       "tag": "Chips",
@@ -25,25 +39,11 @@
       "url": "https://www.distillintelligence.com/briefings/magnificent-7-2026-12-11"
     },
     {
-      "tag": "Chips",
-      "headline": "Broadcom extends gains on blowout AI chip forecast",
-      "summary": "Broadcom rose about 3% Friday after reporting revenue of $35.4B, up 97%, with AI chip sales of $22.3B, and guiding to about $26B in AI revenue next quarter. It is one of the few AI names holding up through the selloff, as custom chips for Google and others keep selling.",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
-    },
-    {
       "tag": "Big Tech",
       "headline": "Google pushes Gemini agent and 'minis' across Workspace",
       "summary": "Google opened its Gemini agent to Workspace customers of all sizes and introduced team 'minis', AI helpers that get their own account and email address; admins can also pick Anthropic's Claude models. The preview rolls out over about ten days. Google also launched smart glasses with Samsung and Warby Parker this week.",
       "source": "Google Workspace Blog",
       "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Meta drops secrecy deals with local officials on data centers",
-      "summary": "Meta said it will stop asking state and local governments to sign NDAs for data center projects and is ending active ones, following Amazon and Microsoft. The change comes amid community backlash and a congressional probe, including over its $50B Louisiana project.",
-      "source": "Benzinga",
-      "url": "https://benzinga.com/markets/tech/26/12/63943764/meta-joins-amazon-microsoft-in-scrapping-ndas-with-local-officials-amid-data-center-transparency-push-report"
     },
     {
       "tag": "Security",
@@ -54,30 +54,30 @@
     },
     {
       "tag": "AI",
-      "headline": "ChatGPT adds escalating steps to stop harmful chats",
-      "summary": "OpenAI introduced a three-stage system that warns users, then ends a conversation and points to crisis resources, and can finally restrict an account for 24 hours. It follows legal scrutiny over violent content linked to an attack earlier this year.",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10"
+      "headline": "Google ships Gemini Transcribe models; Midjourney V9 arrives",
+      "summary": "Google released Gemini Transcribe 1 and Transcribe Live 1, speech models that handle recordings up to eight hours and dozens of languages. Midjourney made V9 its default image model, adding live previews, a Thinking mode and 4K upscaling.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
     }
   ],
   "markets": {
-    "asOf": "late morning, Dec 11 (intraday)",
-    "summary": "Indexes are holding near flat after Thursday's roughly 3% selloff, as a plunge in oil sinks energy stocks while some tech names rebound; the VIX is near 25.",
+    "asOf": "market close, Dec 11",
+    "summary": "Tech rebounded and oil's slide lifted airlines, but energy and financial stocks dragged the Dow lower, and all three indexes fell about 2.5%-3% for the week amid AI-financing worries and expected Fed hikes.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "49,157",
-        "change": "+0.02%"
+        "value": "48,994",
+        "change": "-0.3%"
       },
       {
         "name": "S&P 500",
-        "value": "7,047",
-        "change": "-0.00%"
+        "value": "7,066",
+        "change": "+0.3%"
       },
       {
         "name": "Nasdaq",
-        "value": "23,375",
-        "change": "+0.2%"
+        "value": "23,588",
+        "change": "+1.1%"
       },
       {
         "name": "10-yr yield",
@@ -86,62 +86,62 @@
       },
       {
         "name": "WTI oil",
-        "value": "$76.04",
-        "change": "-7.2%"
+        "value": "$77.13",
+        "change": "-5.8%"
       },
       {
         "name": "Bitcoin",
-        "value": "$45,900",
-        "change": "-2.8%"
+        "value": "$46,556",
+        "change": "-1.6%"
       }
     ],
     "movers": [
       {
-        "symbol": "GME",
-        "name": "GameStop",
-        "change": "-11.5%",
-        "note": "Filed to sell up to 600M new shares"
-      },
-      {
-        "symbol": "DELL",
-        "name": "Dell Technologies",
-        "change": "-7.2%",
-        "note": "AI hardware spending being repriced"
-      },
-      {
-        "symbol": "XOM",
-        "name": "Exxon Mobil",
-        "change": "-5.1%",
-        "note": "Oil plunges after House Iran war vote"
+        "symbol": "UAL",
+        "name": "United Airlines",
+        "change": "+11%",
+        "note": "Jet fuel relief as oil hits four-month low"
       },
       {
         "symbol": "AVGO",
         "name": "Broadcom",
-        "change": "+3.3%",
-        "note": "Strong AI chip results and higher forecast"
+        "change": "+6%",
+        "note": "Chip rebound after strong AI forecast"
       },
       {
-        "symbol": "GOOGL",
-        "name": "Alphabet",
-        "change": "-2.9%",
-        "note": "AI spending worries weigh"
+        "symbol": "GME",
+        "name": "GameStop",
+        "change": "-11%",
+        "note": "Plans to more than double its share count"
+      },
+      {
+        "symbol": "XOM",
+        "name": "Exxon Mobil",
+        "change": "-5%",
+        "note": "Oil slump hits energy producers"
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "change": "-6%",
+        "note": "AI-financing worries hit neocloud providers"
       }
     ],
-    "source": "Around Prague / Yahoo Finance",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-and-s-p-500-flat-nasdaq-edges-up-after-thursday-s-rout"
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
   },
   "other": [
     {
       "tag": "US",
-      "headline": "Senate votes on House stopgap as midnight shutdown deadline arrives",
-      "summary": "The Senate takes up the House-passed bill (approved 344-74) that funds most agencies through March 19 and gives VA, military construction and Congress full-year money. Schumer called it viable and Trump signaled he could accept it, but a final vote before midnight needs unanimous consent; otherwise a brief weekend lapse is possible.",
-      "source": "The Boston Report",
-      "url": "https://thebostonreport.com/2026/12/11/senate-set-to-vote-on-house-stopgap-as-midnight-shutdown-deadline-arrives"
+      "headline": "Senate moves House stopgap, heading off a weekend shutdown",
+      "summary": "The Senate easily advanced the House-passed bill funding most agencies through March 19, and reports say it then passed 85-14. The measure also gives VA, military construction and Congress full-year money and now goes to President Trump, who signaled support.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
     },
     {
       "tag": "World",
-      "headline": "Oil tumbles on House Iran vote and new Israeli government",
-      "summary": "Crude fell about 7% after the House voted 213-208 to end US military involvement in the Iran conflict unless Congress authorizes force, and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. The IEA also projected global oil demand will shrink this year.",
+      "headline": "Oil hits four-month low on House Iran vote and new Israeli government",
+      "summary": "WTI crude fell nearly 6% to about $77, its lowest since August, after the House voted 213-208 to end US involvement in the Iran conflict without congressional authorization and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. Airline stocks jumped 8% to 11%.",
       "source": "Reuters via Investing.com",
       "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
     },
