@@ -1,28 +1,42 @@
 {
   "date": "2026-12-12",
   "dateLabel": "Saturday, December 12, 2026",
-  "updated": "6:19 AM CT, Dec 12",
+  "updated": "11:15 AM CT, Dec 12",
   "glance": [
-    "Weekend edition: markets are closed until Monday; Friday ended mixed, with all three indexes down roughly 2.5% to 3% on the week.",
-    "Oil sits near $77, a four-month low, after the House Iran war vote and Israel's change of government.",
+    "OpenAI released GPT-6.3 Astra, which reads audio and video directly and can run coding jobs for hours.",
+    "Cyberattacks knocked payroll systems offline in Arizona, Illinois and other states, putting state paychecks at risk.",
+    "Gadi Eisenkot was sworn in as Israel's prime minister, ending the Netanyahu era; oil sits near a four-month low.",
     "Congress cleared a stopgap funding the government through March 19, heading off a weekend shutdown.",
-    "AI financing jitters linger after Nscale paused a $45B data center for Anthropic; Fed hike bets for January add pressure.",
-    "Anthropic raised its own misalignment risk rating as Time named CEO Dario Amodei Person of the Year."
+    "Markets are closed until Monday after a losing week driven by AI-financing jitters and Fed hike bets."
   ],
   "tech": [
+    {
+      "tag": "AI",
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
+      "summary": "OpenAI's new model processes audio and video directly instead of working from transcripts or still frames, and adds a persistent mode in Codex and its API that can keep working on one task for hours. API pricing is reportedly unchanged. OpenAI's own system card rates the model at its highest 'Critical' level for cybersecurity capability, a sign of how quickly offensive-security skills are advancing.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Cyberattacks disrupt state payroll systems in several states",
+      "summary": "Officials in Arizona, Illinois and other states warned that employee paychecks and vendor payments could be delayed after cyberattacks forced payroll and payment systems offline. Illinois said a third-party provider reported the threat. Investigations are ongoing, and states are working on fallback ways to pay workers.",
+      "source": "AP via Fox19",
+      "url": "https://www.fox19.com/2026/12/10/officials-multiple-states-say-employee-paychecks-might-be-delayed-because-cyberattacks/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Border-system flaws in six countries exposed passport records of high-profile travelers",
+      "summary": "A security researcher disclosed at Black Hat Europe that vulnerabilities in immigration and border-control systems in six countries exposed passport and visa data, including records for Sam Altman, Bill Gates and Prince Harry. Officials have opened investigations, and some affected people reportedly had to replace passports.",
+      "source": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/immigration-system-security-flaws-expose-millions-records-1838012"
+    },
     {
       "tag": "AI",
       "headline": "Nscale pauses $45B Anthropic data center while it hunts for financing",
       "summary": "Nvidia-backed neocloud Nscale halted construction of its Monarch compute campus in West Virginia, being built for Anthropic, saying it now expects financing in early 2027. It also walked away from a roughly $1.65 billion deal to buy Anyscale. The pause triggered Thursday's chip selloff and has become the week's clearest sign of strain in how AI infrastructure is being funded.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Chip stocks bounce back after Thursday's AI rout",
-      "summary": "Semiconductors led a Friday rebound, with the chip index up about 3.5% and Broadcom and Micron gaining more than 6%, after Thursday's roughly 3% selloff tied to Nscale pausing a data center for Anthropic. AI-financing worries lingered: neocloud providers CoreWeave, IREN and Nebius fell 6% to 9%, and the Nasdaq still logged a weekly loss.",
-      "source": "Reuters via Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
     },
     {
       "tag": "AI",
@@ -39,30 +53,16 @@
       "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle"
     },
     {
-      "tag": "Chips",
-      "headline": "Nvidia filing reveals huge OpenAI lease guarantees and export risks",
-      "summary": "Nvidia's delayed quarterly filing showed $115.8B in third-quarter revenue but also up to $105B in guarantees tied to OpenAI data-center leases, possible export-control fines, and CEO Jensen Huang's pay cut to $1. Huang also faced congressional questioning over suspected chip diversion to China. The disclosures fed this week's worries about how AI infrastructure is being financed.",
-      "source": "Distill Intelligence",
-      "url": "https://www.distillintelligence.com/briefings/magnificent-7-2026-12-11"
-    },
-    {
       "tag": "Big Tech",
       "headline": "Google pushes Gemini agent and 'minis' across Workspace",
       "summary": "Google opened its Gemini agent to Workspace customers of all sizes and introduced team 'minis', AI helpers that get their own account and email address; admins can also pick Anthropic's Claude models. The preview rolls out over about ten days. Google also launched smart glasses with Samsung and Warby Parker this week.",
       "source": "Google Workspace Blog",
       "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
-    },
-    {
-      "tag": "Security",
-      "headline": "Record Patch Tuesday; feds urge urgent Windows fix",
-      "summary": "Microsoft's December update fixed a record 1,329 vulnerabilities, including a critical .NET flaw found with help from OpenAI's models that can hit Exchange and SharePoint servers. US officials separately urged immediate patching of an actively exploited Windows bug.",
-      "source": "CyberScoop",
-      "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
     }
   ],
   "markets": {
     "asOf": "market close, Dec 11",
-    "summary": "Markets are closed for the weekend. On Friday, tech rebounded and oil's slide lifted airlines while energy and financials dragged the Dow, leaving all three indexes down about 2.5%-3% for the week on AI-financing worries and expected Fed hikes.",
+    "summary": "Markets are closed for the weekend; figures are Friday's close. Tech rebounded and oil's slide lifted airlines while energy and financials dragged the Dow, leaving all three indexes down about 2.5%-3% for the week on AI-financing worries and expected Fed hikes.",
     "indexes": [
       {
         "name": "Dow",
@@ -131,6 +131,13 @@
     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
   },
   "other": [
+    {
+      "tag": "World",
+      "headline": "Eisenkot sworn in as Israel's prime minister, unseating Netanyahu",
+      "summary": "Former army chief Gadi Eisenkot became Israel's 15th prime minister after winning a 58-50 Knesset vote, ending Benjamin Netanyahu's long tenure. He pledged unifying leadership as the new government takes shape amid the Iran conflict.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
     {
       "tag": "US",
       "headline": "Senate moves House stopgap, heading off a weekend shutdown",
