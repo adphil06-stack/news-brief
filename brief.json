@@ -1,15 +1,22 @@
 {
-  "date": "2026-12-11",
-  "dateLabel": "Friday, December 11, 2026",
-  "updated": "4:15 PM CT, Dec 11",
+  "date": "2026-12-12",
+  "dateLabel": "Saturday, December 12, 2026",
+  "updated": "6:19 AM CT, Dec 12",
   "glance": [
-    "Stocks finish mixed: Nasdaq up about 1% on a chip rebound, Dow slightly lower, but all three post weekly losses near 3%.",
-    "Oil drops about 6% to near $77, its lowest since August, after the House Iran war vote and Israel's change of government; airlines soar.",
-    "Senate moved the House stopgap funding the government to March 19, with reports of final passage 85-14, avoiding a weekend shutdown.",
-    "Anthropic raises its own misalignment risk rating; Time names CEO Dario Amodei Person of the Year.",
-    "House rejection of the defense bill rule stalls three bills to tighten AI chip exports to China."
+    "Weekend edition: markets are closed until Monday; Friday ended mixed, with all three indexes down roughly 2.5% to 3% on the week.",
+    "Oil sits near $77, a four-month low, after the House Iran war vote and Israel's change of government.",
+    "Congress cleared a stopgap funding the government through March 19, heading off a weekend shutdown.",
+    "AI financing jitters linger after Nscale paused a $45B data center for Anthropic; Fed hike bets for January add pressure.",
+    "Anthropic raised its own misalignment risk rating as Time named CEO Dario Amodei Person of the Year."
   ],
   "tech": [
+    {
+      "tag": "AI",
+      "headline": "Nscale pauses $45B Anthropic data center while it hunts for financing",
+      "summary": "Nvidia-backed neocloud Nscale halted construction of its Monarch compute campus in West Virginia, being built for Anthropic, saying it now expects financing in early 2027. It also walked away from a roughly $1.65 billion deal to buy Anyscale. The pause triggered Thursday's chip selloff and has become the week's clearest sign of strain in how AI infrastructure is being funded.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
     {
       "tag": "AI",
       "headline": "Chip stocks bounce back after Thursday's AI rout",
@@ -51,18 +58,11 @@
       "summary": "Microsoft's December update fixed a record 1,329 vulnerabilities, including a critical .NET flaw found with help from OpenAI's models that can hit Exchange and SharePoint servers. US officials separately urged immediate patching of an actively exploited Windows bug.",
       "source": "CyberScoop",
       "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Google ships Gemini Transcribe models; Midjourney V9 arrives",
-      "summary": "Google released Gemini Transcribe 1 and Transcribe Live 1, speech models that handle recordings up to eight hours and dozens of languages. Midjourney made V9 its default image model, adding live previews, a Thinking mode and 4K upscaling.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
     }
   ],
   "markets": {
     "asOf": "market close, Dec 11",
-    "summary": "Tech rebounded and oil's slide lifted airlines, but energy and financial stocks dragged the Dow lower, and all three indexes fell about 2.5%-3% for the week amid AI-financing worries and expected Fed hikes.",
+    "summary": "Markets are closed for the weekend. On Friday, tech rebounded and oil's slide lifted airlines while energy and financials dragged the Dow, leaving all three indexes down about 2.5%-3% for the week on AI-financing worries and expected Fed hikes.",
     "indexes": [
       {
         "name": "Dow",
