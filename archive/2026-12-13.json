@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "Sunday, December 13, 2026",
+  "updated": "6:21 AM CT, Dec 13",
+  "glance": [
+    "Maryland declared a state of emergency over AI-assisted attacks that knocked unemployment and payment portals offline in more than a dozen states.",
+    "Commerce Secretary Lutnick faces a sworn Senate interview Wednesday over how Nvidia chips reached China.",
+    "Reports say OpenAI missed its Q4 revenue targets and is aiming for an IPO in the first half of 2027.",
+    "Israel's new PM Gadi Eisenkot vowed to expand the military after a handover meeting with Netanyahu focused on Iran.",
+    "Markets reopen Monday after a losing week; Bitcoin is on track for a record 10th straight red week."
+  ],
+  "tech": [
+    {
+      "tag": "Security",
+      "headline": "Maryland declares emergency as AI-assisted attacks hit state benefit systems",
+      "summary": "Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks that have shut down unemployment and payment portals in more than a dozen states since Dec. 4. Officials believe the attacks are AI-assisted, with signs including claims filed for dead people and hijacked bank details; the Labor Department is leading a criminal probe. Vendor CGI, which runs payroll systems for several states, is investigating a separate incident, and the White House ordered states taking certain federal grants to meet basic cyber standards.",
+      "source": "AP via OPB",
+      "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Lutnick to face sworn Senate questioning on Nvidia chips Wednesday",
+      "summary": "The Senate Banking Committee will hold a sworn, closed-door interview with Commerce Secretary Howard Lutnick on Dec. 17 after he backed out of a public hearing. Senators want to know how Commerce let Nvidia chips leak toward China, much of it via Singapore's Megaspeed. Reports this week said Lutnick privately blamed Treasury Secretary Bessent for the oversight gaps.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI's finances under pressure as it eyes a 2027 IPO",
+      "summary": "Leaked figures reported by the Wall Street Journal show OpenAI fell short of its fourth-quarter revenue targets in nearly every segment in November, raising the stakes on its new GPT-6.3 Astra model. Business Insider reports OpenAI has told IPO advisers it hopes to go public in the first half of 2027, using Anthropic's market value as a benchmark.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    },
+    {
+      "tag": "AI",
+      "headline": "GPT-6.3 Astra ranks No. 2 on a key benchmark, at a fraction of the cost",
+      "summary": "Independent tester Artificial Analysis placed OpenAI's new flagship one point behind Claude Fable 5.2 on its intelligence index, at about a quarter of the cost per task. Astra keeps its predecessor's API prices and adds a persistent mode in Codex and the API that can work on a job for up to a day.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "tag": "Chips",
+      "headline": "US adds export licenses for some quantum and chip technologies",
+      "summary": "The Commerce Department will require licenses to export certain quantum computing and semiconductor hardware, software and know-how, with extra scrutiny for countries of concern such as China. It follows a November rule requiring licenses for advanced chips headed to very large data centers in several Southeast Asian countries and Brazil.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/us-licensing-requirements-quantum-semiconductor/"
+    },
+    {
+      "tag": "Security",
+      "headline": "GitHub confirms customer data was taken in May breach",
+      "summary": "GitHub said attackers who breached it in May copied about 4,300 internal code repositories and some enterprise customer data. The disclosure widens the known impact of an incident affecting the world's largest code host.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic study says AI will likely beat top experts at most mental tasks by 2028",
+      "summary": "An Anthropic research paper projects AI systems will probably far outperform the best humans at most cognitive work by the end of 2028. It landed alongside the company's updated risk report, which nudged its misalignment risk rating higher.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Dec 11",
+    "summary": "Markets are closed for the weekend; figures are Friday's close. Tech rebounded and falling oil lifted airlines, but all three indexes lost roughly 2.5%-3% for the week after the Fed's rate hike and AI-financing worries; Bitcoin is one weekly close from a record 10th straight losing week.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "48,994",
+        "change": "-0.3%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,066",
+        "change": "+0.3%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,588",
+        "change": "+1.1%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.88%",
+        "change": "-0.05"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$77.13",
+        "change": "-5.8%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$46,556",
+        "change": "-1.6%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "UAL",
+        "name": "United Airlines",
+        "change": "+11%",
+        "note": "Jet fuel relief as oil hits four-month low"
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": "+6%",
+        "note": "Chip rebound after strong AI forecast"
+      },
+      {
+        "symbol": "GME",
+        "name": "GameStop",
+        "change": "-11%",
+        "note": "Plans to more than double its share count"
+      },
+      {
+        "symbol": "XOM",
+        "name": "Exxon Mobil",
+        "change": "-5%",
+        "note": "Oil slump hits energy producers"
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "change": "-6%",
+        "note": "AI-financing worries hit neocloud providers"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Eisenkot vows bigger military on first day as Israel's prime minister",
+      "summary": "Gadi Eisenkot pledged to expand the army and reserves and warned Israel's enemies not to expect a grace period. He held a roughly two-hour handover with Benjamin Netanyahu focused mainly on Iran, while Netanyahu keeps questioning the new government's legitimacy and the minority coalition stays split over the military draft.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
+    },
+    {
+      "tag": "World",
+      "headline": "Ukraine, US and Europe align positions for next round of peace talks",
+      "summary": "Officials from Ukraine, the US, Europe and NATO agreed on positions for upcoming negotiations with Russia, though US envoy Jared Kushner said major hurdles remain. Secretary of State Marco Rubio called Zelenskyy ungrateful and said the war is not close to ending.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed's hike and signal of more weigh on risk assets",
+      "summary": "The Federal Reserve raised rates a quarter point to 4.00%-4.25% in a unanimous vote and most officials projected two to three more hikes in 2027. Stocks posted a losing week and Bitcoin has fallen about 36% in a month.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+    },
+    {
+      "tag": "Sports",
+      "headline": "Netflix reportedly wins US rights to 2030 and 2034 World Cups",
+      "summary": "Netflix reportedly secured US English- and Spanish-language rights to the next two men's World Cups after 2026 with a bid of about $3.75 billion to $4 billion. Fox, which aired the last three, criticized the move for putting matches behind a paywall.",
+      "source": "AP via TSN",
+      "url": "https://www.tsn.ca/soccer/fifa-world-cup/article/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/"
+    }
+  ]
+}

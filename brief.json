@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-12",
-  "dateLabel": "Saturday, December 12, 2026",
-  "updated": "4:14 PM CT, Dec 12",
+  "date": "2026-12-13",
+  "dateLabel": "Sunday, December 13, 2026",
+  "updated": "6:21 AM CT, Dec 13",
   "glance": [
-    "OpenAI released GPT-6.3 Astra, which reads audio and video directly and can run coding jobs for hours.",
-    "Cyberattacks knocked payroll systems offline in Arizona, Illinois and other states, putting state paychecks at risk.",
-    "Gadi Eisenkot was sworn in as Israel's prime minister, ending the Netanyahu era; oil sits near a four-month low.",
-    "Congress cleared a stopgap funding the government through March 19, heading off a weekend shutdown.",
-    "Markets are closed until Monday; Friday's close capped a losing week on AI-financing jitters and Fed hike bets."
+    "Maryland declared a state of emergency over AI-assisted attacks that knocked unemployment and payment portals offline in more than a dozen states.",
+    "Commerce Secretary Lutnick faces a sworn Senate interview Wednesday over how Nvidia chips reached China.",
+    "Reports say OpenAI missed its Q4 revenue targets and is aiming for an IPO in the first half of 2027.",
+    "Israel's new PM Gadi Eisenkot vowed to expand the military after a handover meeting with Netanyahu focused on Iran.",
+    "Markets reopen Monday after a losing week; Bitcoin is on track for a record 10th straight red week."
   ],
   "tech": [
     {
-      "tag": "AI",
-      "headline": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
-      "summary": "OpenAI's new model processes audio and video directly instead of working from transcripts or still frames, and adds a persistent mode in Codex and its API that can keep working on one task for hours. API pricing is reportedly unchanged. OpenAI's own system card rates the model at its highest 'Critical' level for cybersecurity capability, a sign of how quickly offensive-security skills are advancing.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-    },
-    {
       "tag": "Security",
-      "headline": "Cyberattacks disrupt state payroll systems in several states",
-      "summary": "Officials in Arizona, Illinois and other states warned that employee paychecks and vendor payments could be delayed after cyberattacks forced payroll and payment systems offline. Illinois said a third-party provider reported the threat. Investigations are ongoing, and states are working on fallback ways to pay workers.",
-      "source": "AP via Fox19",
-      "url": "https://www.fox19.com/2026/12/10/officials-multiple-states-say-employee-paychecks-might-be-delayed-because-cyberattacks/"
-    },
-    {
-      "tag": "Security",
-      "headline": "Border-system flaws in six countries exposed passport records of high-profile travelers",
-      "summary": "A security researcher disclosed at Black Hat Europe that vulnerabilities in immigration and border-control systems in six countries exposed passport and visa data, including records for Sam Altman, Bill Gates and Prince Harry. Officials have opened investigations, and some affected people reportedly had to replace passports.",
-      "source": "IBTimes UK",
-      "url": "https://www.ibtimes.co.uk/immigration-system-security-flaws-expose-millions-records-1838012"
-    },
-    {
-      "tag": "AI",
-      "headline": "Nscale pauses $45B Anthropic data center while it hunts for financing",
-      "summary": "Nvidia-backed neocloud Nscale halted construction of its Monarch compute campus in West Virginia, being built for Anthropic, saying it now expects financing in early 2027. It also walked away from a roughly $1.65 billion deal to buy Anyscale. The pause triggered Thursday's chip selloff and has become the week's clearest sign of strain in how AI infrastructure is being funded.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic raises its misalignment risk rating; Amodei is Time's Person of the Year",
-      "summary": "Anthropic updated its Risk Report to rate catastrophic misalignment risk 'low' instead of 'very low' and called automated AI research risk uncertain, citing capabilities of an internal model rather than any incident. Separately, Time named CEO Dario Amodei its 2026 Person of the Year following the company's November IPO.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11"
+      "headline": "Maryland declares emergency as AI-assisted attacks hit state benefit systems",
+      "summary": "Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks that have shut down unemployment and payment portals in more than a dozen states since Dec. 4. Officials believe the attacks are AI-assisted, with signs including claims filed for dead people and hijacked bank details; the Labor Department is leading a criminal probe. Vendor CGI, which runs payroll systems for several states, is investigating a separate incident, and the White House ordered states taking certain federal grants to meet basic cyber standards.",
+      "source": "AP via OPB",
+      "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
     },
     {
       "tag": "Policy",
-      "headline": "Defense bill setback stalls AI chip export curbs",
-      "summary": "The House voted down the rule for debating the annual defense bill, with 14 Republicans joining Democrats. That stalls three bundled measures, including the Chip Security Act, that would restrict advanced AI chips, tools and remote computing access for China.",
-      "source": "AI Weekly / CNBC",
-      "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle"
+      "headline": "Lutnick to face sworn Senate questioning on Nvidia chips Wednesday",
+      "summary": "The Senate Banking Committee will hold a sworn, closed-door interview with Commerce Secretary Howard Lutnick on Dec. 17 after he backed out of a public hearing. Senators want to know how Commerce let Nvidia chips leak toward China, much of it via Singapore's Megaspeed. Reports this week said Lutnick privately blamed Treasury Secretary Bessent for the oversight gaps.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
     },
     {
-      "tag": "Big Tech",
-      "headline": "Google pushes Gemini agent and 'minis' across Workspace",
-      "summary": "Google opened its Gemini agent to Workspace customers of all sizes and introduced team 'minis', AI helpers that get their own account and email address; admins can also pick Anthropic's Claude models. The preview rolls out over about ten days. Google also launched smart glasses with Samsung and Warby Parker this week.",
-      "source": "Google Workspace Blog",
-      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      "tag": "AI",
+      "headline": "OpenAI's finances under pressure as it eyes a 2027 IPO",
+      "summary": "Leaked figures reported by the Wall Street Journal show OpenAI fell short of its fourth-quarter revenue targets in nearly every segment in November, raising the stakes on its new GPT-6.3 Astra model. Business Insider reports OpenAI has told IPO advisers it hopes to go public in the first half of 2027, using Anthropic's market value as a benchmark.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    },
+    {
+      "tag": "AI",
+      "headline": "GPT-6.3 Astra ranks No. 2 on a key benchmark, at a fraction of the cost",
+      "summary": "Independent tester Artificial Analysis placed OpenAI's new flagship one point behind Claude Fable 5.2 on its intelligence index, at about a quarter of the cost per task. Astra keeps its predecessor's API prices and adds a persistent mode in Codex and the API that can work on a job for up to a day.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "tag": "Chips",
+      "headline": "US adds export licenses for some quantum and chip technologies",
+      "summary": "The Commerce Department will require licenses to export certain quantum computing and semiconductor hardware, software and know-how, with extra scrutiny for countries of concern such as China. It follows a November rule requiring licenses for advanced chips headed to very large data centers in several Southeast Asian countries and Brazil.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/us-licensing-requirements-quantum-semiconductor/"
+    },
+    {
+      "tag": "Security",
+      "headline": "GitHub confirms customer data was taken in May breach",
+      "summary": "GitHub said attackers who breached it in May copied about 4,300 internal code repositories and some enterprise customer data. The disclosure widens the known impact of an incident affecting the world's largest code host.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic study says AI will likely beat top experts at most mental tasks by 2028",
+      "summary": "An Anthropic research paper projects AI systems will probably far outperform the best humans at most cognitive work by the end of 2028. It landed alongside the company's updated risk report, which nudged its misalignment risk rating higher.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
     }
   ],
   "markets": {
     "asOf": "market close, Dec 11",
-    "summary": "Markets are closed for the weekend; figures are Friday's close. Tech rebounded and oil's slide lifted airlines while energy and financials dragged the Dow, leaving all three indexes down about 2.5%-3% for the week on AI-financing worries and expected Fed hikes.",
+    "summary": "Markets are closed for the weekend; figures are Friday's close. Tech rebounded and falling oil lifted airlines, but all three indexes lost roughly 2.5%-3% for the week after the Fed's rate hike and AI-financing worries; Bitcoin is one weekly close from a record 10th straight losing week.",
     "indexes": [
       {
         "name": "Dow",
@@ -133,45 +133,31 @@
   "other": [
     {
       "tag": "World",
-      "headline": "Eisenkot sworn in as Israel's prime minister, unseating Netanyahu",
-      "summary": "Former army chief Gadi Eisenkot became Israel's 15th prime minister after winning a 58-50 Knesset vote, ending Benjamin Netanyahu's long tenure. He pledged unifying leadership as the new government takes shape amid the Iran conflict.",
+      "headline": "Eisenkot vows bigger military on first day as Israel's prime minister",
+      "summary": "Gadi Eisenkot pledged to expand the army and reserves and warned Israel's enemies not to expect a grace period. He held a roughly two-hour handover with Benjamin Netanyahu focused mainly on Iran, while Netanyahu keeps questioning the new government's legitimacy and the minority coalition stays split over the military draft.",
       "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
-    },
-    {
-      "tag": "US",
-      "headline": "Senate moves House stopgap, heading off a weekend shutdown",
-      "summary": "The Senate easily advanced the House-passed bill funding most agencies through March 19, and reports say it then passed 85-14. The measure also gives VA, military construction and Congress full-year money and now goes to President Trump, who signaled support.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+      "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
     },
     {
       "tag": "World",
-      "headline": "Oil hits four-month low on House Iran vote and new Israeli government",
-      "summary": "WTI crude fell nearly 6% to about $77, its lowest since August, after the House voted 213-208 to end US involvement in the Iran conflict without congressional authorization and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. Airline stocks jumped 8% to 11%.",
-      "source": "Reuters via Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+      "headline": "Ukraine, US and Europe align positions for next round of peace talks",
+      "summary": "Officials from Ukraine, the US, Europe and NATO agreed on positions for upcoming negotiations with Russia, though US envoy Jared Kushner said major hurdles remain. Secretary of State Marco Rubio called Zelenskyy ungrateful and said the war is not close to ending.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
     },
     {
       "tag": "Business",
-      "headline": "Markets brace for another Fed hike in January",
-      "summary": "After the Fed raised rates a quarter point this week and November inflation held at 3.7%, futures point to a strong chance of another hike next month. Chair Kevin Warsh called inflation too high, and officials signaled two more hikes next year.",
-      "source": "Reuters",
-      "url": "https://1027wbow.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+      "headline": "Fed's hike and signal of more weigh on risk assets",
+      "summary": "The Federal Reserve raised rates a quarter point to 4.00%-4.25% in a unanimous vote and most officials projected two to three more hikes in 2027. Stocks posted a losing week and Bitcoin has fallen about 36% in a month.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
     },
     {
-      "tag": "Business",
-      "headline": "Tesla slides after SpaceX merger talks collapse",
-      "summary": "Tesla shares fell more than 12% this week after merger talks with SpaceX broke down over valuation, adding to pressure on big tech stocks.",
-      "source": "Distill Intelligence",
-      "url": "https://www.distillintelligence.com/briefings/magnificent-7-2026-12-11"
-    },
-    {
-      "tag": "Health",
-      "headline": "AI tool boosts rare-disease diagnosis in trial",
-      "summary": "A randomized trial in Nature Medicine found a model called RaDaR raised rare-disease diagnostic accuracy by about 21 points versus clinicians using internet search.",
-      "source": "Nature Medicine",
-      "url": "https://www.nature.com/articles/s41591-026-04765-0"
+      "tag": "Sports",
+      "headline": "Netflix reportedly wins US rights to 2030 and 2034 World Cups",
+      "summary": "Netflix reportedly secured US English- and Spanish-language rights to the next two men's World Cups after 2026 with a bid of about $3.75 billion to $4 billion. Fox, which aired the last three, criticized the move for putting matches behind a paywall.",
+      "source": "AP via TSN",
+      "url": "https://www.tsn.ca/soccer/fifa-world-cup/article/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/"
     }
   ]
 }
