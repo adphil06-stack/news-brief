@@ -1,21 +1,42 @@
 {
   "date": "2026-12-13",
   "dateLabel": "Sunday, December 13, 2026",
-  "updated": "6:21 AM CT, Dec 13",
+  "updated": "11:21 AM CT, Dec 13",
   "glance": [
-    "Maryland declared a state of emergency over AI-assisted attacks that knocked unemployment and payment portals offline in more than a dozen states.",
-    "Commerce Secretary Lutnick faces a sworn Senate interview Wednesday over how Nvidia chips reached China.",
-    "Reports say OpenAI missed its Q4 revenue targets and is aiming for an IPO in the first half of 2027.",
-    "Israel's new PM Gadi Eisenkot vowed to expand the military after a handover meeting with Netanyahu focused on Iran.",
-    "Markets reopen Monday after a losing week; Bitcoin is on track for a record 10th straight red week."
+    "Blasts at an explosives plant near Belgrade killed 11 people; Serbia began three days of mourning Sunday.",
+    "A breach at payment processor APEXX exposed data on about 500,000 Ryanair passengers; Jet2 and Wizz Air also confirmed breaches.",
+    "Trump signed a stopgap funding bill Saturday, averting a shutdown and funding most agencies through March 19.",
+    "Republicans won both Louisiana House runoffs, the final races of the midterms.",
+    "Bitcoin hovers near $47,500 ahead of tonight's weekly close, which could mark a record 10th straight losing week."
   ],
   "tech": [
     {
       "tag": "Security",
-      "headline": "Maryland declares emergency as AI-assisted attacks hit state benefit systems",
-      "summary": "Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks that have shut down unemployment and payment portals in more than a dozen states since Dec. 4. Officials believe the attacks are AI-assisted, with signs including claims filed for dead people and hijacked bank details; the Labor Department is leading a criminal probe. Vendor CGI, which runs payroll systems for several states, is investigating a separate incident, and the White House ordered states taking certain federal grants to meet basic cyber standards.",
-      "source": "AP via OPB",
-      "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+      "headline": "Airline payment-processor breach hits 500,000 Ryanair passengers, plus Jet2 and Wizz Air",
+      "summary": "Ryanair said an intruder got into the database of its payment processor APEXX around Dec. 3, exposing names, contact details and booking references for about 500,000 passengers; it says no card data was taken. Ryanair suspended payments through APEXX and limited online booking changes. Jet2 and Wizz Air have since confirmed their own breaches, part of a wave of attacks on European firms including Premier Inn and Gumtree.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Trump orders federal cyber overhaul as AI-fueled attacks hit states",
+      "summary": "A new national security memorandum (NSPM-19) tells federal agencies to inventory internet-facing systems, pull them offline where possible and replace legacy technology, using AI wherever it helps. Agencies will also weigh tying federal preparedness grants to minimum cyber standards for states. It follows attacks that knocked benefit portals offline in more than a dozen states and led Maryland to declare a state of emergency.",
+      "source": "Cybersecurity Dive",
+      "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "India tightens SIM-binding rules for WhatsApp and other messaging apps",
+      "summary": "India said Saturday that messaging apps such as WhatsApp must tie new accounts to a SIM card in the device starting Jan. 1, with tighter rules coming for existing users too. The move affects hundreds of millions of users in the apps' biggest market and is aimed at fraud.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Xi's ouster of Shanghai party chief tied partly to AI frustrations",
+      "summary": "The Wall Street Journal reports that Xi Jinping was unhappy with Shanghai's progress in artificial intelligence, which sources say played a role in the purge of party boss Chen Jining. It shows how central AI has become to Beijing's political priorities.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a"
     },
     {
       "tag": "Policy",
@@ -32,37 +53,16 @@
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
     },
     {
-      "tag": "AI",
-      "headline": "GPT-6.3 Astra ranks No. 2 on a key benchmark, at a fraction of the cost",
-      "summary": "Independent tester Artificial Analysis placed OpenAI's new flagship one point behind Claude Fable 5.2 on its intelligence index, at about a quarter of the cost per task. Astra keeps its predecessor's API prices and adds a persistent mode in Codex and the API that can work on a job for up to a day.",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-    },
-    {
       "tag": "Chips",
-      "headline": "US adds export licenses for some quantum and chip technologies",
-      "summary": "The Commerce Department will require licenses to export certain quantum computing and semiconductor hardware, software and know-how, with extra scrutiny for countries of concern such as China. It follows a November rule requiring licenses for advanced chips headed to very large data centers in several Southeast Asian countries and Brazil.",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/us-licensing-requirements-quantum-semiconductor/"
-    },
-    {
-      "tag": "Security",
-      "headline": "GitHub confirms customer data was taken in May breach",
-      "summary": "GitHub said attackers who breached it in May copied about 4,300 internal code repositories and some enterprise customer data. The disclosure widens the known impact of an incident affecting the world's largest code host.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic study says AI will likely beat top experts at most mental tasks by 2028",
-      "summary": "An Anthropic research paper projects AI systems will probably far outperform the best humans at most cognitive work by the end of 2028. It landed alongside the company's updated risk report, which nudged its misalignment risk rating higher.",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+      "headline": "Seagate says its 2027 hard-drive supply is already sold out",
+      "summary": "Seagate says next year's HDD production is fully spoken for as AI data centers soak up storage, and it keeps raising prices without hitting a ceiling. Its gross margins have climbed from about 20% to 60% during a long-running shortage, a sign storage costs will stay high for buyers.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 11",
-    "summary": "Markets are closed for the weekend; figures are Friday's close. Tech rebounded and falling oil lifted airlines, but all three indexes lost roughly 2.5%-3% for the week after the Fed's rate hike and AI-financing worries; Bitcoin is one weekly close from a record 10th straight losing week.",
+    "asOf": "market close, Dec 11 (Bitcoin: Dec 12)",
+    "summary": "Markets are closed for the weekend; stock, bond and oil figures are Friday's close, when tech rebounded but all three indexes lost roughly 2.5%-3% for the week. Bitcoin was near $47,550 Saturday morning, just above the $46,390 weekly open it must hold tonight to avoid a record 10th straight losing week.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,8 +91,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$46,556",
-        "change": "-1.6%"
+        "value": "$47,550",
+        "change": ""
       }
     ],
     "movers": [
@@ -133,6 +133,34 @@
   "other": [
     {
       "tag": "World",
+      "headline": "Explosions at Serbian explosives plant kill 11",
+      "summary": "A series of blasts starting around 3 a.m. Saturday tore through a state-owned explosives factory in Baric, about 20 km from Belgrade, killing 11 people; more than 1,700 sought medical care. Officials have not ruled out sabotage, local water is unsafe to drink, and national mourning began Sunday.",
+      "source": "Reuters via Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/powerful-explosions-rip-industrial-area-053838507.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Trump signs stopgap bill, averting a government shutdown",
+      "summary": "Trump signed the funding bill Saturday after the Senate passed it 82-14 Friday night. Most agencies are funded through March 19, while the VA, military construction and Congress got full-year budgets; the defense policy bill, farm bill and FISA Section 702 renewal were left for later.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Republicans win Louisiana runoffs, the last midterm House races",
+      "summary": "State Sen. Blake Miguez won the 6th District and state Rep. Gabe Firment won the 5th, a net gain of one seat for the GOP under a redrawn map. Democrats still hold a large House majority heading into January.",
+      "source": "AP via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/louisiana-decide-final-2-midterm-224933928.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Police say Milwaukee mosque attack targeted Muslim community",
+      "summary": "A 19-year-old gunman killed one person and wounded another Friday at the Islamic Dawah Center before an armed bystander shot him; he later died. Police found rifles and body armor bearing a swastika, and the FBI is assisting.",
+      "source": "NPR via WLRN",
+      "url": "https://www.wlrn.org/national-politics/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
+    },
+    {
+      "tag": "World",
       "headline": "Eisenkot vows bigger military on first day as Israel's prime minister",
       "summary": "Gadi Eisenkot pledged to expand the army and reserves and warned Israel's enemies not to expect a grace period. He held a roughly two-hour handover with Benjamin Netanyahu focused mainly on Iran, while Netanyahu keeps questioning the new government's legitimacy and the minority coalition stays split over the military draft.",
       "source": "Times of Israel",
@@ -144,20 +172,6 @@
       "summary": "Officials from Ukraine, the US, Europe and NATO agreed on positions for upcoming negotiations with Russia, though US envoy Jared Kushner said major hurdles remain. Secretary of State Marco Rubio called Zelenskyy ungrateful and said the war is not close to ending.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
-    },
-    {
-      "tag": "Business",
-      "headline": "Fed's hike and signal of more weigh on risk assets",
-      "summary": "The Federal Reserve raised rates a quarter point to 4.00%-4.25% in a unanimous vote and most officials projected two to three more hikes in 2027. Stocks posted a losing week and Bitcoin has fallen about 36% in a month.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
-    },
-    {
-      "tag": "Sports",
-      "headline": "Netflix reportedly wins US rights to 2030 and 2034 World Cups",
-      "summary": "Netflix reportedly secured US English- and Spanish-language rights to the next two men's World Cups after 2026 with a bid of about $3.75 billion to $4 billion. Fox, which aired the last three, criticized the move for putting matches behind a paywall.",
-      "source": "AP via TSN",
-      "url": "https://www.tsn.ca/soccer/fifa-world-cup/article/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/"
     }
   ]
 }
