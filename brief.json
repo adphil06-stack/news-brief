@@ -1,21 +1,35 @@
 {
   "date": "2026-12-13",
   "dateLabel": "Sunday, December 13, 2026",
-  "updated": "11:21 AM CT, Dec 13",
+  "updated": "4:16 PM CT, Dec 13",
   "glance": [
-    "Blasts at an explosives plant near Belgrade killed 11 people; Serbia began three days of mourning Sunday.",
+    "Microsoft rushed out an emergency Windows patch for an actively exploited flaw in its IIS web server.",
+    "Israeli right-wing protesters blocked a Tel Aviv highway for hours after Netanyahu urged rallies against the new Eisenkot government; police made 32 arrests.",
     "A breach at payment processor APEXX exposed data on about 500,000 Ryanair passengers; Jet2 and Wizz Air also confirmed breaches.",
-    "Trump signed a stopgap funding bill Saturday, averting a shutdown and funding most agencies through March 19.",
-    "Republicans won both Louisiana House runoffs, the final races of the midterms.",
-    "Bitcoin hovers near $47,500 ahead of tonight's weekly close, which could mark a record 10th straight losing week."
+    "Serbia is in mourning after blasts at an explosives plant near Belgrade killed 11.",
+    "Bitcoin sits near $47,700, on track to snap a nine-week losing streak if it holds above about $46,500 at tonight's weekly close."
   ],
   "tech": [
+    {
+      "tag": "Security",
+      "headline": "Microsoft issues emergency Windows patch for exploited IIS flaw",
+      "summary": "Microsoft released out-of-band updates for its Internet Information Services web server after saying a vulnerability is being actively exploited. The fix covers Windows 11, Windows 10 22H2 and Windows Server back to 2016; Windows 11 machines get it automatically but need a restart. Admins running IIS should apply it promptly, since few details of the bug have been disclosed.",
+      "source": "TechEnclave",
+      "url": "https://techenclave.com/news/items/microsoft-releases-emergency-windows-patch-for-internet-information-services"
+    },
     {
       "tag": "Security",
       "headline": "Airline payment-processor breach hits 500,000 Ryanair passengers, plus Jet2 and Wizz Air",
       "summary": "Ryanair said an intruder got into the database of its payment processor APEXX around Dec. 3, exposing names, contact details and booking references for about 500,000 passengers; it says no card data was taken. Ryanair suspended payments through APEXX and limited online booking changes. Jet2 and Wizz Air have since confirmed their own breaches, part of a wave of attacks on European firms including Premier Inn and Gumtree.",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI rolls out GPT-6.3 Astra as finances come under scrutiny",
+      "summary": "OpenAI began rolling out GPT-6.3 Astra, its new flagship model, which understands audio and video directly; API pricing is unchanged from GPT-6.2 and paid ChatGPT tiers get roughly triple the usage. The stakes are high: leaked figures reported by the WSJ show OpenAI missed November revenue targets in nearly every segment, and it reportedly hopes to go public in the first half of 2027.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
     },
     {
       "tag": "Security",
@@ -26,31 +40,17 @@
     },
     {
       "tag": "Policy",
-      "headline": "India tightens SIM-binding rules for WhatsApp and other messaging apps",
-      "summary": "India said Saturday that messaging apps such as WhatsApp must tie new accounts to a SIM card in the device starting Jan. 1, with tighter rules coming for existing users too. The move affects hundreds of millions of users in the apps' biggest market and is aimed at fraud.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Xi's ouster of Shanghai party chief tied partly to AI frustrations",
-      "summary": "The Wall Street Journal reports that Xi Jinping was unhappy with Shanghai's progress in artificial intelligence, which sources say played a role in the purge of party boss Chen Jining. It shows how central AI has become to Beijing's political priorities.",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a"
-    },
-    {
-      "tag": "Policy",
       "headline": "Lutnick to face sworn Senate questioning on Nvidia chips Wednesday",
       "summary": "The Senate Banking Committee will hold a sworn, closed-door interview with Commerce Secretary Howard Lutnick on Dec. 17 after he backed out of a public hearing. Senators want to know how Commerce let Nvidia chips leak toward China, much of it via Singapore's Megaspeed. Reports this week said Lutnick privately blamed Treasury Secretary Bessent for the oversight gaps.",
       "source": "The Next Web",
       "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
     },
     {
-      "tag": "AI",
-      "headline": "OpenAI's finances under pressure as it eyes a 2027 IPO",
-      "summary": "Leaked figures reported by the Wall Street Journal show OpenAI fell short of its fourth-quarter revenue targets in nearly every segment in November, raising the stakes on its new GPT-6.3 Astra model. Business Insider reports OpenAI has told IPO advisers it hopes to go public in the first half of 2027, using Anthropic's market value as a benchmark.",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      "tag": "Policy",
+      "headline": "India tightens SIM-binding rules for WhatsApp and other messaging apps",
+      "summary": "India said Saturday that messaging apps such as WhatsApp must tie new accounts to a SIM card in the device starting Jan. 1, with tighter rules coming for existing users too. The move affects hundreds of millions of users in the apps' biggest market and is aimed at fraud.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
     },
     {
       "tag": "Chips",
@@ -61,8 +61,8 @@
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 11 (Bitcoin: Dec 12)",
-    "summary": "Markets are closed for the weekend; stock, bond and oil figures are Friday's close, when tech rebounded but all three indexes lost roughly 2.5%-3% for the week. Bitcoin was near $47,550 Saturday morning, just above the $46,390 weekly open it must hold tonight to avoid a record 10th straight losing week.",
+    "asOf": "market close, Dec 11 (Bitcoin: midday Dec 13)",
+    "summary": "Stock, bond and oil markets are closed for the weekend, so those figures are Friday's close; Bitcoin is near $47,700 Sunday, about $1,200 above the level it needs at tonight's weekly close to end a nine-week losing streak.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,7 +91,7 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$47,550",
+        "value": "$47,700",
         "change": ""
       }
     ],
@@ -133,6 +133,13 @@
   "other": [
     {
       "tag": "World",
+      "headline": "Netanyahu-backed protests turn rowdy as Eisenkot government settles in",
+      "summary": "Right-wing protesters answering Netanyahu's call blocked Tel Aviv's Ayalon Highway for about five hours Saturday night; police reported 32 arrests and five officers hurt, and some protesters chanted anti-Arab slogans. Netanyahu said his movement is just getting started, while new Prime Minister Gadi Eisenkot, whose coalition was approved Thursday, has promised to expand the military and repair Israel's standing abroad.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/"
+    },
+    {
+      "tag": "World",
       "headline": "Explosions at Serbian explosives plant kill 11",
       "summary": "A series of blasts starting around 3 a.m. Saturday tore through a state-owned explosives factory in Baric, about 20 km from Belgrade, killing 11 people; more than 1,700 sought medical care. Officials have not ruled out sabotage, local water is unsafe to drink, and national mourning began Sunday.",
       "source": "Reuters via Yahoo",
@@ -147,24 +154,17 @@
     },
     {
       "tag": "US",
-      "headline": "Republicans win Louisiana runoffs, the last midterm House races",
-      "summary": "State Sen. Blake Miguez won the 6th District and state Rep. Gabe Firment won the 5th, a net gain of one seat for the GOP under a redrawn map. Democrats still hold a large House majority heading into January.",
-      "source": "AP via Yahoo",
-      "url": "https://www.yahoo.com/news/politics/articles/louisiana-decide-final-2-midterm-224933928.html"
-    },
-    {
-      "tag": "US",
       "headline": "Police say Milwaukee mosque attack targeted Muslim community",
       "summary": "A 19-year-old gunman killed one person and wounded another Friday at the Islamic Dawah Center before an armed bystander shot him; he later died. Police found rifles and body armor bearing a swastika, and the FBI is assisting.",
       "source": "NPR via WLRN",
       "url": "https://www.wlrn.org/national-politics/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
     },
     {
-      "tag": "World",
-      "headline": "Eisenkot vows bigger military on first day as Israel's prime minister",
-      "summary": "Gadi Eisenkot pledged to expand the army and reserves and warned Israel's enemies not to expect a grace period. He held a roughly two-hour handover with Benjamin Netanyahu focused mainly on Iran, while Netanyahu keeps questioning the new government's legitimacy and the minority coalition stays split over the military draft.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
+      "tag": "US",
+      "headline": "Republicans win Louisiana runoffs, the last midterm House races",
+      "summary": "State Sen. Blake Miguez won the 6th District and state Rep. Gabe Firment won the 5th, a net gain of one seat for the GOP under a redrawn map. Democrats still hold a large House majority heading into January.",
+      "source": "AP via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/louisiana-decide-final-2-midterm-224933928.html"
     },
     {
       "tag": "World",
