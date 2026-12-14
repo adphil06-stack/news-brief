@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-14",
+  "dateLabel": "Monday, December 14, 2026",
+  "updated": "6:16 AM CT, Dec 14",
+  "glance": [
+    "Instagram, Facebook and WhatsApp went down for thousands of US users late Sunday; most services were back by Monday morning.",
+    "The G20 summit opens today at Trump National Doral near Miami, with Xi attending in person and a private Trump-Xi dinner expected.",
+    "A magnitude 5.8 earthquake in China's Gansu province killed at least 61 people and damaged more than 6,300 homes.",
+    "Stock futures are up roughly half a percent after a bruising week; Oracle reports after today's close as a test of AI debt worries.",
+    "Anthropic CEO Dario Amodei told 60 Minutes the company has no model it considers too dangerous to release."
+  ],
+  "tech": [
+    {
+      "tag": "Big Tech",
+      "headline": "Meta's Instagram, Facebook and WhatsApp hit by widespread outage",
+      "summary": "Downdetector showed thousands of US users unable to reach Meta's three main apps late Sunday night. Most services were working again by Monday morning. It follows a Microsoft Azure Storage failure on Sunday afternoon that knocked out about a dozen downstream services and forced India's IndiGo to cancel more than 230 flights.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Amodei says no Anthropic model is too dangerous to release",
+      "summary": "In a CBS 60 Minutes interview, Anthropic's CEO said the company is not holding back any model on safety grounds and put the odds of AI wiping out humanity within a decade well under 10%. The remarks land the same week Anthropic said an internal model was hard to evaluate, and a day before about 303 million Anthropic shares come out of their post-IPO lockup.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+    },
+    {
+      "tag": "Policy",
+      "headline": "US-China AI talks planned for the G20 stall over chip rules",
+      "summary": "Talks on AI that the two countries hoped to hold at this week's G20 in Miami have stalled, the Financial Times reports, after Washington issued new rules on remote access to advanced chips without warning Beijing. Separately, China lifted sanctions on a small German supplier in ASML's chain, while the NYT reports some rare earths now cost up to 100 times more outside China than inside it.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+    },
+    {
+      "tag": "Chips",
+      "headline": "SMIC co-founder says China is now five or six years behind TSMC",
+      "summary": "A co-founder of China's top chipmaker said the country's gap with TSMC has widened from about a year at its narrowest to five or six years, blaming US limits on chipmaking equipment. The comments add context ahead of Commerce Secretary Lutnick's Senate testimony on chip export controls Thursday.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Apple reportedly plans its biggest product year ever in 2027",
+      "summary": "Bloomberg's Mark Gurman reports Apple is lining up a record launch slate for the iPhone's 20th anniversary, including six iPhone models, its first smart glasses, Apple Watch redesigns and a multitasking overhaul in iOS 28. The plans are unannounced and could change.",
+      "source": "MacRumors (via Bloomberg)",
+      "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI's GPT-6.3 Astra adds direct audio and video understanding",
+      "summary": "OpenAI's newest model, rolling out to paid ChatGPT and Codex users, can take in audio and video directly, with API pricing unchanged from GPT-6.2 Astra. OpenAI also tripled usage limits for Plus, Pro and Business plans, and over the weekend released about a dozen papers claiming solutions to long-standing math problems.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 14 (index levels: market close, Dec 11)",
+    "summary": "Futures are up about 0.4% to 0.8% after a week in which the Dow lost 3.5% and the S&P 500 3.2%, with Oracle earnings tonight, PPI Tuesday, Micron Thursday and ECB/BoE/BoJ rate decisions this week.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "48,994",
+        "change": "-0.3%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,066",
+        "change": "+0.3%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,588",
+        "change": "+1.1%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.88%",
+        "change": "-0.05"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$78.17",
+        "change": "+1.3%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$46,900",
+        "change": "-1.7%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": "",
+        "note": "Reports fiscal Q2 after the close; shares down about half this year"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-2.3%",
+        "note": "Slipped in extended trading ahead of Tuesday's lockup expiry"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "",
+        "note": "Fell more than 8% last week on AI-financing worries"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "",
+        "note": "Memory bellwether reports earnings Thursday"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "G20 summit opens in Miami with a Trump-Xi dinner on the agenda",
+      "summary": "Leaders meet Monday and Tuesday at Trump National Doral to discuss trade, Ukraine and Iran. Xi Jinping attends in person and Vladimir Putin joins by video, while South Africa is absent after Trump said it would not be invited; US officials are playing down hopes of a big breakthrough with China.",
+      "source": "US News America (via Reuters)",
+      "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+    },
+    {
+      "tag": "World",
+      "headline": "Earthquake in northwest China kills at least 61",
+      "summary": "A magnitude 5.8 quake struck Huining County in Gansu province early Monday local time, injuring around 100 people and damaging more than 6,300 houses. Snow and blocked roads are slowing rescue work.",
+      "source": "US News America (via Xinhua)",
+      "url": "https://usnewsamerica.com/earthquake-in-northwest-china-kills-at-least-61-and-damages-more-than-6300-houses-in-gansu/"
+    },
+    {
+      "tag": "World",
+      "headline": "Iran claims strike on US drone center in Kuwait",
+      "summary": "Iran's Revolutionary Guards said they hit a US drone communications center at Ali Al Salem air base in Kuwait; there was no independent confirmation of damage. US Central Command rejected a separate Iranian claim that five tankers hit mines in the Strait of Hormuz, and Trump said he would decide on any further action after the new year.",
+      "source": "US News America (via Reuters)",
+      "url": "https://usnewsamerica.com/iran-says-it-struck-a-us-drone-communications-center-at-ali-al-salem-air-base-in-kuwait/"
+    },
+    {
+      "tag": "Business",
+      "headline": "BP to sell North Sea business to Serica Energy for up to $3.6 billion",
+      "summary": "The deal continues BP's push to shed assets and cut debt. It comes as oil prices sit near four-month lows after a nearly 6% drop on Friday.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "49ers clinch NFC West; Bengals take over AFC North",
+      "summary": "San Francisco beat the Rams 27-12 to go 12-1 and become the first team to lock up a division. Cincinnati beat Kansas City 30-20 to move into first in the AFC North, and Denver edged the Jets 24-22 on a late field goal to lead the AFC West.",
+      "source": "US News America (via Field Level Media)",
+      "url": "https://usnewsamerica.com/49ers-beat-rams-27-12-in-santa-clara-to-clinch-nfc-west-in-week-14/"
+    }
+  ]
+}

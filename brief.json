@@ -1,68 +1,61 @@
 {
-  "date": "2026-12-13",
-  "dateLabel": "Sunday, December 13, 2026",
-  "updated": "4:16 PM CT, Dec 13",
+  "date": "2026-12-14",
+  "dateLabel": "Monday, December 14, 2026",
+  "updated": "6:16 AM CT, Dec 14",
   "glance": [
-    "Microsoft rushed out an emergency Windows patch for an actively exploited flaw in its IIS web server.",
-    "Israeli right-wing protesters blocked a Tel Aviv highway for hours after Netanyahu urged rallies against the new Eisenkot government; police made 32 arrests.",
-    "A breach at payment processor APEXX exposed data on about 500,000 Ryanair passengers; Jet2 and Wizz Air also confirmed breaches.",
-    "Serbia is in mourning after blasts at an explosives plant near Belgrade killed 11.",
-    "Bitcoin sits near $47,700, on track to snap a nine-week losing streak if it holds above about $46,500 at tonight's weekly close."
+    "Instagram, Facebook and WhatsApp went down for thousands of US users late Sunday; most services were back by Monday morning.",
+    "The G20 summit opens today at Trump National Doral near Miami, with Xi attending in person and a private Trump-Xi dinner expected.",
+    "A magnitude 5.8 earthquake in China's Gansu province killed at least 61 people and damaged more than 6,300 homes.",
+    "Stock futures are up roughly half a percent after a bruising week; Oracle reports after today's close as a test of AI debt worries.",
+    "Anthropic CEO Dario Amodei told 60 Minutes the company has no model it considers too dangerous to release."
   ],
   "tech": [
     {
-      "tag": "Security",
-      "headline": "Microsoft issues emergency Windows patch for exploited IIS flaw",
-      "summary": "Microsoft released out-of-band updates for its Internet Information Services web server after saying a vulnerability is being actively exploited. The fix covers Windows 11, Windows 10 22H2 and Windows Server back to 2016; Windows 11 machines get it automatically but need a restart. Admins running IIS should apply it promptly, since few details of the bug have been disclosed.",
-      "source": "TechEnclave",
-      "url": "https://techenclave.com/news/items/microsoft-releases-emergency-windows-patch-for-internet-information-services"
-    },
-    {
-      "tag": "Security",
-      "headline": "Airline payment-processor breach hits 500,000 Ryanair passengers, plus Jet2 and Wizz Air",
-      "summary": "Ryanair said an intruder got into the database of its payment processor APEXX around Dec. 3, exposing names, contact details and booking references for about 500,000 passengers; it says no card data was taken. Ryanair suspended payments through APEXX and limited online booking changes. Jet2 and Wizz Air have since confirmed their own breaches, part of a wave of attacks on European firms including Premier Inn and Gumtree.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+      "tag": "Big Tech",
+      "headline": "Meta's Instagram, Facebook and WhatsApp hit by widespread outage",
+      "summary": "Downdetector showed thousands of US users unable to reach Meta's three main apps late Sunday night. Most services were working again by Monday morning. It follows a Microsoft Azure Storage failure on Sunday afternoon that knocked out about a dozen downstream services and forced India's IndiGo to cancel more than 230 flights.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI rolls out GPT-6.3 Astra as finances come under scrutiny",
-      "summary": "OpenAI began rolling out GPT-6.3 Astra, its new flagship model, which understands audio and video directly; API pricing is unchanged from GPT-6.2 and paid ChatGPT tiers get roughly triple the usage. The stakes are high: leaked figures reported by the WSJ show OpenAI missed November revenue targets in nearly every segment, and it reportedly hopes to go public in the first half of 2027.",
-      "source": "Wall Street Journal",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
-    },
-    {
-      "tag": "Security",
-      "headline": "Trump orders federal cyber overhaul as AI-fueled attacks hit states",
-      "summary": "A new national security memorandum (NSPM-19) tells federal agencies to inventory internet-facing systems, pull them offline where possible and replace legacy technology, using AI wherever it helps. Agencies will also weigh tying federal preparedness grants to minimum cyber standards for states. It follows attacks that knocked benefit portals offline in more than a dozen states and led Maryland to declare a state of emergency.",
-      "source": "Cybersecurity Dive",
-      "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+      "headline": "Amodei says no Anthropic model is too dangerous to release",
+      "summary": "In a CBS 60 Minutes interview, Anthropic's CEO said the company is not holding back any model on safety grounds and put the odds of AI wiping out humanity within a decade well under 10%. The remarks land the same week Anthropic said an internal model was hard to evaluate, and a day before about 303 million Anthropic shares come out of their post-IPO lockup.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
     },
     {
       "tag": "Policy",
-      "headline": "Lutnick to face sworn Senate questioning on Nvidia chips Wednesday",
-      "summary": "The Senate Banking Committee will hold a sworn, closed-door interview with Commerce Secretary Howard Lutnick on Dec. 17 after he backed out of a public hearing. Senators want to know how Commerce let Nvidia chips leak toward China, much of it via Singapore's Megaspeed. Reports this week said Lutnick privately blamed Treasury Secretary Bessent for the oversight gaps.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview"
-    },
-    {
-      "tag": "Policy",
-      "headline": "India tightens SIM-binding rules for WhatsApp and other messaging apps",
-      "summary": "India said Saturday that messaging apps such as WhatsApp must tie new accounts to a SIM card in the device starting Jan. 1, with tighter rules coming for existing users too. The move affects hundreds of millions of users in the apps' biggest market and is aimed at fraud.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+      "headline": "US-China AI talks planned for the G20 stall over chip rules",
+      "summary": "Talks on AI that the two countries hoped to hold at this week's G20 in Miami have stalled, the Financial Times reports, after Washington issued new rules on remote access to advanced chips without warning Beijing. Separately, China lifted sanctions on a small German supplier in ASML's chain, while the NYT reports some rare earths now cost up to 100 times more outside China than inside it.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
     },
     {
       "tag": "Chips",
-      "headline": "Seagate says its 2027 hard-drive supply is already sold out",
-      "summary": "Seagate says next year's HDD production is fully spoken for as AI data centers soak up storage, and it keeps raising prices without hitting a ceiling. Its gross margins have climbed from about 20% to 60% during a long-running shortage, a sign storage costs will stay high for buyers.",
+      "headline": "SMIC co-founder says China is now five or six years behind TSMC",
+      "summary": "A co-founder of China's top chipmaker said the country's gap with TSMC has widened from about a year at its narrowest to five or six years, blaming US limits on chipmaking equipment. The comments add context ahead of Commerce Secretary Lutnick's Senate testimony on chip export controls Thursday.",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Apple reportedly plans its biggest product year ever in 2027",
+      "summary": "Bloomberg's Mark Gurman reports Apple is lining up a record launch slate for the iPhone's 20th anniversary, including six iPhone models, its first smart glasses, Apple Watch redesigns and a multitasking overhaul in iOS 28. The plans are unannounced and could change.",
+      "source": "MacRumors (via Bloomberg)",
+      "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI's GPT-6.3 Astra adds direct audio and video understanding",
+      "summary": "OpenAI's newest model, rolling out to paid ChatGPT and Codex users, can take in audio and video directly, with API pricing unchanged from GPT-6.2 Astra. OpenAI also tripled usage limits for Plus, Pro and Business plans, and over the weekend released about a dozen papers claiming solutions to long-standing math problems.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 11 (Bitcoin: midday Dec 13)",
-    "summary": "Stock, bond and oil markets are closed for the weekend, so those figures are Friday's close; Bitcoin is near $47,700 Sunday, about $1,200 above the level it needs at tonight's weekly close to end a nine-week losing streak.",
+    "asOf": "pre-market, Dec 14 (index levels: market close, Dec 11)",
+    "summary": "Futures are up about 0.4% to 0.8% after a week in which the Dow lost 3.5% and the S&P 500 3.2%, with Oracle earnings tonight, PPI Tuesday, Micron Thursday and ECB/BoE/BoJ rate decisions this week.",
     "indexes": [
       {
         "name": "Dow",
@@ -86,92 +79,79 @@
       },
       {
         "name": "WTI oil",
-        "value": "$77.13",
-        "change": "-5.8%"
+        "value": "$78.17",
+        "change": "+1.3%"
       },
       {
         "name": "Bitcoin",
-        "value": "$47,700",
-        "change": ""
+        "value": "$46,900",
+        "change": "-1.7%"
       }
     ],
     "movers": [
       {
-        "symbol": "UAL",
-        "name": "United Airlines",
-        "change": "+11%",
-        "note": "Jet fuel relief as oil hits four-month low"
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": "",
+        "note": "Reports fiscal Q2 after the close; shares down about half this year"
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": "+6%",
-        "note": "Chip rebound after strong AI forecast"
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-2.3%",
+        "note": "Slipped in extended trading ahead of Tuesday's lockup expiry"
       },
       {
-        "symbol": "GME",
-        "name": "GameStop",
-        "change": "-11%",
-        "note": "Plans to more than double its share count"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "",
+        "note": "Fell more than 8% last week on AI-financing worries"
       },
       {
-        "symbol": "XOM",
-        "name": "Exxon Mobil",
-        "change": "-5%",
-        "note": "Oil slump hits energy producers"
-      },
-      {
-        "symbol": "CRWV",
-        "name": "CoreWeave",
-        "change": "-6%",
-        "note": "AI-financing worries hit neocloud providers"
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "",
+        "note": "Memory bellwether reports earnings Thursday"
       }
     ],
     "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Netanyahu-backed protests turn rowdy as Eisenkot government settles in",
-      "summary": "Right-wing protesters answering Netanyahu's call blocked Tel Aviv's Ayalon Highway for about five hours Saturday night; police reported 32 arrests and five officers hurt, and some protesters chanted anti-Arab slogans. Netanyahu said his movement is just getting started, while new Prime Minister Gadi Eisenkot, whose coalition was approved Thursday, has promised to expand the military and repair Israel's standing abroad.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/"
+      "headline": "G20 summit opens in Miami with a Trump-Xi dinner on the agenda",
+      "summary": "Leaders meet Monday and Tuesday at Trump National Doral to discuss trade, Ukraine and Iran. Xi Jinping attends in person and Vladimir Putin joins by video, while South Africa is absent after Trump said it would not be invited; US officials are playing down hopes of a big breakthrough with China.",
+      "source": "US News America (via Reuters)",
+      "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
     },
     {
       "tag": "World",
-      "headline": "Explosions at Serbian explosives plant kill 11",
-      "summary": "A series of blasts starting around 3 a.m. Saturday tore through a state-owned explosives factory in Baric, about 20 km from Belgrade, killing 11 people; more than 1,700 sought medical care. Officials have not ruled out sabotage, local water is unsafe to drink, and national mourning began Sunday.",
-      "source": "Reuters via Yahoo",
-      "url": "https://www.yahoo.com/news/world/articles/powerful-explosions-rip-industrial-area-053838507.html"
-    },
-    {
-      "tag": "US",
-      "headline": "Trump signs stopgap bill, averting a government shutdown",
-      "summary": "Trump signed the funding bill Saturday after the Senate passed it 82-14 Friday night. Most agencies are funded through March 19, while the VA, military construction and Congress got full-year budgets; the defense policy bill, farm bill and FISA Section 702 renewal were left for later.",
-      "source": "Yahoo News",
-      "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
-    },
-    {
-      "tag": "US",
-      "headline": "Police say Milwaukee mosque attack targeted Muslim community",
-      "summary": "A 19-year-old gunman killed one person and wounded another Friday at the Islamic Dawah Center before an armed bystander shot him; he later died. Police found rifles and body armor bearing a swastika, and the FBI is assisting.",
-      "source": "NPR via WLRN",
-      "url": "https://www.wlrn.org/national-politics/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
-    },
-    {
-      "tag": "US",
-      "headline": "Republicans win Louisiana runoffs, the last midterm House races",
-      "summary": "State Sen. Blake Miguez won the 6th District and state Rep. Gabe Firment won the 5th, a net gain of one seat for the GOP under a redrawn map. Democrats still hold a large House majority heading into January.",
-      "source": "AP via Yahoo",
-      "url": "https://www.yahoo.com/news/politics/articles/louisiana-decide-final-2-midterm-224933928.html"
+      "headline": "Earthquake in northwest China kills at least 61",
+      "summary": "A magnitude 5.8 quake struck Huining County in Gansu province early Monday local time, injuring around 100 people and damaging more than 6,300 houses. Snow and blocked roads are slowing rescue work.",
+      "source": "US News America (via Xinhua)",
+      "url": "https://usnewsamerica.com/earthquake-in-northwest-china-kills-at-least-61-and-damages-more-than-6300-houses-in-gansu/"
     },
     {
       "tag": "World",
-      "headline": "Ukraine, US and Europe align positions for next round of peace talks",
-      "summary": "Officials from Ukraine, the US, Europe and NATO agreed on positions for upcoming negotiations with Russia, though US envoy Jared Kushner said major hurdles remain. Secretary of State Marco Rubio called Zelenskyy ungrateful and said the war is not close to ending.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+      "headline": "Iran claims strike on US drone center in Kuwait",
+      "summary": "Iran's Revolutionary Guards said they hit a US drone communications center at Ali Al Salem air base in Kuwait; there was no independent confirmation of damage. US Central Command rejected a separate Iranian claim that five tankers hit mines in the Strait of Hormuz, and Trump said he would decide on any further action after the new year.",
+      "source": "US News America (via Reuters)",
+      "url": "https://usnewsamerica.com/iran-says-it-struck-a-us-drone-communications-center-at-ali-al-salem-air-base-in-kuwait/"
+    },
+    {
+      "tag": "Business",
+      "headline": "BP to sell North Sea business to Serica Energy for up to $3.6 billion",
+      "summary": "The deal continues BP's push to shed assets and cut debt. It comes as oil prices sit near four-month lows after a nearly 6% drop on Friday.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "49ers clinch NFC West; Bengals take over AFC North",
+      "summary": "San Francisco beat the Rams 27-12 to go 12-1 and become the first team to lock up a division. Cincinnati beat Kansas City 30-20 to move into first in the AFC North, and Denver edged the Jets 24-22 on a late field goal to lead the AFC West.",
+      "source": "US News America (via Field Level Media)",
+      "url": "https://usnewsamerica.com/49ers-beat-rams-27-12-in-santa-clara-to-clinch-nfc-west-in-week-14/"
     }
   ]
 }
