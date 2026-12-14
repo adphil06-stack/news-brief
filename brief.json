@@ -1,157 +1,177 @@
 {
   "date": "2026-12-14",
   "dateLabel": "Monday, December 14, 2026",
-  "updated": "6:16 AM CT, Dec 14",
+  "updated": "11:16 AM CT, Dec 14",
   "glance": [
-    "Instagram, Facebook and WhatsApp went down for thousands of US users late Sunday; most services were back by Monday morning.",
-    "The G20 summit opens today at Trump National Doral near Miami, with Xi attending in person and a private Trump-Xi dinner expected.",
-    "A magnitude 5.8 earthquake in China's Gansu province killed at least 61 people and damaged more than 6,300 homes.",
-    "Stock futures are up roughly half a percent after a bruising week; Oracle reports after today's close as a test of AI debt worries.",
-    "Anthropic CEO Dario Amodei told 60 Minutes the company has no model it considers too dangerous to release."
+    "Stocks are clawing back part of last week's AI-driven sell-off, led by chipmakers; Oracle reports after today's close.",
+    "The G20 summit opened at Trump's Doral club with trade, AI and Ukraine on the agenda; Putin is joining by video only.",
+    "Several big banks opened coverage of newly public Anthropic with bullish ratings a day before 300 million shares unlock.",
+    "Russia announced three 48-hour holiday ceasefires in Ukraine and warned it will respond if Kyiv keeps fighting.",
+    "The UK blamed Russia's FSB for a June cyberattack on its energy sector and sanctioned an FSB unit."
   ],
   "tech": [
     {
+      "tag": "AI",
+      "headline": "Wall Street banks start Anthropic coverage with bullish calls",
+      "summary": "Morgan Stanley, Jefferies and other banks initiated coverage of Anthropic this morning as its post-IPO quiet period ended, mostly with buy-equivalent ratings; Morgan Stanley set a $175 target. Shares rose about 4% early, reversing a pre-market dip, ahead of Tuesday's expiry of a lockup covering roughly 300 million shares.",
+      "source": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
+    },
+    {
       "tag": "Big Tech",
-      "headline": "Meta's Instagram, Facebook and WhatsApp hit by widespread outage",
-      "summary": "Downdetector showed thousands of US users unable to reach Meta's three main apps late Sunday night. Most services were working again by Monday morning. It follows a Microsoft Azure Storage failure on Sunday afternoon that knocked out about a dozen downstream services and forced India's IndiGo to cancel more than 230 flights.",
-      "source": "Reuters",
+      "headline": "Oracle earnings tonight are the week's big test of the AI trade",
+      "summary": "Oracle reports fiscal second-quarter results after the close, with investors focused on cloud growth, its order backlog and how it is paying for massive data-center spending. The stock jumped about 6% this morning after losing roughly half its value this year amid worries about AI debt.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/oracle-report-g20-summit-begin-093716478.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "UK says Russia's FSB was behind June attack on its energy sector",
+      "summary": "Prime Minister Andy Burnham attributed a June cyberattack on Britain's energy sector to Russia's FSB, saying its impact was limited, and the UK sanctioned the agency's Center 16 unit today. Separately, the EU sanctioned Iranian Revolutionary Guard cyber units tied to an October attack that knocked out refrigeration at 700 French supermarkets.",
+      "source": "AP",
+      "url": "https://www.wktv.com/news/national/national-and-international-news-in-focus-dec-14/article_4a847b03-f111-58a5-b99d-b222b2844583.html"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Meta and Microsoft recover from back-to-back weekend outages",
+      "summary": "Instagram, Facebook, Messenger, Threads and WhatsApp went down across the US, Europe and Asia late Sunday before being restored by Monday morning. Hours earlier, Microsoft said it had mostly fixed an Azure Storage failure that knocked out a dozen downstream cloud services worldwide and said customer data was not at risk.",
+      "source": "Reuters / The Register",
       "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
     },
     {
-      "tag": "AI",
-      "headline": "Amodei says no Anthropic model is too dangerous to release",
-      "summary": "In a CBS 60 Minutes interview, Anthropic's CEO said the company is not holding back any model on safety grounds and put the odds of AI wiping out humanity within a decade well under 10%. The remarks land the same week Anthropic said an internal model was hard to evaluate, and a day before about 303 million Anthropic shares come out of their post-IPO lockup.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
-    },
-    {
       "tag": "Policy",
-      "headline": "US-China AI talks planned for the G20 stall over chip rules",
-      "summary": "Talks on AI that the two countries hoped to hold at this week's G20 in Miami have stalled, the Financial Times reports, after Washington issued new rules on remote access to advanced chips without warning Beijing. Separately, China lifted sanctions on a small German supplier in ASML's chain, while the NYT reports some rare earths now cost up to 100 times more outside China than inside it.",
+      "headline": "US-China AI talks at the G20 stall over new chip rules",
+      "summary": "Planned AI discussions between Washington and Beijing on the sidelines of the Miami G20 have stalled, the FT reports, after the US issued new rules on remote chip access without notice. Chinese leaders, including Xi, have also been publicly warning about the risks of an AI bubble bursting.",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
     },
     {
       "tag": "Chips",
-      "headline": "SMIC co-founder says China is now five or six years behind TSMC",
-      "summary": "A co-founder of China's top chipmaker said the country's gap with TSMC has widened from about a year at its narrowest to five or six years, blaming US limits on chipmaking equipment. The comments add context ahead of Commerce Secretary Lutnick's Senate testimony on chip export controls Thursday.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Apple reportedly plans its biggest product year ever in 2027",
-      "summary": "Bloomberg's Mark Gurman reports Apple is lining up a record launch slate for the iPhone's 20th anniversary, including six iPhone models, its first smart glasses, Apple Watch redesigns and a multitasking overhaul in iOS 28. The plans are unannounced and could change.",
-      "source": "MacRumors (via Bloomberg)",
-      "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+      "headline": "Rare earth squeeze lifts prices outside China; SMIC says gap with TSMC has widened",
+      "summary": "China's export curbs have pushed rare earth prices abroad far above domestic levels, threatening supplies for AI hardware, the NYT reports. Separately, a SMIC co-founder said China's chipmaking is now five or six years behind TSMC, blaming US equipment restrictions.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI's GPT-6.3 Astra adds direct audio and video understanding",
-      "summary": "OpenAI's newest model, rolling out to paid ChatGPT and Codex users, can take in audio and video directly, with API pricing unchanged from GPT-6.2 Astra. OpenAI also tripled usage limits for Plus, Pro and Business plans, and over the weekend released about a dozen papers claiming solutions to long-standing math problems.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      "headline": "Amodei says no Anthropic model is too dangerous to release",
+      "summary": "In a 60 Minutes interview, Anthropic CEO Dario Amodei said the company has no model it considers too risky to ship, though a recent company report said an internal model was hard to evaluate. Over the weekend OpenAI also published a dozen papers claiming solutions to long-standing math problems, a claim that has sparked a public dispute with Anthropic.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 14 (index levels: market close, Dec 11)",
-    "summary": "Futures are up about 0.4% to 0.8% after a week in which the Dow lost 3.5% and the S&P 500 3.2%, with Oracle earnings tonight, PPI Tuesday, Micron Thursday and ECB/BoE/BoJ rate decisions this week.",
+    "asOf": "9:17 AM CT, Dec 14 (intraday)",
+    "summary": "Stocks are recovering part of last week's AI-financing sell-off, led by chip and megacap tech names; by late morning AP had the S&P 500 up about 0.5% and the Nasdaq up 0.9%.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "48,994",
-        "change": "-0.3%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "7,066",
+        "value": "49,121",
         "change": "+0.3%"
       },
       {
+        "name": "S&P 500",
+        "value": "7,113",
+        "change": "+0.7%"
+      },
+      {
         "name": "Nasdaq",
-        "value": "23,588",
+        "value": "23,839",
         "change": "+1.1%"
       },
       {
         "name": "10-yr yield",
-        "value": "4.88%",
-        "change": "-0.05"
+        "value": "",
+        "change": ""
       },
       {
         "name": "WTI oil",
-        "value": "$78.17",
-        "change": "+1.3%"
+        "value": "$77.25",
+        "change": ""
       },
       {
         "name": "Bitcoin",
-        "value": "$46,900",
-        "change": "-1.7%"
+        "value": "",
+        "change": ""
       }
     ],
     "movers": [
       {
         "symbol": "ORCL",
         "name": "Oracle",
-        "change": "",
-        "note": "Reports fiscal Q2 after the close; shares down about half this year"
-      },
-      {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "change": "-2.3%",
-        "note": "Slipped in extended trading ahead of Tuesday's lockup expiry"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "",
-        "note": "Fell more than 8% last week on AI-financing worries"
+        "change": "+6%",
+        "note": "Rallying ahead of earnings after today's close"
       },
       {
         "symbol": "MU",
         "name": "Micron",
-        "change": "",
-        "note": "Memory bellwether reports earnings Thursday"
+        "change": "+6%",
+        "note": "Chip rebound; reports earnings Thursday"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "+4.5%",
+        "note": "Banks initiated coverage with mostly bullish ratings"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "change": "+4.5%",
+        "note": "Rebounding after 14% drop on scrapped SpaceX merger"
+      },
+      {
+        "symbol": "BMY",
+        "name": "Bristol Myers Squibb",
+        "change": "-8.3%",
+        "note": "Experimental blood thinner failed a late-stage trial"
       }
     ],
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
+    "source": "Reuters via GV Wire",
+    "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "G20 summit opens in Miami with a Trump-Xi dinner on the agenda",
-      "summary": "Leaders meet Monday and Tuesday at Trump National Doral to discuss trade, Ukraine and Iran. Xi Jinping attends in person and Vladimir Putin joins by video, while South Africa is absent after Trump said it would not be invited; US officials are playing down hopes of a big breakthrough with China.",
-      "source": "US News America (via Reuters)",
-      "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+      "headline": "G20 opens at Trump's Doral club with trade and wars in focus",
+      "summary": "World leaders gathered near Miami for the summit, with sessions on growth, AI governance, trade and Ukraine. South Africa's Ramaphosa and Saudi Crown Prince Mohammed bin Salman are absent and Putin is joining by video; a Trump-Xi dinner is planned.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-11-23-a-m-est/article_5aea2898-4e6b-506d-9fd3-137665c60813.html"
     },
     {
       "tag": "World",
-      "headline": "Earthquake in northwest China kills at least 61",
-      "summary": "A magnitude 5.8 quake struck Huining County in Gansu province early Monday local time, injuring around 100 people and damaging more than 6,300 houses. Snow and blocked roads are slowing rescue work.",
-      "source": "US News America (via Xinhua)",
-      "url": "https://usnewsamerica.com/earthquake-in-northwest-china-kills-at-least-61-and-damages-more-than-6300-houses-in-gansu/"
+      "headline": "Russia announces three holiday ceasefires in Ukraine",
+      "summary": "Moscow said it will pause fighting for 48 hours each over Western Christmas, New Year and Orthodox Christmas, and warned it will respond if Ukraine does not reciprocate. Kyiv had not responded immediately.",
+      "source": "AP",
+      "url": "https://www.wktv.com/news/national/national-and-international-news-in-focus-dec-14/article_4a847b03-f111-58a5-b99d-b222b2844583.html"
     },
     {
       "tag": "World",
-      "headline": "Iran claims strike on US drone center in Kuwait",
-      "summary": "Iran's Revolutionary Guards said they hit a US drone communications center at Ali Al Salem air base in Kuwait; there was no independent confirmation of damage. US Central Command rejected a separate Iranian claim that five tankers hit mines in the Strait of Hormuz, and Trump said he would decide on any further action after the new year.",
-      "source": "US News America (via Reuters)",
-      "url": "https://usnewsamerica.com/iran-says-it-struck-a-us-drone-communications-center-at-ali-al-salem-air-base-in-kuwait/"
+      "headline": "Iran claims drone attack on US-used air base in Kuwait",
+      "summary": "Kuwait came under drone attack early Monday, and Iran said it targeted Ali Al Salem Air Base after a US strike on a telecom tower on Hengam Island. Kuwait's military has released few details.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-11-23-a-m-est/article_5aea2898-4e6b-506d-9fd3-137665c60813.html"
     },
     {
-      "tag": "Business",
-      "headline": "BP to sell North Sea business to Serica Energy for up to $3.6 billion",
-      "summary": "The deal continues BP's push to shed assets and cut debt. It comes as oil prices sit near four-month lows after a nearly 6% drop on Friday.",
-      "source": "US News America",
-      "url": "https://usnewsamerica.com/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/"
+      "tag": "US",
+      "headline": "Supreme Court declines Ten Commandments classroom cases",
+      "summary": "The justices turned away challenges to Texas and Louisiana laws requiring the Ten Commandments to be displayed in public school classrooms, without explanation. Texas's incoming attorney general has said he will not defend that state's law.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-11-23-a-m-est/article_5aea2898-4e6b-506d-9fd3-137665c60813.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Death toll from China's Gansu earthquake rises to 62",
+      "summary": "The quake in Huining County killed at least 62 people and injured more than 120, and rescuers have largely finished searching. Chinese state media put the magnitude at 5.8; the USGS measured 5.4.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-11-23-a-m-est/article_5aea2898-4e6b-506d-9fd3-137665c60813.html"
     },
     {
       "tag": "Sports",
-      "headline": "49ers clinch NFC West; Bengals take over AFC North",
-      "summary": "San Francisco beat the Rams 27-12 to go 12-1 and become the first team to lock up a division. Cincinnati beat Kansas City 30-20 to move into first in the AFC North, and Denver edged the Jets 24-22 on a late field goal to lead the AFC West.",
-      "source": "US News America (via Field Level Media)",
-      "url": "https://usnewsamerica.com/49ers-beat-rams-27-12-in-santa-clara-to-clinch-nfc-west-in-week-14/"
+      "headline": "Alysa Liu named AP Female Athlete of the Year",
+      "summary": "The Olympic figure skating champion edged WNBA star A'Ja Wilson by a single vote from a 57-member panel, with tennis player Elena Rybakina one vote further back.",
+      "source": "AP",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-11-23-a-m-est/article_5aea2898-4e6b-506d-9fd3-137665c60813.html"
     }
   ]
 }
