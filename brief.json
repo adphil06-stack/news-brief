@@ -1,15 +1,22 @@
 {
   "date": "2026-12-15",
   "dateLabel": "Tuesday, December 15, 2026",
-  "updated": "6:21 AM CT, Dec 15",
+  "updated": "11:21 AM CT, Dec 15",
   "glance": [
-    "Stock futures are up about 0.6% after Oracle's earnings beat eased worries about AI spending; November producer prices are due at 7:30 AM CT.",
-    "Bitcoin fell below $45,000 overnight for the first time in more than two years.",
-    "Nvidia reportedly told Chinese customers it is pausing shipments of several AI chips that meet US export rules.",
-    "Trump and Xi hold talks and a private dinner today as the G20 summit in Miami wraps up, with their trade truce close to expiring.",
-    "Ukraine confirmed it will honor three Russian-announced holiday ceasefires, and Zelensky says a prisoner swap is coming soon."
+    "Oracle is up about 10% on its AI cloud beat, lifting the Nasdaq while the Dow dips.",
+    "November wholesale prices fell 0.1%, but core prices rose 0.4%, double forecasts, keeping a January Fed hike in play.",
+    "Bitcoin is near $45,000 after briefly sliding below $44,000, its lowest in over two years.",
+    "Trump hosts Xi for dinner tonight as the G20 ends, after signing a $500 billion interim trade deal with India.",
+    "Nvidia is reportedly pausing some China-compliant AI chip shipments, and Cloudflare landed an $8.6 billion AI deal."
   ],
   "tech": [
+    {
+      "tag": "Big Tech",
+      "headline": "Oracle jumps nearly 10% as its AI cloud beat sinks in",
+      "summary": "Oracle shares rose about 10% in morning trading after fiscal Q2 earnings and revenue topped estimates, with cloud sales more than doubling on AI demand and some new computing capacity coming online sooner than planned. The rally is lifting AI-linked names like Broadcom and Microsoft and easing, for now, worries about the heavy cost of the data center buildout.",
+      "source": "AP via NewsLooks",
+      "url": "https://www.newslooks.com/wall-street-wavers-as-oracle-lifts-the-nasdaq-but-the-dow-the-sp-500-slip/"
+    },
     {
       "tag": "Chips",
       "headline": "Nvidia pauses some China-compliant AI chip shipments",
@@ -18,11 +25,11 @@
       "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
     },
     {
-      "tag": "Big Tech",
-      "headline": "Oracle's beat lifts the AI trade before the open",
-      "summary": "Oracle posted fiscal Q2 adjusted earnings of $2.04 a share on $22.09 billion in revenue, topping estimates, and forecast Q3 revenue above expectations. Shares are up about 3% premarket and helped lift index futures, though the company's heavy cash burn on data centers remains a concern. Separately, Oracle said it immediately resold a GPU cluster that Microsoft had walked away from.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+      "tag": "Startups",
+      "headline": "Cloudflare lands an $8.6 billion AI compute deal",
+      "summary": "Cloudflare signed a seven-year agreement worth more than $8.6 billion with an unnamed leading US AI company, combining roughly $7.9 billion of CPU compute with over $750 million in cloud services. The stock is up about 4% today, a sign investors see edge and CPU capacity as a growing slice of AI spending.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
     },
     {
       "tag": "AI",
@@ -32,6 +39,13 @@
       "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
     },
     {
+      "tag": "AI",
+      "headline": "OpenAI reportedly works with Chinese ad firms ahead of IPO",
+      "summary": "Bloomberg reports OpenAI has begun working with Chinese advertising agencies to grow ad revenue ahead of a stock market debut expected next year. It is another sign the company is leaning on advertising as it prepares to go public.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
+    },
+    {
       "tag": "Security",
       "headline": "Hackers used a Microsoft .NET flaw against 80+ US agencies",
       "summary": "Researchers say attackers exploited a Microsoft .NET vulnerability to target more than 80 federal, state and local agencies, including NASA, the Energy Department and the Patent Office. It lands as Microsoft also suffered a second Microsoft 365 outage in under 24 hours.",
@@ -39,111 +53,111 @@
       "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
     },
     {
+      "tag": "Policy",
+      "headline": "Senators propose bipartisan rules for advanced AI",
+      "summary": "A bipartisan Senate bill would require developers of advanced AI to share cybersecurity threat information and internal model evaluations with the Commerce Department. Separately, Britain ordered Meta to keep rival AI agents running on WhatsApp while it investigates.",
+      "source": "The Information",
+      "url": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai"
+    },
+    {
       "tag": "AI",
       "headline": "Google rolls out a Gemini agent and agentic Gemini Live",
       "summary": "Google launched a free, proactive Gemini agent that keeps one running conversation across Gemini apps, RCS, iMessage and email. It also added agent abilities to Gemini Live on Android and iOS, powered by a new Gemini 4 Live model, in more than 70 languages.",
       "source": "Wired",
       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
-    },
-    {
-      "tag": "Policy",
-      "headline": "UK orders Meta to keep rival AI agents on WhatsApp",
-      "summary": "Britain's Competition and Markets Authority imposed interim measures requiring Meta to let competing AI agents keep operating on WhatsApp while it investigates whether Meta favors its own AI tools. It's an early test of how regulators will police AI assistants inside dominant apps.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Perplexity valued at $35 billion in Nvidia-backed round",
-      "summary": "Perplexity CEO Aravind Srinivas says the AI search company closed a new round with heavy backing from Nvidia at a $35 billion valuation, up from $20 billion in August. Also in AI dealmaking, Cloudflare's $8.6 billion, seven-year compute deal with an unnamed AI lab has its shares up about 5% premarket.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Apple delays two Apple Watch AI features over privacy concerns",
-      "summary": "Apple is holding back the public release of Siri Recap and Live Rewind for Apple Watch after privacy complaints, saying it needs more time to refine them.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 15",
-    "summary": "Futures are rebounding after Monday's 400-plus-point Dow drop as Oracle's results ease AI jitters; traders await November PPI and Fed speakers with a January rate hike largely priced in.",
+    "asOf": "about 10:00 AM CT, Dec 15 (intraday)",
+    "summary": "Stocks are mixed: Oracle's surge is lifting the Nasdaq, while the Dow slips after a hotter-than-expected core PPI reading kept January rate-hike bets alive.",
     "indexes": [
       {
-        "name": "Dow futures",
-        "value": "49,224",
-        "change": "+0.6%"
+        "name": "Dow",
+        "value": "",
+        "change": "-0.5%"
       },
       {
-        "name": "S&P 500 futures",
-        "value": "7,097",
-        "change": "+0.6%"
+        "name": "S&P 500",
+        "value": "",
+        "change": "-0.1%"
       },
       {
-        "name": "Nasdaq-100 futures",
-        "value": "26,424",
-        "change": "+0.6%"
+        "name": "Nasdaq",
+        "value": "",
+        "change": "+0.4%"
       },
       {
         "name": "10-yr yield",
-        "value": "4.86%",
-        "change": "-0.02"
+        "value": "4.85%",
+        "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$77.22",
-        "change": "-0.4%"
+        "value": "$76.61",
+        "change": "-1.2%"
       },
       {
         "name": "Bitcoin",
-        "value": "$44,740",
-        "change": "-4.4%"
+        "value": "$44,950",
+        "change": "-3%"
       }
     ],
     "movers": [
       {
         "symbol": "ORCL",
         "name": "Oracle",
-        "change": "+3%",
-        "note": "Q2 earnings and revenue beat; upbeat Q3 forecast"
+        "change": "+9.9%",
+        "note": "Q2 beat; AI capacity coming online sooner"
       },
       {
         "symbol": "NET",
         "name": "Cloudflare",
-        "change": "+5.6%",
+        "change": "+4%",
         "note": "Seven-year, $8.6 billion AI compute deal"
       },
       {
-        "symbol": "RLAY",
-        "name": "Relay Therapeutics",
-        "change": "+8.2%",
-        "note": "Positive trial data; FDA signals possible accelerated approval"
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": "+2.3%",
+        "note": "AI chip names lifted by Oracle results"
       },
       {
-        "symbol": "IQMX",
-        "name": "IQM Quantum Computers",
-        "change": "+2.9%",
-        "note": "Picked to lead UK quantum testbed consortium"
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "change": "+1%",
+        "note": "Rises with AI cloud trade"
       },
       {
-        "symbol": "HEI",
-        "name": "Heico",
-        "change": "+0.4%",
-        "note": "Reports Q4 results after the close"
+        "symbol": "PFE",
+        "name": "Pfizer",
+        "change": "",
+        "note": "Lower after 2027 profit forecast missed estimates"
       }
     ],
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+    "source": "AP via NewsLooks; Bloomberg via Swissinfo",
+    "url": "https://www.newslooks.com/wall-street-wavers-as-oracle-lifts-the-nasdaq-but-the-dow-the-sp-500-slip/"
   },
   "other": [
     {
+      "tag": "Business",
+      "headline": "Wholesale prices dip, but core inflation runs hot",
+      "summary": "The producer price index fell 0.1% in November as gasoline prices plunged, and the annual rate slowed to 5.7%. But prices excluding food and energy rose 0.4%, double forecasts, keeping a Fed rate hike in play for January.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+    },
+    {
       "tag": "World",
-      "headline": "Trump and Xi meet as G20 summit closes in Miami",
-      "summary": "Trump hosts Xi Jinping for talks and a private dinner today, their fourth meeting this year, with a US-China trade truce nearing expiry and the White House playing down hopes for announcements. Day one at Doral was split over trade, the wars in Ukraine and Iran, and AI rules; the US signed trade deals with India and Vietnam on the sidelines.",
+      "headline": "Trump and Xi to dine as the Miami G20 wraps up",
+      "summary": "Trump hosts Xi Jinping for dinner at Trump National Doral tonight, their fourth meeting this year, with the trade truce and China's rare earth curbs due to resume Jan. 10. The White House has played down expectations of a major deal. Leaders split over trade, Ukraine and AI rules on day one.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+    },
+    {
+      "tag": "Business",
+      "headline": "US and India sign a $500 billion interim trade deal",
+      "summary": "Trump and Prime Minister Modi signed an interim trade agreement on the G20 sidelines after nearly two years of talks. Trump is also expected to sign a deal with Vietnam today.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
     },
     {
       "tag": "World",
@@ -165,13 +179,6 @@
       "summary": "Qatar's Nakilat said its LNG carrier Al Kharsaah was hit by an unidentified object in the strait on Monday, with no crew hurt. Separately, Israel struck what it called Hezbollah weapons sites in Lebanon's Bekaa Valley early Tuesday.",
       "source": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-    },
-    {
-      "tag": "Business",
-      "headline": "Producer prices and Fed speakers on deck after hawkish surprise",
-      "summary": "November PPI arrives this morning, with economists expecting a monthly dip and annual wholesale inflation easing to about 5.8%. Fed governors Bowman and Williams speak later, and futures markets put about 80% odds on another rate hike in January.",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
     }
   ]
 }
