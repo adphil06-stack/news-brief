@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-15",
+  "dateLabel": "Tuesday, December 15, 2026",
+  "updated": "6:21 AM CT, Dec 15",
+  "glance": [
+    "Stock futures are up about 0.6% after Oracle's earnings beat eased worries about AI spending; November producer prices are due at 7:30 AM CT.",
+    "Bitcoin fell below $45,000 overnight for the first time in more than two years.",
+    "Nvidia reportedly told Chinese customers it is pausing shipments of several AI chips that meet US export rules.",
+    "Trump and Xi hold talks and a private dinner today as the G20 summit in Miami wraps up, with their trade truce close to expiring.",
+    "Ukraine confirmed it will honor three Russian-announced holiday ceasefires, and Zelensky says a prisoner swap is coming soon."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Nvidia pauses some China-compliant AI chip shipments",
+      "summary": "Reuters, citing sources, reports that Nvidia has told customers in China it is halting shipments of several AI chips designed to meet US export rules. The move adds to weeks of turmoil around Nvidia's China business, congressional scrutiny of CEO Jensen Huang, and stalled US-China talks on chip curbs at the G20.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Oracle's beat lifts the AI trade before the open",
+      "summary": "Oracle posted fiscal Q2 adjusted earnings of $2.04 a share on $22.09 billion in revenue, topping estimates, and forecast Q3 revenue above expectations. Shares are up about 3% premarket and helped lift index futures, though the company's heavy cash burn on data centers remains a concern. Separately, Oracle said it immediately resold a GPU cluster that Microsoft had walked away from.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI launches Skydive to let ChatGPT run your Mac",
+      "summary": "OpenAI released Skydive in the ChatGPT macOS app, a voice- or text-driven tool that operates the computer for the user. OpenAI says it responds 17 times faster than ChatGPT's earlier computer-use feature. It is rolling out first to Pro and Business Premium subscribers.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+    },
+    {
+      "tag": "Security",
+      "headline": "Hackers used a Microsoft .NET flaw against 80+ US agencies",
+      "summary": "Researchers say attackers exploited a Microsoft .NET vulnerability to target more than 80 federal, state and local agencies, including NASA, the Energy Department and the Patent Office. It lands as Microsoft also suffered a second Microsoft 365 outage in under 24 hours.",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google rolls out a Gemini agent and agentic Gemini Live",
+      "summary": "Google launched a free, proactive Gemini agent that keeps one running conversation across Gemini apps, RCS, iMessage and email. It also added agent abilities to Gemini Live on Android and iOS, powered by a new Gemini 4 Live model, in more than 70 languages.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "UK orders Meta to keep rival AI agents on WhatsApp",
+      "summary": "Britain's Competition and Markets Authority imposed interim measures requiring Meta to let competing AI agents keep operating on WhatsApp while it investigates whether Meta favors its own AI tools. It's an early test of how regulators will police AI assistants inside dominant apps.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Perplexity valued at $35 billion in Nvidia-backed round",
+      "summary": "Perplexity CEO Aravind Srinivas says the AI search company closed a new round with heavy backing from Nvidia at a $35 billion valuation, up from $20 billion in August. Also in AI dealmaking, Cloudflare's $8.6 billion, seven-year compute deal with an unnamed AI lab has its shares up about 5% premarket.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Apple delays two Apple Watch AI features over privacy concerns",
+      "summary": "Apple is holding back the public release of Siri Recap and Live Rewind for Apple Watch after privacy complaints, saying it needs more time to refine them.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 15",
+    "summary": "Futures are rebounding after Monday's 400-plus-point Dow drop as Oracle's results ease AI jitters; traders await November PPI and Fed speakers with a January rate hike largely priced in.",
+    "indexes": [
+      {
+        "name": "Dow futures",
+        "value": "49,224",
+        "change": "+0.6%"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "7,097",
+        "change": "+0.6%"
+      },
+      {
+        "name": "Nasdaq-100 futures",
+        "value": "26,424",
+        "change": "+0.6%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.86%",
+        "change": "-0.02"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$77.22",
+        "change": "-0.4%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$44,740",
+        "change": "-4.4%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": "+3%",
+        "note": "Q2 earnings and revenue beat; upbeat Q3 forecast"
+      },
+      {
+        "symbol": "NET",
+        "name": "Cloudflare",
+        "change": "+5.6%",
+        "note": "Seven-year, $8.6 billion AI compute deal"
+      },
+      {
+        "symbol": "RLAY",
+        "name": "Relay Therapeutics",
+        "change": "+8.2%",
+        "note": "Positive trial data; FDA signals possible accelerated approval"
+      },
+      {
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers",
+        "change": "+2.9%",
+        "note": "Picked to lead UK quantum testbed consortium"
+      },
+      {
+        "symbol": "HEI",
+        "name": "Heico",
+        "change": "+0.4%",
+        "note": "Reports Q4 results after the close"
+      }
+    ],
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Trump and Xi meet as G20 summit closes in Miami",
+      "summary": "Trump hosts Xi Jinping for talks and a private dinner today, their fourth meeting this year, with a US-China trade truce nearing expiry and the White House playing down hopes for announcements. Day one at Doral was split over trade, the wars in Ukraine and Iran, and AI rules; the US signed trade deals with India and Vietnam on the sidelines.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+    },
+    {
+      "tag": "World",
+      "headline": "Ukraine agrees to Russia's three holiday ceasefires",
+      "summary": "Zelensky said Ukraine will observe truces around Dec 24-25, New Year's and Jan 6-7, with military details to be settled with US officials in coming days. He also said a prisoner exchange is being prepared.",
+      "source": "Arab News (AFP)",
+      "url": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996"
+    },
+    {
+      "tag": "US",
+      "headline": "Judge tosses classified-leak case against James Comey",
+      "summary": "US District Judge Trevor McFadden dismissed the Justice Department's case, ruling the charging document was filed outside a five-year statute of limitations. The ruling leaves room for a grand jury indictment, and Trump said he expects prosecutors to refile.",
+      "source": "Political.org",
+      "url": "https://political.org/2026/12/15/judge-dismisses-comey-leak-case-supreme-court-leaves-ten-commandments-school-laws-in-place-as-trump-meets-xi-at-g20/"
+    },
+    {
+      "tag": "World",
+      "headline": "Qatari LNG tanker struck in the Strait of Hormuz",
+      "summary": "Qatar's Nakilat said its LNG carrier Al Kharsaah was hit by an unidentified object in the strait on Monday, with no crew hurt. Separately, Israel struck what it called Hezbollah weapons sites in Lebanon's Bekaa Valley early Tuesday.",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+    },
+    {
+      "tag": "Business",
+      "headline": "Producer prices and Fed speakers on deck after hawkish surprise",
+      "summary": "November PPI arrives this morning, with economists expecting a monthly dip and annual wholesale inflation easing to about 5.8%. Fed governors Bowman and Williams speak later, and futures markets put about 80% odds on another rate hike in January.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
+    }
+  ]
+}
