@@ -1,177 +1,130 @@
 {
-  "date": "2026-12-15",
-  "dateLabel": "Tuesday, December 15, 2026",
-  "updated": "4:14 PM CT, Dec 15",
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday, December 16, 2026",
+  "updated": "6:21 AM CT, Dec 16",
   "glance": [
-    "The Dow fell 786 points (-1.6%) and the S&P 500 lost 1.3% as hot core wholesale inflation lifted bets on a January Fed hike.",
-    "Nvidia hit a new 52-week low, down 3.6%, as it reportedly paused some China-compliant AI chip shipments.",
-    "Oracle closed up nearly 10% on its AI cloud beat, but couldn't stop the broader tech slide.",
-    "Anthropic's first big IPO lockup expired as four Wall Street banks started coverage with Buy ratings.",
-    "Trump hosts Xi for dinner tonight as the Miami G20 wraps up; AstraZeneca agreed to buy Rhythm for about $10 billion."
+    "Stock futures point higher after Tuesday's selloff, with Nasdaq futures up about 1% as chip stocks bounce; November retail sales are due at 7:30 AM CT.",
+    "Trump and Xi held a 2.5-hour dinner in Miami; China says both sides agreed to cooperate on chips.",
+    "The Miami G20 closed with a Trump-announced 'Doral Declaration' that Brazil declined to endorse and that leaves out Ukraine.",
+    "Microsoft says Copilot has passed 80 million weekly commercial users, and Google made Gemini's Mac computer-use feature free.",
+    "Nscale paused a data center meant to supply Anthropic, citing a funding crunch, as AI infrastructure financing comes under strain."
   ],
   "tech": [
     {
       "tag": "Chips",
-      "headline": "Nvidia sinks to a 52-week low amid China shipment pause",
-      "summary": "Nvidia fell 3.6% to about $119, a new 52-week low that leaves it down more than 35% this year. Reuters reported the company told Chinese customers it is halting shipments of several AI chips built to meet US export rules, adding to congressional scrutiny and stalled US-China chip talks. Its slide helped push the tech sector into bear-market territory.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+      "headline": "Trump and Xi agree to 'cooperate' on chips after Nvidia pause",
+      "summary": "At their dinner in Miami, Trump and Xi agreed to cooperate in the chip sector for mutual benefit, according to China's Xinhua readout; no details were released. The pledge comes a day after Nvidia told Chinese customers it was halting several export-compliant AI chips, sending its stock to a 52-week low. Trump also said he discussed the allegations surrounding Nvidia CEO Jensen Huang with Xi. Nvidia was up about 1.6% in premarket trading.",
+      "source": "WION / Reuters",
+      "url": "https://www.wionews.com/world/xi-trump-private-dinner-lasts-2-hours-us-china-agree-on-chip-cooperation-1797397747710"
     },
     {
       "tag": "Big Tech",
-      "headline": "Oracle closes up nearly 10% on its AI cloud beat",
-      "summary": "Oracle finished up 9.9% after fiscal Q2 revenue rose 38% to about $22.1 billion and cloud infrastructure sales jumped 146%, both topping estimates. The rally did not spread to the wider market, and investors are still watching its deeply negative free cash flow and roughly $135 billion in debt from the data center buildout.",
-      "source": "Vista Partners",
-      "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+      "headline": "Microsoft Copilot passes 80 million weekly commercial users",
+      "summary": "Microsoft's Copilot now has more than 80 million weekly active commercial users, more than double a year ago, according to figures shared at an internal meeting. It is a sign that Microsoft's bet on bundling AI into Office is gaining real traction with businesses after months of questions about paid adoption.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic faces first lockup expiry as banks rate it a Buy",
-      "summary": "Up to about 303 million Anthropic shares became eligible for sale today as the first post-IPO lockup ended, a key test for a stock that had rebounded strongly since listing. Bank of America, Deutsche Bank, Wells Fargo and Goldman Sachs all opened coverage with Buy ratings, and shares touched a record intraday high.",
-      "source": "Regards of Wall Street",
-      "url": "https://www.regardsofwallstreet.com/news/anthropic-ant-lock-up-expiration-december-15-303-million-shares"
+      "headline": "Google makes Gemini's Mac computer use free, launches background agent",
+      "summary": "Google opened computer use in its Gemini Mac app to free-plan users and added Messages and Mail integrations, a day after OpenAI unveiled its Skydive Mac control tool. Google also rolled out a Gemini agent that runs tasks in the background and sends proactive morning updates, free at first in the US, Canada, Australia and South Korea. The race to have AI operate your computer is now squarely between the two.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
     },
     {
       "tag": "Startups",
-      "headline": "Cloudflare lands an $8.6 billion AI compute deal",
-      "summary": "Cloudflare signed a seven-year agreement worth more than $8.6 billion with an unnamed leading US AI company, combining roughly $7.9 billion of CPU compute with over $750 million in cloud services. The stock rose early today, a sign investors see edge and CPU capacity as a growing slice of AI spending.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+      "headline": "Nscale pauses Anthropic data center as AI funding tightens",
+      "summary": "Data center builder Nscale paused construction of a facility meant to supply computing power to Anthropic, citing a funding crunch. Separately, AI interpretability startup Goodfire raised $200 million at a $2.1 billion valuation in a round led by NEA. The split shows money still flowing to AI software while capital-heavy infrastructure projects face strain amid rising rates.",
+      "source": "Reuters / TechCrunch",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
     },
     {
-      "tag": "AI",
-      "headline": "OpenAI launches Skydive to let ChatGPT run your Mac",
-      "summary": "OpenAI released Skydive in the ChatGPT macOS app, a voice- or text-driven tool that operates the computer for the user. OpenAI says it responds 17 times faster than ChatGPT's earlier computer-use feature. It is rolling out first to Pro and Business Premium subscribers.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+      "tag": "Gadgets",
+      "headline": "Apple delays Watch Siri features after Supreme Court Masimo loss",
+      "summary": "Apple held back its Siri Recap and Live Rewind features for Apple Watch from its public software update, with no new date. That came as the Supreme Court turned away Apple's appeal in its patent fight with Masimo, leaving a judgment of roughly $818 million in place. Apple shares slipped about 1% to a six-week low.",
+      "source": "Kalkine / 404 Media",
+      "url": "https://kalkine.com/news/technology/apple-nasdaqaapl-slips-to-a-six-week-low-as-a-supreme-court-loss-and-a-siri-delay-land-together"
     },
     {
       "tag": "Security",
-      "headline": "Hackers used a Microsoft .NET flaw against 80+ US agencies",
-      "summary": "Researchers say attackers exploited a Microsoft .NET vulnerability to target more than 80 federal, state and local agencies, including NASA, the Energy Department and the Patent Office. It lands as Microsoft also suffered a second Microsoft 365 outage in under 24 hours.",
-      "source": "Politico",
-      "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+      "headline": "Allstate hit by suspected AI-driven cyberattacks",
+      "summary": "Allstate was targeted last month by cyberattacks believed to use AI tools, the latest in a string of incidents at US insurers. It follows reports this week that an AI-assisted hacking wave exploiting a Microsoft flaw hit NASA, the Energy Department, the Patent Office and dozens of other agencies.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
     },
     {
       "tag": "Policy",
-      "headline": "Senators propose bipartisan rules for advanced AI",
-      "summary": "A bipartisan Senate bill would require developers of advanced AI to share cybersecurity threat information and internal model evaluations with the Commerce Department. Separately, Britain ordered Meta to keep rival AI agents running on WhatsApp while it investigates.",
-      "source": "The Information",
-      "url": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai"
+      "headline": "Meta fined in France; OpenAI pitches a federal AI agency",
+      "summary": "France's competition watchdog fined Meta 275 million euros (about $295 million) over its ad verification practices in local social advertising. In Washington, OpenAI leaders pitched Congress and the administration on a new federal AI agency and an international oversight body, as senators weigh a bipartisan advanced-AI bill.",
+      "source": "Bloomberg / CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 15",
-    "summary": "Stocks slid as a hotter-than-expected core PPI reading raised odds of a January Fed hike and Nvidia's drop to a 52-week low dragged tech, overshadowing Oracle's rally.",
+    "asOf": "pre-market, Dec 16 (futures as of ~4:20 AM CT)",
+    "summary": "Futures are rebounding as chipmakers and hyperscalers recover after Tuesday's hot-PPI selloff, which left the Dow down five straight days and negative for the year; retail sales and flash PMIs are next.",
     "indexes": [
-      {
-        "name": "Dow",
-        "value": "47,714",
-        "change": "-1.6%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "6,893",
-        "change": "-1.3%"
-      },
-      {
-        "name": "Nasdaq",
-        "value": "23,106",
-        "change": "-0.9%"
-      },
-      {
-        "name": "10-yr yield",
-        "value": "4.84%",
-        "change": "-0.02"
-      },
-      {
-        "name": "WTI oil",
-        "value": "$75.85",
-        "change": "-2.2%"
-      },
-      {
-        "name": "Bitcoin",
-        "value": "$45,360",
-        "change": "-2.1%"
-      }
+      {"name": "Dow futures", "value": "48,194", "change": "+0.15%"},
+      {"name": "S&P 500 futures", "value": "6,996", "change": "+0.55%"},
+      {"name": "Nasdaq 100 futures", "value": "26,253", "change": "+0.96%"},
+      {"name": "Dow (Tue close)", "value": "47,714", "change": "-1.6%"},
+      {"name": "S&P 500 (Tue close)", "value": "6,893", "change": "-1.3%"},
+      {"name": "10-yr yield", "value": "4.84%", "change": "-0.02"},
+      {"name": "WTI oil", "value": "$76.97", "change": "+1.2%"},
+      {"name": "Bitcoin", "value": "$43,870", "change": "-3.2%"}
     ],
     "movers": [
-      {
-        "symbol": "ORCL",
-        "name": "Oracle",
-        "change": "+9.9%",
-        "note": "Fiscal Q2 beat; cloud infrastructure revenue up 146%"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "-3.6%",
-        "note": "New 52-week low; China shipment pause"
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "+3%",
-        "note": "Memory names gained alongside Oracle's AI news"
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "Alphabet",
-        "change": "-1.5%",
-        "note": "Fell with the broader tech selloff"
-      },
-      {
-        "symbol": "PFE",
-        "name": "Pfizer",
-        "change": "-4.6%",
-        "note": "2027 profit forecast missed estimates (midday move)"
-      }
+      {"symbol": "PRAX", "name": "Praxis Precision Medicines", "change": "-17%", "note": "FDA declined to approve its rare-epilepsy treatment"},
+      {"symbol": "CAT", "name": "Caterpillar", "change": "+2.6%", "note": "Barclays upgraded to overweight"},
+      {"symbol": "MU", "name": "Micron", "change": "+3.1%", "note": "Chip stocks rebound"},
+      {"symbol": "INTC", "name": "Intel", "change": "+2.5%", "note": "Chip stocks rebound"},
+      {"symbol": "NVDA", "name": "Nvidia", "change": "+1.6%", "note": "Bounce after 52-week low; Trump-Xi chip pledge"}
     ],
-    "source": "Vista Partners (cross-checked with CNBC headline)",
-    "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    "source": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Trump and Xi to dine as the Miami G20 wraps up",
-      "summary": "Trump hosts Xi Jinping for dinner at Trump National Doral tonight, their fourth meeting this year, with the trade truce and China's rare earth curbs due to resume Jan. 10. The White House has played down expectations of a major deal. Leaders split over trade, Ukraine and AI rules on day one.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+      "headline": "Miami G20 ends with 'Doral Declaration' amid divisions",
+      "summary": "The G20 summit at Trump National Doral closed Tuesday with Trump announcing a declaration in principle on growth, energy, trade and AI. Brazil declined to endorse it, the text omitted Ukraine, and critics faulted it for lacking binding AI or climate measures. The UK formally took over the G20 presidency.",
+      "source": "CBS News Miami",
+      "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
     },
     {
       "tag": "Business",
-      "headline": "Wholesale prices dip, but core inflation runs hot",
-      "summary": "The producer price index fell 0.1% in November as gasoline prices plunged, but prices excluding food and energy rose 0.4%, double forecasts. Traders now see roughly an 85% chance of a January Fed rate hike, which sent stocks sharply lower.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-    },
-    {
-      "tag": "Business",
-      "headline": "AstraZeneca agrees to buy obesity drugmaker Rhythm for about $10 billion",
-      "summary": "AstraZeneca will pay $128 a share in cash for Rhythm Pharmaceuticals, which makes treatments for rare genetic forms of obesity. The deal expands AstraZeneca's push into the crowded weight-loss drug market.",
-      "source": "SEC filing (AstraZeneca 6-K)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
-    },
-    {
-      "tag": "Business",
-      "headline": "US and India sign a $500 billion interim trade deal",
-      "summary": "Trump and Prime Minister Modi signed an interim trade agreement on the G20 sidelines after nearly two years of talks. Trump is also expected to sign a deal with Vietnam today.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
-    },
-    {
-      "tag": "World",
-      "headline": "Ukraine agrees to Russia's three holiday ceasefires",
-      "summary": "Zelensky said Ukraine will observe truces around Dec 24-25, New Year's and Jan 6-7, with military details to be settled with US officials in coming days. He also said a prisoner exchange is being prepared.",
-      "source": "Arab News (AFP)",
-      "url": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996"
+      "headline": "Retail sales on deck as Fed hike bets build",
+      "summary": "November retail sales come out this morning, with economists expecting flat results after Tuesday's hot core wholesale inflation reading. Goldman Sachs pulled forward its forecast for the Fed's final rate hike after New York Fed President John Williams signaled less patience with a gradual pace.",
+      "source": "Reuters",
+      "url": "https://whtc.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/"
     },
     {
       "tag": "US",
-      "headline": "Judge tosses classified-leak case against James Comey",
-      "summary": "US District Judge Trevor McFadden dismissed the Justice Department's case, ruling the charging document was filed outside a five-year statute of limitations. The ruling leaves room for a grand jury indictment, and Trump said he expects prosecutors to refile.",
-      "source": "Political.org",
-      "url": "https://political.org/2026/12/15/judge-dismisses-comey-leak-case-supreme-court-leaves-ten-commandments-school-laws-in-place-as-trump-meets-xi-at-g20/"
+      "headline": "Border Patrol agent charged with murder in Minneapolis shooting",
+      "summary": "A Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis earlier this year, a rare prosecution of a federal immigration agent.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/article/border-patrol-agent-charged-with-murder-in-alex-prettis-minneapolis-shooting-death-earlier-this-year-195345954.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Cuba announces clemency for more than 700 prisoners",
+      "summary": "Cuba said it will grant clemency to over 700 people, though it was unclear whether any political prisoners are among them.",
+      "source": "ABC News",
+      "url": "https://dailydigest.com/story/cuba-announces-clemency-for-over-700-people-political-cases-remain-unclear-1103776/"
+    },
+    {
+      "tag": "Business",
+      "headline": "UK unemployment rises to 4.7% as wage growth cools",
+      "summary": "Britain's jobless rate climbed to 4.7% and pay growth slowed over the autumn, official data showed.",
+      "source": "ONS via Daily Digest",
+      "url": "https://dailydigest.com/story/uk-wage-growth-cools-as-unemployment-rises-to-47-ons-data-show-1087818/"
+    },
+    {
+      "tag": "Science",
+      "headline": "Taiwan fossil may be the oldest known saltwater crocodile",
+      "summary": "Researchers say a fossil found in Taiwan could be the world's oldest saltwater crocodile, pushing back the known history of the species.",
+      "source": "ABC News (Australia)",
+      "url": "https://dailydigest.com/story/fossil-found-in-taiwan-could-be-worlds-oldest-saltwater-crocodile-1103414/"
     }
   ]
 }

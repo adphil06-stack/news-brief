@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday, December 16, 2026",
+  "updated": "6:21 AM CT, Dec 16",
+  "glance": [
+    "Stock futures point higher after Tuesday's selloff, with Nasdaq futures up about 1% as chip stocks bounce; November retail sales are due at 7:30 AM CT.",
+    "Trump and Xi held a 2.5-hour dinner in Miami; China says both sides agreed to cooperate on chips.",
+    "The Miami G20 closed with a Trump-announced 'Doral Declaration' that Brazil declined to endorse and that leaves out Ukraine.",
+    "Microsoft says Copilot has passed 80 million weekly commercial users, and Google made Gemini's Mac computer-use feature free.",
+    "Nscale paused a data center meant to supply Anthropic, citing a funding crunch, as AI infrastructure financing comes under strain."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Trump and Xi agree to 'cooperate' on chips after Nvidia pause",
+      "summary": "At their dinner in Miami, Trump and Xi agreed to cooperate in the chip sector for mutual benefit, according to China's Xinhua readout; no details were released. The pledge comes a day after Nvidia told Chinese customers it was halting several export-compliant AI chips, sending its stock to a 52-week low. Trump also said he discussed the allegations surrounding Nvidia CEO Jensen Huang with Xi. Nvidia was up about 1.6% in premarket trading.",
+      "source": "WION / Reuters",
+      "url": "https://www.wionews.com/world/xi-trump-private-dinner-lasts-2-hours-us-china-agree-on-chip-cooperation-1797397747710"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Microsoft Copilot passes 80 million weekly commercial users",
+      "summary": "Microsoft's Copilot now has more than 80 million weekly active commercial users, more than double a year ago, according to figures shared at an internal meeting. It is a sign that Microsoft's bet on bundling AI into Office is gaining real traction with businesses after months of questions about paid adoption.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google makes Gemini's Mac computer use free, launches background agent",
+      "summary": "Google opened computer use in its Gemini Mac app to free-plan users and added Messages and Mail integrations, a day after OpenAI unveiled its Skydive Mac control tool. Google also rolled out a Gemini agent that runs tasks in the background and sends proactive morning updates, free at first in the US, Canada, Australia and South Korea. The race to have AI operate your computer is now squarely between the two.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Nscale pauses Anthropic data center as AI funding tightens",
+      "summary": "Data center builder Nscale paused construction of a facility meant to supply computing power to Anthropic, citing a funding crunch. Separately, AI interpretability startup Goodfire raised $200 million at a $2.1 billion valuation in a round led by NEA. The split shows money still flowing to AI software while capital-heavy infrastructure projects face strain amid rising rates.",
+      "source": "Reuters / TechCrunch",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "Apple delays Watch Siri features after Supreme Court Masimo loss",
+      "summary": "Apple held back its Siri Recap and Live Rewind features for Apple Watch from its public software update, with no new date. That came as the Supreme Court turned away Apple's appeal in its patent fight with Masimo, leaving a judgment of roughly $818 million in place. Apple shares slipped about 1% to a six-week low.",
+      "source": "Kalkine / 404 Media",
+      "url": "https://kalkine.com/news/technology/apple-nasdaqaapl-slips-to-a-six-week-low-as-a-supreme-court-loss-and-a-siri-delay-land-together"
+    },
+    {
+      "tag": "Security",
+      "headline": "Allstate hit by suspected AI-driven cyberattacks",
+      "summary": "Allstate was targeted last month by cyberattacks believed to use AI tools, the latest in a string of incidents at US insurers. It follows reports this week that an AI-assisted hacking wave exploiting a Microsoft flaw hit NASA, the Energy Department, the Patent Office and dozens of other agencies.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Meta fined in France; OpenAI pitches a federal AI agency",
+      "summary": "France's competition watchdog fined Meta 275 million euros (about $295 million) over its ad verification practices in local social advertising. In Washington, OpenAI leaders pitched Congress and the administration on a new federal AI agency and an international oversight body, as senators weigh a bipartisan advanced-AI bill.",
+      "source": "Bloomberg / CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 16 (futures as of ~4:20 AM CT)",
+    "summary": "Futures are rebounding as chipmakers and hyperscalers recover after Tuesday's hot-PPI selloff, which left the Dow down five straight days and negative for the year; retail sales and flash PMIs are next.",
+    "indexes": [
+      {"name": "Dow futures", "value": "48,194", "change": "+0.15%"},
+      {"name": "S&P 500 futures", "value": "6,996", "change": "+0.55%"},
+      {"name": "Nasdaq 100 futures", "value": "26,253", "change": "+0.96%"},
+      {"name": "Dow (Tue close)", "value": "47,714", "change": "-1.6%"},
+      {"name": "S&P 500 (Tue close)", "value": "6,893", "change": "-1.3%"},
+      {"name": "10-yr yield", "value": "4.84%", "change": "-0.02"},
+      {"name": "WTI oil", "value": "$76.97", "change": "+1.2%"},
+      {"name": "Bitcoin", "value": "$43,870", "change": "-3.2%"}
+    ],
+    "movers": [
+      {"symbol": "PRAX", "name": "Praxis Precision Medicines", "change": "-17%", "note": "FDA declined to approve its rare-epilepsy treatment"},
+      {"symbol": "CAT", "name": "Caterpillar", "change": "+2.6%", "note": "Barclays upgraded to overweight"},
+      {"symbol": "MU", "name": "Micron", "change": "+3.1%", "note": "Chip stocks rebound"},
+      {"symbol": "INTC", "name": "Intel", "change": "+2.5%", "note": "Chip stocks rebound"},
+      {"symbol": "NVDA", "name": "Nvidia", "change": "+1.6%", "note": "Bounce after 52-week low; Trump-Xi chip pledge"}
+    ],
+    "source": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Miami G20 ends with 'Doral Declaration' amid divisions",
+      "summary": "The G20 summit at Trump National Doral closed Tuesday with Trump announcing a declaration in principle on growth, energy, trade and AI. Brazil declined to endorse it, the text omitted Ukraine, and critics faulted it for lacking binding AI or climate measures. The UK formally took over the G20 presidency.",
+      "source": "CBS News Miami",
+      "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
+    },
+    {
+      "tag": "Business",
+      "headline": "Retail sales on deck as Fed hike bets build",
+      "summary": "November retail sales come out this morning, with economists expecting flat results after Tuesday's hot core wholesale inflation reading. Goldman Sachs pulled forward its forecast for the Fed's final rate hike after New York Fed President John Williams signaled less patience with a gradual pace.",
+      "source": "Reuters",
+      "url": "https://whtc.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/"
+    },
+    {
+      "tag": "US",
+      "headline": "Border Patrol agent charged with murder in Minneapolis shooting",
+      "summary": "A Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis earlier this year, a rare prosecution of a federal immigration agent.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/article/border-patrol-agent-charged-with-murder-in-alex-prettis-minneapolis-shooting-death-earlier-this-year-195345954.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Cuba announces clemency for more than 700 prisoners",
+      "summary": "Cuba said it will grant clemency to over 700 people, though it was unclear whether any political prisoners are among them.",
+      "source": "ABC News",
+      "url": "https://dailydigest.com/story/cuba-announces-clemency-for-over-700-people-political-cases-remain-unclear-1103776/"
+    },
+    {
+      "tag": "Business",
+      "headline": "UK unemployment rises to 4.7% as wage growth cools",
+      "summary": "Britain's jobless rate climbed to 4.7% and pay growth slowed over the autumn, official data showed.",
+      "source": "ONS via Daily Digest",
+      "url": "https://dailydigest.com/story/uk-wage-growth-cools-as-unemployment-rises-to-47-ons-data-show-1087818/"
+    },
+    {
+      "tag": "Science",
+      "headline": "Taiwan fossil may be the oldest known saltwater crocodile",
+      "summary": "Researchers say a fossil found in Taiwan could be the world's oldest saltwater crocodile, pushing back the known history of the species.",
+      "source": "ABC News (Australia)",
+      "url": "https://dailydigest.com/story/fossil-found-in-taiwan-could-be-worlds-oldest-saltwater-crocodile-1103414/"
+    }
+  ]
+}
