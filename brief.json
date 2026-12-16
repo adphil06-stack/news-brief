@@ -1,15 +1,36 @@
 {
   "date": "2026-12-16",
   "dateLabel": "Wednesday, December 16, 2026",
-  "updated": "6:21 AM CT, Dec 16",
+  "updated": "11:20 AM CT, Dec 16",
   "glance": [
-    "Stock futures point higher after Tuesday's selloff, with Nasdaq futures up about 1% as chip stocks bounce; November retail sales are due at 7:30 AM CT.",
-    "Trump and Xi held a 2.5-hour dinner in Miami; China says both sides agreed to cooperate on chips.",
-    "The Miami G20 closed with a Trump-announced 'Doral Declaration' that Brazil declined to endorse and that leaves out Ukraine.",
-    "Microsoft says Copilot has passed 80 million weekly commercial users, and Google made Gemini's Mac computer-use feature free.",
-    "Nscale paused a data center meant to supply Anthropic, citing a funding crunch, as AI infrastructure financing comes under strain."
+    "Chip stocks lead a rebound: Nasdaq up about 1% and S&P 500 up about 0.5% in the morning, while the Dow is slightly lower; November retail sales came in flat.",
+    "Kentucky joins New Mexico, Rhode Island and New Hampshire in a federal lawsuit seeking to halt development of the most advanced AI models.",
+    "Nvidia's Jensen Huang acknowledged more undisclosed relationships in closed-door testimony, widening a national-security probe; separately, over $200M in stolen Nvidia chips were recovered in California.",
+    "Russia and Ukraine swapped about 1,000 POWs in Belarus after Russian strikes killed at least seven in Kyiv; Trump said Zelenskyy doesn't want a deal.",
+    "Microsoft says Copilot has passed 80 million weekly commercial users, and Google made Gemini's Mac computer-use feature free."
   ],
   "tech": [
+    {
+      "tag": "Policy",
+      "headline": "Kentucky among four states suing to halt the most advanced AI models",
+      "summary": "A group of states led by New Mexico, joined by Rhode Island, Kentucky and New Hampshire, filed suit in federal court on Wednesday seeking to stop development of the most powerful frontier AI models. The defendants reportedly include Anthropic, OpenAI, Google, Meta and SpaceX. It is the most aggressive state action yet against AI labs and comes as OpenAI lobbies Washington for a new federal AI agency.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Huang admits more undisclosed relationships in closed testimony",
+      "summary": "Nvidia CEO Jensen Huang told lawmakers in closed-door testimony that he had more foreign relationships than he previously acknowledged, and Congress is now examining whether that left him open to blackmail. Commerce Secretary Lutnick and former secretary Raimondo also traded blame over chip sales to China. Despite the headlines, Nvidia shares rose about 2–3% Wednesday morning in a broad chip rally, after hitting a 52-week low Tuesday.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Over $200 million in stolen Nvidia chips recovered in California",
+      "summary": "Police in Southern California recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers and described the operation as a sophisticated theft ring. AI accelerators have become one of the most valuable and smuggled goods in tech amid tight supply and export controls.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html"
+    },
     {
       "tag": "Chips",
       "headline": "Trump and Xi agree to 'cooperate' on chips after Nvidia pause",
@@ -37,66 +58,106 @@
       "summary": "Data center builder Nscale paused construction of a facility meant to supply computing power to Anthropic, citing a funding crunch. Separately, AI interpretability startup Goodfire raised $200 million at a $2.1 billion valuation in a round led by NEA. The split shows money still flowing to AI software while capital-heavy infrastructure projects face strain amid rising rates.",
       "source": "Reuters / TechCrunch",
       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Apple delays Watch Siri features after Supreme Court Masimo loss",
-      "summary": "Apple held back its Siri Recap and Live Rewind features for Apple Watch from its public software update, with no new date. That came as the Supreme Court turned away Apple's appeal in its patent fight with Masimo, leaving a judgment of roughly $818 million in place. Apple shares slipped about 1% to a six-week low.",
-      "source": "Kalkine / 404 Media",
-      "url": "https://kalkine.com/news/technology/apple-nasdaqaapl-slips-to-a-six-week-low-as-a-supreme-court-loss-and-a-siri-delay-land-together"
-    },
-    {
-      "tag": "Security",
-      "headline": "Allstate hit by suspected AI-driven cyberattacks",
-      "summary": "Allstate was targeted last month by cyberattacks believed to use AI tools, the latest in a string of incidents at US insurers. It follows reports this week that an AI-assisted hacking wave exploiting a Microsoft flaw hit NASA, the Energy Department, the Patent Office and dozens of other agencies.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Meta fined in France; OpenAI pitches a federal AI agency",
-      "summary": "France's competition watchdog fined Meta 275 million euros (about $295 million) over its ad verification practices in local social advertising. In Washington, OpenAI leaders pitched Congress and the administration on a new federal AI agency and an international oversight body, as senators weigh a bipartisan advanced-AI bill.",
-      "source": "Bloomberg / CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 16 (futures as of ~4:20 AM CT)",
-    "summary": "Futures are rebounding as chipmakers and hyperscalers recover after Tuesday's hot-PPI selloff, which left the Dow down five straight days and negative for the year; retail sales and flash PMIs are next.",
+    "asOf": "about 9:30 AM CT, Dec 16 (intraday)",
+    "summary": "Chipmakers are rebounding from Tuesday's hot-PPI selloff, lifting the Nasdaq about 1%, while health care and retail names keep the Dow slightly negative after flat November retail sales.",
     "indexes": [
-      {"name": "Dow futures", "value": "48,194", "change": "+0.15%"},
-      {"name": "S&P 500 futures", "value": "6,996", "change": "+0.55%"},
-      {"name": "Nasdaq 100 futures", "value": "26,253", "change": "+0.96%"},
-      {"name": "Dow (Tue close)", "value": "47,714", "change": "-1.6%"},
-      {"name": "S&P 500 (Tue close)", "value": "6,893", "change": "-1.3%"},
-      {"name": "10-yr yield", "value": "4.84%", "change": "-0.02"},
-      {"name": "WTI oil", "value": "$76.97", "change": "+1.2%"},
-      {"name": "Bitcoin", "value": "$43,870", "change": "-3.2%"}
+      {
+        "name": "Dow",
+        "value": "47,647",
+        "change": "-0.14%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "6,926",
+        "change": "+0.47%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,338",
+        "change": "+1.0%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.85%",
+        "change": "+0.01"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$77.76",
+        "change": "+2.2%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$43,100",
+        "change": "-4.2%"
+      }
     ],
     "movers": [
-      {"symbol": "PRAX", "name": "Praxis Precision Medicines", "change": "-17%", "note": "FDA declined to approve its rare-epilepsy treatment"},
-      {"symbol": "CAT", "name": "Caterpillar", "change": "+2.6%", "note": "Barclays upgraded to overweight"},
-      {"symbol": "MU", "name": "Micron", "change": "+3.1%", "note": "Chip stocks rebound"},
-      {"symbol": "INTC", "name": "Intel", "change": "+2.5%", "note": "Chip stocks rebound"},
-      {"symbol": "NVDA", "name": "Nvidia", "change": "+1.6%", "note": "Bounce after 52-week low; Trump-Xi chip pledge"}
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "+6.5%",
+        "note": "Chip stocks rebound after Tuesday's rout"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "+6.7%",
+        "note": "Reported Apple memory deal; earnings Thursday"
+      },
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": "+4.1%",
+        "note": "Fiscal Q2 beat and strong guidance"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "+2.3%",
+        "note": "Bounce from 52-week low despite Huang probe"
+      },
+      {
+        "symbol": "MSTR",
+        "name": "Strategy",
+        "change": "-8.4%",
+        "note": "Bitcoin slide and share sales"
+      }
     ],
-    "source": "Reuters via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+    "source": "Yahoo Finance via Around Prague; Benzinga",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
   },
   "other": [
     {
-      "tag": "World",
-      "headline": "Miami G20 ends with 'Doral Declaration' amid divisions",
-      "summary": "The G20 summit at Trump National Doral closed Tuesday with Trump announcing a declaration in principle on growth, energy, trade and AI. Brazil declined to endorse it, the text omitted Ukraine, and critics faulted it for lacking binding AI or climate measures. The UK formally took over the G20 presidency.",
-      "source": "CBS News Miami",
-      "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
+      "tag": "Business",
+      "headline": "November retail sales flat, in line with forecasts",
+      "summary": "US retail sales were unchanged in November after a revised 0.3% gain in October, matching economists' expectations. The soft reading comes a day after hotter-than-expected producer prices stoked bets that the Fed could raise rates.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november"
     },
     {
-      "tag": "Business",
-      "headline": "Retail sales on deck as Fed hike bets build",
-      "summary": "November retail sales come out this morning, with economists expecting flat results after Tuesday's hot core wholesale inflation reading. Goldman Sachs pulled forward its forecast for the Fed's final rate hike after New York Fed President John Williams signaled less patience with a gradual pace.",
-      "source": "Reuters",
-      "url": "https://whtc.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/"
+      "tag": "World",
+      "headline": "Russia and Ukraine swap POWs as strikes hit Kyiv",
+      "summary": "About 1,000 prisoners of war were exchanged in Belarus, with more expected for a total above 3,000, as US envoys Witkoff and Kushner arrived there. A day earlier, Russian missiles killed at least seven people in Kyiv. At the G20's close Trump said Zelenskyy doesn't want a deal; Zelenskyy said he would step aside if it ended the war.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+    },
+    {
+      "tag": "World",
+      "headline": "Saudi Arabia intercepts Houthi missile aimed at Riyadh",
+      "summary": "Saudi Arabia said it shot down a Houthi cruise missile targeting its capital, while the Houthis reported overnight airstrikes across Yemen that they blamed on the Saudis, raising fears of renewed open conflict.",
+      "source": "AP",
+      "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979"
+    },
+    {
+      "tag": "US",
+      "headline": "Supreme Court rules 7-2 against student in transgender athlete case",
+      "summary": "The Court ruled against a high school wrestler who sought to avoid competing against transgender girls, with Justices Thomas and Alito dissenting.",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/us-news/law/supreme-court-rules-against-teen-who-doesnt-want-to-compete-against-trans-athletes-1daae9b6"
     },
     {
       "tag": "US",
@@ -104,20 +165,6 @@
       "summary": "A Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis earlier this year, a rare prosecution of a federal immigration agent.",
       "source": "Yahoo News",
       "url": "https://www.yahoo.com/news/us/article/border-patrol-agent-charged-with-murder-in-alex-prettis-minneapolis-shooting-death-earlier-this-year-195345954.html"
-    },
-    {
-      "tag": "World",
-      "headline": "Cuba announces clemency for more than 700 prisoners",
-      "summary": "Cuba said it will grant clemency to over 700 people, though it was unclear whether any political prisoners are among them.",
-      "source": "ABC News",
-      "url": "https://dailydigest.com/story/cuba-announces-clemency-for-over-700-people-political-cases-remain-unclear-1103776/"
-    },
-    {
-      "tag": "Business",
-      "headline": "UK unemployment rises to 4.7% as wage growth cools",
-      "summary": "Britain's jobless rate climbed to 4.7% and pay growth slowed over the autumn, official data showed.",
-      "source": "ONS via Daily Digest",
-      "url": "https://dailydigest.com/story/uk-wage-growth-cools-as-unemployment-rises-to-47-ons-data-show-1087818/"
     },
     {
       "tag": "Science",
