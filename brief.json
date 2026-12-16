@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
   "dateLabel": "Wednesday, December 16, 2026",
-  "updated": "11:20 AM CT, Dec 16",
+  "updated": "4:37 PM CT, Dec 16",
   "glance": [
-    "Chip stocks lead a rebound: Nasdaq up about 1% and S&P 500 up about 0.5% in the morning, while the Dow is slightly lower; November retail sales came in flat.",
+    "Stocks closed higher as chipmakers rallied: Nasdaq +1.5%, S&P 500 +1.2%, Dow +0.4%; Micron jumped about 8% on a US memory deal with Apple.",
     "Kentucky joins New Mexico, Rhode Island and New Hampshire in a federal lawsuit seeking to halt development of the most advanced AI models.",
-    "Nvidia's Jensen Huang acknowledged more undisclosed relationships in closed-door testimony, widening a national-security probe; separately, over $200M in stolen Nvidia chips were recovered in California.",
-    "Russia and Ukraine swapped about 1,000 POWs in Belarus after Russian strikes killed at least seven in Kyiv; Trump said Zelenskyy doesn't want a deal.",
-    "Microsoft says Copilot has passed 80 million weekly commercial users, and Google made Gemini's Mac computer-use feature free."
+    "The Jensen Huang scandal widens: New York's attorney general is reportedly probing Nvidia, and Trump says he discussed the allegations with Xi.",
+    "Anthropic, OpenAI and Meta say they shut down accounts behind a deceptive Russian operation recruiting foreigners for the war in Ukraine.",
+    "Russia and Ukraine are carrying out the largest prisoner exchange of the war; a Border Patrol agent faces a murder charge in Minneapolis."
   ],
   "tech": [
     {
@@ -19,31 +19,38 @@
     },
     {
       "tag": "Chips",
-      "headline": "Huang admits more undisclosed relationships in closed testimony",
-      "summary": "Nvidia CEO Jensen Huang told lawmakers in closed-door testimony that he had more foreign relationships than he previously acknowledged, and Congress is now examining whether that left him open to blackmail. Commerce Secretary Lutnick and former secretary Raimondo also traded blame over chip sales to China. Despite the headlines, Nvidia shares rose about 2–3% Wednesday morning in a broad chip rally, after hitting a 52-week low Tuesday.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
-    },
-    {
-      "tag": "Security",
-      "headline": "Over $200 million in stolen Nvidia chips recovered in California",
-      "summary": "Police in Southern California recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers and described the operation as a sophisticated theft ring. AI accelerators have become one of the most valuable and smuggled goods in tech amid tight supply and export controls.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html"
+      "headline": "Huang scandal widens with New York probe and Trump-Xi talk",
+      "summary": "Following reports that Nvidia CEO Jensen Huang disclosed more relationships with foreign nationals in closed testimony, the Wall Street Journal reports New York's attorney general is investigating Nvidia over the affairs and its dealings with Megaspeed. Trump said he raised the allegations with Xi Jinping, and China's readout of their talks says the US is open to exporting more chips. Nvidia shares still rose about 3% Wednesday, bouncing from a 52-week low.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/"
     },
     {
       "tag": "Chips",
-      "headline": "Trump and Xi agree to 'cooperate' on chips after Nvidia pause",
-      "summary": "At their dinner in Miami, Trump and Xi agreed to cooperate in the chip sector for mutual benefit, according to China's Xinhua readout; no details were released. The pledge comes a day after Nvidia told Chinese customers it was halting several export-compliant AI chips, sending its stock to a 52-week low. Trump also said he discussed the allegations surrounding Nvidia CEO Jensen Huang with Xi. Nvidia was up about 1.6% in premarket trading.",
-      "source": "WION / Reuters",
-      "url": "https://www.wionews.com/world/xi-trump-private-dinner-lasts-2-hours-us-china-agree-on-chip-cooperation-1797397747710"
+      "headline": "Apple and Micron strike $8.5 billion US-made memory deal",
+      "summary": "Apple and Micron announced about $8.5 billion in commitments for memory chips made at Micron's Manassas, Virginia plant, to be used in Apple's 5G modems, with production expected around 2028. Micron shares jumped roughly 8% and helped lead a broad semiconductor rebound, with the Philadelphia chip index up about 6%. Micron reports earnings Thursday.",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
     },
     {
-      "tag": "Big Tech",
-      "headline": "Microsoft Copilot passes 80 million weekly commercial users",
-      "summary": "Microsoft's Copilot now has more than 80 million weekly active commercial users, more than double a year ago, according to figures shared at an internal meeting. It is a sign that Microsoft's bet on bundling AI into Office is gaining real traction with businesses after months of questions about paid adoption.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users"
+      "tag": "Security",
+      "headline": "AI labs disrupt Russian scheme recruiting foreigners for the war",
+      "summary": "Anthropic, OpenAI and Meta said they blocked accounts tied to a deceptive operation that lured job seekers, including people from Africa and Latin America, with promises of noncombat work in Russia. Anthropic says records suggested recruits were destined for frontline service. It is a rare joint disclosure by rival AI companies about misuse of their tools.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "tag": "Security",
+      "headline": "Allstate blames Thanksgiving outage on AI-driven cyberattack",
+      "summary": "In an SEC filing, Allstate said the tech outage that hit it over Thanksgiving now appears to have been caused by AI-driven cyberattacks, with suspicious activity dating to Nov. 18. The insurer took applications offline and is compensating agents for lost business. It is one of the most prominent corporate attacks yet attributed to AI tools.",
+      "source": "TechCrunch via AI Weekly",
+      "url": "https://aiweekly.co/alerts/allstate-sec-filing-confirms-nov-18-ai-driven-cyberattack-names-athene-metlife"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI warns AI can make exploits adapt while they run",
+      "summary": "OpenAI security researchers showed a cyber-focused GPT-6 model could adjust an attack in real time while an exploit was running against a vulnerable web server. The company says this could make hard-to-exploit bugs easier to weaponize and shrink the time defenders have to patch.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
     },
     {
       "tag": "AI",
@@ -51,84 +58,71 @@
       "summary": "Google opened computer use in its Gemini Mac app to free-plan users and added Messages and Mail integrations, a day after OpenAI unveiled its Skydive Mac control tool. Google also rolled out a Gemini agent that runs tasks in the background and sends proactive morning updates, free at first in the US, Canada, Australia and South Korea. The race to have AI operate your computer is now squarely between the two.",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Nscale pauses Anthropic data center as AI funding tightens",
-      "summary": "Data center builder Nscale paused construction of a facility meant to supply computing power to Anthropic, citing a funding crunch. Separately, AI interpretability startup Goodfire raised $200 million at a $2.1 billion valuation in a round led by NEA. The split shows money still flowing to AI software while capital-heavy infrastructure projects face strain amid rising rates.",
-      "source": "Reuters / TechCrunch",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
     }
   ],
   "markets": {
-    "asOf": "about 9:30 AM CT, Dec 16 (intraday)",
-    "summary": "Chipmakers are rebounding from Tuesday's hot-PPI selloff, lifting the Nasdaq about 1%, while health care and retail names keep the Dow slightly negative after flat November retail sales.",
+    "asOf": "market close, Dec 16",
+    "summary": "Chipmakers led a broad rebound after two losing sessions, helped by Micron's Apple deal and hopes for more US chip exports to China, though yields rose and Bitcoin kept sliding.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "47,647",
-        "change": "-0.14%"
+        "value": "47,916",
+        "change": "+0.43%"
       },
       {
         "name": "S&P 500",
-        "value": "6,926",
-        "change": "+0.47%"
+        "value": "6,974",
+        "change": "+1.17%"
       },
       {
         "name": "Nasdaq",
-        "value": "23,338",
-        "change": "+1.0%"
+        "value": "23,449",
+        "change": "+1.48%"
       },
       {
         "name": "10-yr yield",
-        "value": "4.85%",
-        "change": "+0.01"
+        "value": "4.90%",
+        "change": "+0.06"
       },
       {
         "name": "WTI oil",
-        "value": "$77.76",
-        "change": "+2.2%"
+        "value": "$78.87",
+        "change": "+3.7%"
       },
       {
         "name": "Bitcoin",
-        "value": "$43,100",
-        "change": "-4.2%"
+        "value": "$43,786",
+        "change": "-3.1%"
       }
     ],
     "movers": [
       {
-        "symbol": "AMD",
-        "name": "AMD",
-        "change": "+6.5%",
-        "note": "Chip stocks rebound after Tuesday's rout"
-      },
-      {
         "symbol": "MU",
         "name": "Micron",
-        "change": "+6.7%",
-        "note": "Reported Apple memory deal; earnings Thursday"
+        "change": "+7.9%",
+        "note": "$8.5B US memory deal with Apple; earnings Thursday"
       },
       {
-        "symbol": "ORCL",
-        "name": "Oracle",
-        "change": "+4.1%",
-        "note": "Fiscal Q2 beat and strong guidance"
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "+8%",
+        "note": "Hopes for more chip exports to China"
+      },
+      {
+        "symbol": "QCOM",
+        "name": "Qualcomm",
+        "change": "+6%",
+        "note": "Joined broad semiconductor rally"
       },
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "+2.3%",
-        "note": "Bounce from 52-week low despite Huang probe"
-      },
-      {
-        "symbol": "MSTR",
-        "name": "Strategy",
-        "change": "-8.4%",
-        "note": "Bitcoin slide and share sales"
+        "change": "+3.4%",
+        "note": "Rebound from 52-week low despite Huang probe"
       }
     ],
-    "source": "Yahoo Finance via Around Prague; Benzinga",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
+    "source": "The Company Chronicle; Invezz; Yahoo Finance",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
   },
   "other": [
     {
@@ -140,17 +134,10 @@
     },
     {
       "tag": "World",
-      "headline": "Russia and Ukraine swap POWs as strikes hit Kyiv",
+      "headline": "Russia and Ukraine begin largest prisoner swap of the war",
       "summary": "About 1,000 prisoners of war were exchanged in Belarus, with more expected for a total above 3,000, as US envoys Witkoff and Kushner arrived there. A day earlier, Russian missiles killed at least seven people in Kyiv. At the G20's close Trump said Zelenskyy doesn't want a deal; Zelenskyy said he would step aside if it ended the war.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-    },
-    {
-      "tag": "World",
-      "headline": "Saudi Arabia intercepts Houthi missile aimed at Riyadh",
-      "summary": "Saudi Arabia said it shot down a Houthi cruise missile targeting its capital, while the Houthis reported overnight airstrikes across Yemen that they blamed on the Saudis, raising fears of renewed open conflict.",
-      "source": "AP",
-      "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979"
     },
     {
       "tag": "US",
@@ -165,6 +152,13 @@
       "summary": "A Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis earlier this year, a rare prosecution of a federal immigration agent.",
       "source": "Yahoo News",
       "url": "https://www.yahoo.com/news/us/article/border-patrol-agent-charged-with-murder-in-alex-prettis-minneapolis-shooting-death-earlier-this-year-195345954.html"
+    },
+    {
+      "tag": "World",
+      "headline": "Saudi Arabia intercepts Houthi missile aimed at Riyadh",
+      "summary": "Saudi Arabia said it shot down a Houthi cruise missile targeting its capital, while the Houthis reported overnight airstrikes across Yemen that they blamed on the Saudis, raising fears of renewed open conflict.",
+      "source": "AP",
+      "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979"
     },
     {
       "tag": "Science",
