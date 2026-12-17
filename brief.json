@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-16",
-  "dateLabel": "Wednesday, December 16, 2026",
-  "updated": "4:37 PM CT, Dec 16",
+  "date": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "updated": "6:20 AM CT, Dec 17",
   "glance": [
-    "Stocks closed higher as chipmakers rallied: Nasdaq +1.5%, S&P 500 +1.2%, Dow +0.4%; Micron jumped about 8% on a US memory deal with Apple.",
-    "Kentucky joins New Mexico, Rhode Island and New Hampshire in a federal lawsuit seeking to halt development of the most advanced AI models.",
-    "The Jensen Huang scandal widens: New York's attorney general is reportedly probing Nvidia, and Trump says he discussed the allegations with Xi.",
-    "Anthropic, OpenAI and Meta say they shut down accounts behind a deceptive Russian operation recruiting foreigners for the war in Ukraine.",
-    "Russia and Ukraine are carrying out the largest prisoner exchange of the war; a Border Patrol agent faces a murder charge in Minneapolis."
+    "Stock futures point higher (Nasdaq-100 about +1.4%) after Wednesday's chip-led rebound; Micron reports after today's close.",
+    "Google will pay $1 billion to settle FTC claims it switched on AI features for kids without parental consent.",
+    "Anthropic is reportedly lining up about $17 billion in debt to buy Nvidia chips, as Commerce Secretary Lutnick faces senators over chip smuggling to China.",
+    "Iran is widening attacks on Hormuz shipping; a tanker sank off Djibouti and Saudi Arabia intercepted two more Houthi missiles.",
+    "The EU and India signed a long-awaited free trade deal in Brussels."
   ],
   "tech": [
     {
       "tag": "Policy",
-      "headline": "Kentucky among four states suing to halt the most advanced AI models",
-      "summary": "A group of states led by New Mexico, joined by Rhode Island, Kentucky and New Hampshire, filed suit in federal court on Wednesday seeking to stop development of the most powerful frontier AI models. The defendants reportedly include Anthropic, OpenAI, Google, Meta and SpaceX. It is the most aggressive state action yet against AI labs and comes as OpenAI lobbies Washington for a new federal AI agency.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Huang scandal widens with New York probe and Trump-Xi talk",
-      "summary": "Following reports that Nvidia CEO Jensen Huang disclosed more relationships with foreign nationals in closed testimony, the Wall Street Journal reports New York's attorney general is investigating Nvidia over the affairs and its dealings with Megaspeed. Trump said he raised the allegations with Xi Jinping, and China's readout of their talks says the US is open to exporting more chips. Nvidia shares still rose about 3% Wednesday, bouncing from a 52-week low.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Apple and Micron strike $8.5 billion US-made memory deal",
-      "summary": "Apple and Micron announced about $8.5 billion in commitments for memory chips made at Micron's Manassas, Virginia plant, to be used in Apple's 5G modems, with production expected around 2028. Micron shares jumped roughly 8% and helped lead a broad semiconductor rebound, with the Philadelphia chip index up about 6%. Micron reports earnings Thursday.",
-      "source": "Invezz",
-      "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
-    },
-    {
-      "tag": "Security",
-      "headline": "AI labs disrupt Russian scheme recruiting foreigners for the war",
-      "summary": "Anthropic, OpenAI and Meta said they blocked accounts tied to a deceptive operation that lured job seekers, including people from Africa and Latin America, with promises of noncombat work in Russia. Anthropic says records suggested recruits were destined for frontline service. It is a rare joint disclosure by rival AI companies about misuse of their tools.",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-    },
-    {
-      "tag": "Security",
-      "headline": "Allstate blames Thanksgiving outage on AI-driven cyberattack",
-      "summary": "In an SEC filing, Allstate said the tech outage that hit it over Thanksgiving now appears to have been caused by AI-driven cyberattacks, with suspicious activity dating to Nov. 18. The insurer took applications offline and is compensating agents for lost business. It is one of the most prominent corporate attacks yet attributed to AI tools.",
-      "source": "TechCrunch via AI Weekly",
-      "url": "https://aiweekly.co/alerts/allstate-sec-filing-confirms-nov-18-ai-driven-cyberattack-names-athene-metlife"
+      "headline": "Google pays $1 billion to settle FTC case over AI and kids",
+      "summary": "Google agreed to a $1 billion settlement with the Federal Trade Commission over claims it turned on AI features in Search and Gemini for children without proper parental notice or consent. As part of the deal, schools and parents will be able to switch off AI Overviews, AI Mode and Gemini for kids, reversing Google's earlier stance. It is one of the largest penalties yet tied to how AI products reach minors.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI warns AI can make exploits adapt while they run",
-      "summary": "OpenAI security researchers showed a cyber-focused GPT-6 model could adjust an attack in real time while an exploit was running against a vulnerable web server. The company says this could make hard-to-exploit bugs easier to weaponize and shrink the time defenders have to patch.",
-      "source": "The Register",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+      "headline": "Anthropic reportedly seeks $17 billion to buy Nvidia chips",
+      "summary": "Anthropic is in talks with lenders to raise roughly $17 billion in financing to purchase Nvidia hardware, according to Bloomberg, with Apollo, Blackstone and Goldman Sachs said to be arranging it. It would be the first such deal under the large compute partnership the two companies announced earlier this year, and a sign of how much debt is now funding the AI build-out.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Lutnick faces Senate grilling as Nvidia's China troubles mount",
+      "summary": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee today amid scrutiny over his alleged role in allowing Nvidia chips to be smuggled into China. Separately, records shared with CBS News by risk firm Strider show China's military pursued more than 300 Nvidia procurement projects since mid-2023, 64 of them seeking restricted chips. The pressure adds to the widening scandal around CEO Jensen Huang.",
+      "source": "Morningbeat / AI Weekly (CBS News)",
+      "url": "https://morningbeat.net/article/business/4788944/stock-market-today-dow-sp-500-nasdaq-rise-for-second-day-with-lutnick-hearing-micron-earnings-on-deck"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Micron earnings tonight are the next big test for the AI trade",
+      "summary": "Micron reports fiscal first-quarter results after Thursday's close, a day after its stock jumped about 8% on an $8.5 billion US memory supply deal with Apple. Memory demand from AI data centers has been a key driver for chip stocks, so investors will read the results and guidance as a gauge of whether AI spending is holding up.",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846"
+    },
+    {
+      "tag": "Security",
+      "headline": "Justice Department confirms breach amid wave of AI-powered hacking",
+      "summary": "The US Justice Department confirmed it was hit in a cyberattack that exploited a vulnerability dubbed NemesIIS, part of a broader wave of attacks using AI tools. It follows Allstate's disclosure this week that its Thanksgiving outage stemmed from AI-driven attacks, adding to concern that AI is speeding up offensive hacking.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Google unveils Gemini Titanium model for finding security flaws",
+      "summary": "Google launched Gemini Titanium, an AI model aimed at cybersecurity that it says has uncovered hundreds of previously unknown vulnerabilities, including many in Chrome. Access is limited to approved security partners, reflecting worries that the same capability could help attackers.",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-unveils-gemini-titanium-cybersecurity-threats-11009288/"
     },
     {
       "tag": "AI",
-      "headline": "Google makes Gemini's Mac computer use free, launches background agent",
-      "summary": "Google opened computer use in its Gemini Mac app to free-plan users and added Messages and Mail integrations, a day after OpenAI unveiled its Skydive Mac control tool. Google also rolled out a Gemini agent that runs tasks in the background and sends proactive morning updates, free at first in the US, Canada, Australia and South Korea. The race to have AI operate your computer is now squarely between the two.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      "headline": "OpenAI paper claims a proof of Beal's Conjecture",
+      "summary": "An OpenAI-authored manuscript claims to prove Beal's Conjecture, a decades-old number theory problem carrying a $1 million prize. An MIT mathematician reported that the accompanying formal proof files passed his checks, but broader peer review of the math is still ahead. If it holds up, it would be a landmark result for AI-assisted mathematics.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 16",
-    "summary": "Chipmakers led a broad rebound after two losing sessions, helped by Micron's Apple deal and hopes for more US chip exports to China, though yields rose and Bitcoin kept sliding.",
+    "asOf": "pre-market, Dec 17 (index levels are Dec 16 close)",
+    "summary": "Futures are extending Wednesday's chip-led rebound, with the Nasdaq leading ahead of Micron's results, while oil stays elevated on Hormuz shipping attacks.",
     "indexes": [
       {
         "name": "Dow",
@@ -80,92 +80,107 @@
         "change": "+1.48%"
       },
       {
+        "name": "Dow futures",
+        "value": "",
+        "change": "+0.3%"
+      },
+      {
+        "name": "S&P futures",
+        "value": "",
+        "change": "+0.9%"
+      },
+      {
+        "name": "Nasdaq-100 futures",
+        "value": "",
+        "change": "+1.4%"
+      },
+      {
         "name": "10-yr yield",
-        "value": "4.90%",
-        "change": "+0.06"
+        "value": "4.93%",
+        "change": ""
       },
       {
         "name": "WTI oil",
-        "value": "$78.87",
-        "change": "+3.7%"
+        "value": "$79.39",
+        "change": ""
       },
       {
         "name": "Bitcoin",
-        "value": "$43,786",
-        "change": "-3.1%"
+        "value": "",
+        "change": ""
       }
     ],
     "movers": [
       {
+        "symbol": "JBL",
+        "name": "Jabil",
+        "change": "+21%",
+        "note": "Strong fiscal Q1 results and bullish Goldman call (Wed close)"
+      },
+      {
+        "symbol": "SNDK",
+        "name": "Sandisk",
+        "change": "+12%",
+        "note": "Memory rally ahead of Micron earnings (Wed close)"
+      },
+      {
+        "symbol": "LEN",
+        "name": "Lennar",
+        "change": "-7%",
+        "note": "Sharp fiscal Q4 earnings miss (overnight)"
+      },
+      {
         "symbol": "MU",
         "name": "Micron",
-        "change": "+7.9%",
-        "note": "$8.5B US memory deal with Apple; earnings Thursday"
-      },
-      {
-        "symbol": "AMD",
-        "name": "AMD",
         "change": "+8%",
-        "note": "Hopes for more chip exports to China"
-      },
-      {
-        "symbol": "QCOM",
-        "name": "Qualcomm",
-        "change": "+6%",
-        "note": "Joined broad semiconductor rally"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "+3.4%",
-        "note": "Rebound from 52-week low despite Huang probe"
+        "note": "Apple memory deal; reports after close today (Wed close)"
       }
     ],
-    "source": "The Company Chronicle; Invezz; Yahoo Finance",
-    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+    "source": "Stocktwits; Morningbeat; FXStreet",
+    "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-edge-higher-overnight-after-tech-led-rebound-bb-len-jbl-schw-sndk-len-in-focus/cNdcTKdRacg"
   },
   "other": [
     {
-      "tag": "Business",
-      "headline": "November retail sales flat, in line with forecasts",
-      "summary": "US retail sales were unchanged in November after a revised 0.3% gain in October, matching economists' expectations. The soft reading comes a day after hotter-than-expected producer prices stoked bets that the Fed could raise rates.",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november"
+      "tag": "World",
+      "headline": "Iran widens strikes on Hormuz shipping",
+      "summary": "Iran is expanding attacks on vessels around the Strait of Hormuz to disrupt US-backed oil flows; a Hong Kong-flagged tanker caught fire with three crew missing. Brent crude is trading near $85 to $87 a barrel.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
     },
     {
       "tag": "World",
-      "headline": "Russia and Ukraine begin largest prisoner swap of the war",
-      "summary": "About 1,000 prisoners of war were exchanged in Belarus, with more expected for a total above 3,000, as US envoys Witkoff and Kushner arrived there. A day earlier, Russian missiles killed at least seven people in Kyiv. At the G20's close Trump said Zelenskyy doesn't want a deal; Zelenskyy said he would step aside if it ended the war.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-    },
-    {
-      "tag": "US",
-      "headline": "Supreme Court rules 7-2 against student in transgender athlete case",
-      "summary": "The Court ruled against a high school wrestler who sought to avoid competing against transgender girls, with Justices Thomas and Alito dissenting.",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/us-news/law/supreme-court-rules-against-teen-who-doesnt-want-to-compete-against-trans-athletes-1daae9b6"
-    },
-    {
-      "tag": "US",
-      "headline": "Border Patrol agent charged with murder in Minneapolis shooting",
-      "summary": "A Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis earlier this year, a rare prosecution of a federal immigration agent.",
-      "source": "Yahoo News",
-      "url": "https://www.yahoo.com/news/us/article/border-patrol-agent-charged-with-murder-in-alex-prettis-minneapolis-shooting-death-earlier-this-year-195345954.html"
-    },
-    {
-      "tag": "World",
-      "headline": "Saudi Arabia intercepts Houthi missile aimed at Riyadh",
-      "summary": "Saudi Arabia said it shot down a Houthi cruise missile targeting its capital, while the Houthis reported overnight airstrikes across Yemen that they blamed on the Saudis, raising fears of renewed open conflict.",
+      "headline": "Tanker sinks off Djibouti; Saudis intercept Houthi missiles",
+      "summary": "A tanker struck by an unidentified projectile in the Gulf of Aden sank near Bab el-Mandeb, with seven of 26 people aboard still missing. Saudi air defenses intercepted two Houthi ballistic missiles a day after a Houthi strike on a power plant in Jazan caused outages.",
       "source": "AP",
-      "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979"
+      "url": "https://www.clickondetroit.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/"
     },
     {
-      "tag": "Science",
-      "headline": "Taiwan fossil may be the oldest known saltwater crocodile",
-      "summary": "Researchers say a fossil found in Taiwan could be the world's oldest saltwater crocodile, pushing back the known history of the species.",
-      "source": "ABC News (Australia)",
-      "url": "https://dailydigest.com/story/fossil-found-in-taiwan-could-be-worlds-oldest-saltwater-crocodile-1103414/"
+      "tag": "World",
+      "headline": "Israeli fire kills four UN peacekeepers in southern Syria",
+      "summary": "Israeli artillery hit a UN position near Mount Hermon, killing four Nepalese peacekeepers and wounding 12. Israel's military called the strike inadvertent and opened an investigation.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    },
+    {
+      "tag": "Business",
+      "headline": "EU and India sign free trade agreement",
+      "summary": "The EU and India signed a trade pact in Brussels, ending nearly two decades of negotiations; the European Commission estimates EU exports to India could rise about 54% by 2037. The deal still needs European Parliament approval.",
+      "source": "AP",
+      "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+    },
+    {
+      "tag": "World",
+      "headline": "Macron pushes back on Trump's Ukraine remarks",
+      "summary": "Standing with Zelenskyy in Paris, Macron rejected Trump's suggestion that Ukraine's leader is unwilling to negotiate. The two also discussed Freyja, a 13-nation European air-defense system meant as a Patriot alternative, with a first test planned for early 2027.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+    },
+    {
+      "tag": "World",
+      "headline": "Race for next UN secretary-general deadlocked",
+      "summary": "A Security Council straw vote left both leading candidates, Rebeca Grynspan and Lana Nusseibeh, without the backing of all five permanent members. With Antonio Guterres leaving December 31, diplomats are preparing for a possible caretaker.",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
     }
   ]
 }

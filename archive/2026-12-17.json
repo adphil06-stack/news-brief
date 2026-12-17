@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "updated": "6:20 AM CT, Dec 17",
+  "glance": [
+    "Stock futures point higher (Nasdaq-100 about +1.4%) after Wednesday's chip-led rebound; Micron reports after today's close.",
+    "Google will pay $1 billion to settle FTC claims it switched on AI features for kids without parental consent.",
+    "Anthropic is reportedly lining up about $17 billion in debt to buy Nvidia chips, as Commerce Secretary Lutnick faces senators over chip smuggling to China.",
+    "Iran is widening attacks on Hormuz shipping; a tanker sank off Djibouti and Saudi Arabia intercepted two more Houthi missiles.",
+    "The EU and India signed a long-awaited free trade deal in Brussels."
+  ],
+  "tech": [
+    {
+      "tag": "Policy",
+      "headline": "Google pays $1 billion to settle FTC case over AI and kids",
+      "summary": "Google agreed to a $1 billion settlement with the Federal Trade Commission over claims it turned on AI features in Search and Gemini for children without proper parental notice or consent. As part of the deal, schools and parents will be able to switch off AI Overviews, AI Mode and Gemini for kids, reversing Google's earlier stance. It is one of the largest penalties yet tied to how AI products reach minors.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic reportedly seeks $17 billion to buy Nvidia chips",
+      "summary": "Anthropic is in talks with lenders to raise roughly $17 billion in financing to purchase Nvidia hardware, according to Bloomberg, with Apollo, Blackstone and Goldman Sachs said to be arranging it. It would be the first such deal under the large compute partnership the two companies announced earlier this year, and a sign of how much debt is now funding the AI build-out.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Lutnick faces Senate grilling as Nvidia's China troubles mount",
+      "summary": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee today amid scrutiny over his alleged role in allowing Nvidia chips to be smuggled into China. Separately, records shared with CBS News by risk firm Strider show China's military pursued more than 300 Nvidia procurement projects since mid-2023, 64 of them seeking restricted chips. The pressure adds to the widening scandal around CEO Jensen Huang.",
+      "source": "Morningbeat / AI Weekly (CBS News)",
+      "url": "https://morningbeat.net/article/business/4788944/stock-market-today-dow-sp-500-nasdaq-rise-for-second-day-with-lutnick-hearing-micron-earnings-on-deck"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Micron earnings tonight are the next big test for the AI trade",
+      "summary": "Micron reports fiscal first-quarter results after Thursday's close, a day after its stock jumped about 8% on an $8.5 billion US memory supply deal with Apple. Memory demand from AI data centers has been a key driver for chip stocks, so investors will read the results and guidance as a gauge of whether AI spending is holding up.",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846"
+    },
+    {
+      "tag": "Security",
+      "headline": "Justice Department confirms breach amid wave of AI-powered hacking",
+      "summary": "The US Justice Department confirmed it was hit in a cyberattack that exploited a vulnerability dubbed NemesIIS, part of a broader wave of attacks using AI tools. It follows Allstate's disclosure this week that its Thanksgiving outage stemmed from AI-driven attacks, adding to concern that AI is speeding up offensive hacking.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Google unveils Gemini Titanium model for finding security flaws",
+      "summary": "Google launched Gemini Titanium, an AI model aimed at cybersecurity that it says has uncovered hundreds of previously unknown vulnerabilities, including many in Chrome. Access is limited to approved security partners, reflecting worries that the same capability could help attackers.",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-unveils-gemini-titanium-cybersecurity-threats-11009288/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI paper claims a proof of Beal's Conjecture",
+      "summary": "An OpenAI-authored manuscript claims to prove Beal's Conjecture, a decades-old number theory problem carrying a $1 million prize. An MIT mathematician reported that the accompanying formal proof files passed his checks, but broader peer review of the math is still ahead. If it holds up, it would be a landmark result for AI-assisted mathematics.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 17 (index levels are Dec 16 close)",
+    "summary": "Futures are extending Wednesday's chip-led rebound, with the Nasdaq leading ahead of Micron's results, while oil stays elevated on Hormuz shipping attacks.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "47,916",
+        "change": "+0.43%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "6,974",
+        "change": "+1.17%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,449",
+        "change": "+1.48%"
+      },
+      {
+        "name": "Dow futures",
+        "value": "",
+        "change": "+0.3%"
+      },
+      {
+        "name": "S&P futures",
+        "value": "",
+        "change": "+0.9%"
+      },
+      {
+        "name": "Nasdaq-100 futures",
+        "value": "",
+        "change": "+1.4%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.93%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$79.39",
+        "change": ""
+      },
+      {
+        "name": "Bitcoin",
+        "value": "",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "JBL",
+        "name": "Jabil",
+        "change": "+21%",
+        "note": "Strong fiscal Q1 results and bullish Goldman call (Wed close)"
+      },
+      {
+        "symbol": "SNDK",
+        "name": "Sandisk",
+        "change": "+12%",
+        "note": "Memory rally ahead of Micron earnings (Wed close)"
+      },
+      {
+        "symbol": "LEN",
+        "name": "Lennar",
+        "change": "-7%",
+        "note": "Sharp fiscal Q4 earnings miss (overnight)"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "+8%",
+        "note": "Apple memory deal; reports after close today (Wed close)"
+      }
+    ],
+    "source": "Stocktwits; Morningbeat; FXStreet",
+    "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-edge-higher-overnight-after-tech-led-rebound-bb-len-jbl-schw-sndk-len-in-focus/cNdcTKdRacg"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Iran widens strikes on Hormuz shipping",
+      "summary": "Iran is expanding attacks on vessels around the Strait of Hormuz to disrupt US-backed oil flows; a Hong Kong-flagged tanker caught fire with three crew missing. Brent crude is trading near $85 to $87 a barrel.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+    },
+    {
+      "tag": "World",
+      "headline": "Tanker sinks off Djibouti; Saudis intercept Houthi missiles",
+      "summary": "A tanker struck by an unidentified projectile in the Gulf of Aden sank near Bab el-Mandeb, with seven of 26 people aboard still missing. Saudi air defenses intercepted two Houthi ballistic missiles a day after a Houthi strike on a power plant in Jazan caused outages.",
+      "source": "AP",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/"
+    },
+    {
+      "tag": "World",
+      "headline": "Israeli fire kills four UN peacekeepers in southern Syria",
+      "summary": "Israeli artillery hit a UN position near Mount Hermon, killing four Nepalese peacekeepers and wounding 12. Israel's military called the strike inadvertent and opened an investigation.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    },
+    {
+      "tag": "Business",
+      "headline": "EU and India sign free trade agreement",
+      "summary": "The EU and India signed a trade pact in Brussels, ending nearly two decades of negotiations; the European Commission estimates EU exports to India could rise about 54% by 2037. The deal still needs European Parliament approval.",
+      "source": "AP",
+      "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+    },
+    {
+      "tag": "World",
+      "headline": "Macron pushes back on Trump's Ukraine remarks",
+      "summary": "Standing with Zelenskyy in Paris, Macron rejected Trump's suggestion that Ukraine's leader is unwilling to negotiate. The two also discussed Freyja, a 13-nation European air-defense system meant as a Patriot alternative, with a first test planned for early 2027.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+    },
+    {
+      "tag": "World",
+      "headline": "Race for next UN secretary-general deadlocked",
+      "summary": "A Security Council straw vote left both leading candidates, Rebeca Grynspan and Lana Nusseibeh, without the backing of all five permanent members. With Antonio Guterres leaving December 31, diplomats are preparing for a possible caretaker.",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
+    }
+  ]
+}
