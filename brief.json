@@ -1,83 +1,83 @@
 {
   "date": "2026-12-17",
   "dateLabel": "Thursday, December 17, 2026",
-  "updated": "11:16 AM CT, Dec 17",
+  "updated": "4:16 PM CT, Dec 17",
   "glance": [
-    "Stocks are surging: the Nasdaq is up nearly 3% and the S&P 500 about 2% as chip stocks rally ahead of Micron's results tonight.",
-    "Commerce Secretary Lutnick denied obstructing anti-smuggling efforts at a tense Senate hearing on Nvidia chips reaching China, and said new indictments are coming soon.",
-    "Jobless claims fell to 181,000, matching the lowest level since 1969, while the ECB raised rates a quarter point.",
-    "Big late-year funding: Databricks raised $4B at a $236B valuation and Ramp $3B at $78B; Anthropic is reportedly lining up $17B in debt for Nvidia chips.",
-    "Iran is widening attacks on Hormuz shipping, keeping oil near $80."
+    "Stocks closed sharply higher: Nasdaq +4.1%, S&P 500 +3.2% and Dow +1,057 points as chip stocks staged a big rebound.",
+    "Micron posted record revenue of $63.6 billion and guided higher, but shares slipped about 5% after hours.",
+    "Nvidia jumped nearly 12% after Commerce Secretary Lutnick's Senate testimony on chip smuggling to China.",
+    "The House voted 415-5 to override Trump's veto of a bill releasing more Epstein files; the Senate is also moving to override.",
+    "Jobless claims fell to 181,000, matching a 57-year low, while Iran's Hormuz attacks kept oil near $81."
   ],
   "tech": [
     {
-      "tag": "Policy",
-      "headline": "Lutnick defends Commerce at Senate hearing on Nvidia chip leaks",
-      "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee that reports he obstructed efforts to stop Nvidia chips from being smuggled to China are false, and said his department controlled a disputed export rule even though Nvidia's lawyer shared a draft with Chinese parties. Sen. Elizabeth Warren pressed him on that draft and on his family firm's financing of data-center deals. Lutnick said Chinese businesswoman Alice Huang, tied to the Megaspeed diversion case, will be indicted soon.",
-      "source": "PBS NewsHour / AP",
-      "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+      "tag": "Chips",
+      "headline": "Micron posts record $63.6 billion quarter, stock dips after hours",
+      "summary": "Micron's fiscal first-quarter revenue soared 366% from a year ago to $63.6 billion, beating forecasts near $62.2 billion, and adjusted earnings of $39.93 a share also topped estimates. It guided next quarter to about $68 billion with gross margins near 87%. Shares, which closed up more than 7% on the day, fell roughly 4-5% after hours as investors had priced in a lot. The results confirm AI memory demand remains extremely strong.",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
     },
     {
       "tag": "Chips",
-      "headline": "Chip stocks rip higher; Micron reports after the bell",
-      "summary": "Nvidia jumped about 8% and Arm about 10% in early trading as the semiconductor rebound that began Wednesday accelerated. Micron, up again after announcing an $8.5 billion deal to make memory chips for Apple in the US, reports quarterly results after today's close, with analysts eyeing revenue near $62 billion. The results are a key test of whether AI hardware demand is holding up.",
+      "headline": "Nvidia soars 12% as chip stocks rebound after Lutnick hearing",
+      "summary": "Nvidia closed up about 11.8%, with AMD up 11.6% and Broadcom nearly 8%, in a second straight day of recovery for chipmakers after a steep selloff. The rally followed Commerce Secretary Howard Lutnick's Senate Banking Committee testimony on Nvidia chips smuggled to China, which investors saw as not escalating the scandal. Lutnick denied obstructing enforcement and said new indictments in the Megaspeed diversion case are coming.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
-      "tag": "Startups",
-      "headline": "Databricks raises $4 billion at a $236 billion valuation",
-      "summary": "Databricks closed a $4 billion round led by TPG, lifting its valuation from $190 billion in August. The data and AI company says its revenue run rate has passed $8 billion, growing more than 70% a year. It remains one of the most likely large tech IPO candidates for 2027.",
-      "source": "Databricks",
-      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Ramp, Cyera and Physical Intelligence land mega-rounds",
-      "summary": "Corporate card and finance startup Ramp raised $3 billion at a $78 billion valuation led by Coatue. Data security firm Cyera raised $1 billion at $20 billion, and robotics AI startup Physical Intelligence reportedly raised more than $1.5 billion at $20.6 billion. The deals cap a record year for late-stage AI-linked funding.",
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/17/startup-funding-news-today-december-17-2026-databricks-ramp-cyera-coinflow-launchpoint-teamworks-more/"
-    },
-    {
       "tag": "AI",
       "headline": "Anthropic reportedly seeks $17 billion to buy Nvidia chips",
-      "summary": "Anthropic is in talks with lenders to raise about $17 billion to purchase Nvidia hardware, according to Bloomberg, with Apollo, Blackstone and Goldman Sachs said to be arranging it. It would be the first deal under the companies' large compute partnership announced earlier this year, and shows how much debt is now funding the AI build-out.",
+      "summary": "Anthropic is in talks with lenders including Apollo, Blackstone and Goldman Sachs to raise about $17 billion for Nvidia hardware, according to Bloomberg. It would be the first deal under the companies' compute partnership and helped lift Nvidia shares. It shows how heavily debt is now funding the AI build-out.",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
     },
     {
       "tag": "Policy",
+      "headline": "Amazon and Microsoft cleared to join White House AI accord",
+      "summary": "President Trump said Amazon and Microsoft will be allowed to sign the White House Accord on Super Intelligence, a non-binding set of voluntary AI safety commitments. Separately, states led by New Mexico asked a federal court to force major AI developers, including OpenAI, Anthropic and Google, to build their products more safely.",
+      "source": "Fox Business via Around Prague",
+      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-17-2026-house-overrides-epstein-veto-415-5-supreme"
+    },
+    {
+      "tag": "Policy",
       "headline": "Google pays $1 billion to settle FTC case over AI and kids",
-      "summary": "Google agreed to a record $1 billion settlement with the FTC over claims it turned on AI features in Search and Gemini for children without proper parental notice. Schools and parents will be able to switch off AI Overviews, AI Mode and Gemini for kids. Separately, several states led by New Mexico asked a federal court to force major AI developers to build their products more safely.",
+      "summary": "Google agreed to a record $1 billion FTC settlement over claims it switched on AI features in Search and Gemini for children without proper parental notice. Schools and parents will be able to turn off AI Overviews, AI Mode and Gemini for kids.",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
     },
     {
+      "tag": "Startups",
+      "headline": "Databricks, Ramp lead a wave of year-end mega-rounds",
+      "summary": "Databricks raised $4 billion at a $236 billion valuation, saying its revenue run rate has passed $8 billion. Ramp raised $3 billion at $78 billion, Cyera $1 billion at $20 billion, and robotics AI firm Physical Intelligence reportedly more than $1.5 billion. The deals cap a record year for late-stage AI-linked funding.",
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/17/startup-funding-news-today-december-17-2026-databricks-ramp-cyera-coinflow-launchpoint-teamworks-more/"
+    },
+    {
       "tag": "Security",
       "headline": "Google's Gemini Titanium hunts software flaws",
-      "summary": "Google unveiled Gemini Titanium, an AI model built to find and fix security vulnerabilities, available only to approved cybersecurity partners. Early testing reportedly turned up hundreds of previously unknown weaknesses. It arrives as the Justice Department confirmed a breach amid a wave of AI-assisted hacking.",
-      "source": "Indian Express",
-      "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-unveils-gemini-titanium-cybersecurity-threats-11009288/"
+      "summary": "Google unveiled Gemini Titanium, an AI model built to find and fix security vulnerabilities, offered only to approved cybersecurity partners and powering an agent in its Wiz unit. Separately, the State Department reportedly took some computer systems offline during a security probe.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     }
   ],
   "markets": {
-    "asOf": "9:32 AM CT, Dec 17 (intraday)",
-    "summary": "Stocks are rallying broadly, led by chipmakers, as a sharp drop in jobless claims and the Nvidia rebound outweigh weak housing data and rising yields ahead of Micron's earnings.",
+    "asOf": "market close, Dec 17",
+    "summary": "Stocks posted their best day in months as chipmakers surged for a second session after Lutnick's testimony and strong jobless data, even as yields and oil rose.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "48,569",
-        "change": "+1.4%"
+        "value": "48,974",
+        "change": "+2.2%"
       },
       {
         "name": "S&P 500",
-        "value": "7,123",
-        "change": "+2.1%"
+        "value": "7,197",
+        "change": "+3.2%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,105",
-        "change": "+2.8%"
+        "value": "24,420",
+        "change": "+4.1%"
       },
       {
         "name": "10-yr yield",
@@ -86,44 +86,44 @@
       },
       {
         "name": "WTI oil",
-        "value": "$80.27",
-        "change": "+3.0%"
+        "value": "$80.64",
+        "change": "+2.9%"
       },
       {
         "name": "Bitcoin",
-        "value": "$45,251",
-        "change": "+5.7%"
+        "value": "$45,970",
+        "change": "+4.7%"
       }
     ],
     "movers": [
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "+7.8%",
-        "note": "Chip rebound as Lutnick testifies on China exports"
+        "change": "+11.8%",
+        "note": "Chip rebound; Anthropic's reported $17B hardware purchase"
       },
       {
-        "symbol": "ARM",
-        "name": "Arm Holdings",
-        "change": "+10%",
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "+11.6%",
         "note": "Broad semiconductor rally"
-      },
-      {
-        "symbol": "MRNA",
-        "name": "Moderna",
-        "change": "+11%",
-        "note": "Early bladder cancer data for shot with Merck's Keytruda"
       },
       {
         "symbol": "MU",
         "name": "Micron",
-        "change": "+3.3%",
-        "note": "Apple memory deal; earnings after the close"
+        "change": "+7.2%",
+        "note": "Apple deal; slipped about 5% after hours on earnings"
+      },
+      {
+        "symbol": "HOOD",
+        "name": "Robinhood",
+        "change": "+12.1%",
+        "note": "Applied for a national trust bank charter"
       },
       {
         "symbol": "LEN",
         "name": "Lennar",
-        "change": "-6%",
+        "change": "-5.5%",
         "note": "Earnings miss and weak housing starts"
       }
     ],
@@ -132,23 +132,37 @@
   },
   "other": [
     {
+      "tag": "US",
+      "headline": "House overrides Trump veto on Epstein files bill",
+      "summary": "The House voted 415-5 to override President Trump's veto of a bill requiring the Justice Department to release more records on Jeffrey Epstein, with reports that the Senate followed with a lopsided override vote.",
+      "source": "Around Prague (news roundup)",
+      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-17-2026-house-overrides-epstein-veto-415-5-supreme"
+    },
+    {
+      "tag": "US",
+      "headline": "Supreme Court to hear Trump appeal in E. Jean Carroll case",
+      "summary": "The Supreme Court agreed to review Trump's appeal of the $83.3 million defamation verdict won by writer E. Jean Carroll.",
+      "source": "NPR via Around Prague",
+      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-17-2026-house-overrides-epstein-veto-415-5-supreme"
+    },
+    {
       "tag": "Business",
       "headline": "Jobless claims hit 57-year low; ECB raises rates",
-      "summary": "Initial unemployment claims fell to 181,000 last week, matching the lowest level since 1969, though November housing starts dropped nearly 10%. In Europe, the ECB lifted its deposit rate a quarter point to 2.75% and raised its inflation outlook, a little over a week after the Fed also hiked.",
+      "summary": "Initial unemployment claims fell to 181,000, matching the lowest since 1969, though November housing starts dropped nearly 10%. The ECB raised its deposit rate a quarter point to 2.75%, following the Fed's hike earlier this month.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
       "tag": "World",
       "headline": "Iran widens strikes on Hormuz shipping",
-      "summary": "Iran said it has entered a new phase of managing the Strait of Hormuz and hit more tankers, while a tanker sank off Djibouti and Saudi Arabia intercepted two Houthi missiles. The attacks are keeping oil prices elevated.",
+      "summary": "Iran said it has entered a new phase of managing the Strait of Hormuz and hit more tankers, while Saudi Arabia intercepted Houthi missiles. The attacks pushed oil up about 3% today.",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
     },
     {
       "tag": "Health",
       "headline": "Moderna surges on early cancer shot data",
-      "summary": "Moderna shares jumped as much as 40% before the open on early results for its personalized mRNA cancer treatment combined with Merck's Keytruda in bladder cancer. Full data, including survival figures, are still to come.",
+      "summary": "Moderna shares soared on early results for its personalized mRNA cancer treatment combined with Merck's Keytruda in bladder cancer. Fuller data, including survival, are still to come.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
@@ -158,20 +172,6 @@
       "summary": "The European Union and India signed a long-negotiated free trade deal in Brussels, cutting tariffs across a market of nearly 2 billion people.",
       "source": "AP",
       "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
-    },
-    {
-      "tag": "World",
-      "headline": "Israeli fire kills four UN peacekeepers in southern Syria",
-      "summary": "Israel's military said it inadvertently fired on a UN facility in southern Syria, killing four peacekeepers, and drew condemnation from the UN.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-    },
-    {
-      "tag": "World",
-      "headline": "Macron pushes back on Trump's Ukraine remarks",
-      "summary": "French President Emmanuel Macron rebuked President Trump over comments on Ukraine as Volodymyr Zelenskyy visited Paris seeking more missile-defense help.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
     }
   ]
 }
