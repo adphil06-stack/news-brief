@@ -1,177 +1,164 @@
 {
-  "date": "2026-12-18",
-  "dateLabel": "Friday, December 18, 2026",
-  "updated": "6:21 AM CT, Dec 18",
-  "glance": [
-    "Stock futures were wavering early Friday after Thursday's huge chip-led rally (Nasdaq +4.1%, S&P 500 +3.2%).",
-    "Micron shares fell after hours despite a record $63.6 billion quarter and a $36 billion buyback plan.",
-    "OpenAI's $20 billion fundraise has reportedly stalled, with its target valuation trimmed to $1.25 trillion.",
-    "A leaked State Department cable says at least $1.2 billion in Nvidia chips reached China while Commerce held off on flagged firms.",
-    "The House voted 415-5 to override Trump's veto of the Epstein files bill; the Senate is moving to follow."
-  ],
-  "tech": [
-    {
-      "tag": "AI",
-      "headline": "OpenAI's $20 billion raise stalls at a lower valuation",
-      "summary": "OpenAI has reportedly closed only $11 billion of a $20 billion round it opened in early November, and has cut its target valuation from at least $1.4 trillion to $1.25 trillion. Investors reportedly pointed to softer fourth-quarter revenue, heavy cash burn, and the option of buying publicly traded Anthropic shares instead. It is a rare sign of investor pushback on the AI leader's pricing.",
-      "source": "Fortune via AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Micron posts record quarter, but shares slip",
-      "summary": "Micron reported record revenue of $63.6 billion, guided higher for next quarter, and announced a $36 billion buyback, saying AI memory demand remains intense. Shares still fell roughly 5% after hours as investors focused on margins holding flat rather than expanding, following a 7% run-up on Thursday.",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/3724376/micron-q1-results-surge-plans-36-bln-buyback-sees-strong-q2-but-stable-margin-shares-drop.aspx"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Cable says $1.2 billion in Nvidia chips slipped into China",
-      "summary": "CBS reports a classified June State Department cable warned Commerce that at least $1.2 billion in advanced Nvidia chips reached China through Taiwan-based networks over 18 months. State referred 12 suspected smugglers for blacklisting, and Commerce reportedly acted on none. The report landed the same day Commerce Secretary Lutnick faced senators over chip exports.",
-      "source": "CBS News via AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Former lab staff say AI safety was loosened before launches",
-      "summary": "Sworn statements from ex-researchers at OpenAI and Anthropic, filed in the four-state lawsuit seeking to freeze the most advanced AI models, allege safety requirements were relaxed shortly before product launches. Kentucky is one of the four states, alongside Rhode Island, New Mexico and New Hampshire; the companies reject the claims.",
-      "source": "TechCrunch via AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
-    },
-    {
-      "tag": "Security",
-      "headline": "AI-assisted hacking wave hits DOJ and Allstate",
-      "summary": "Forbes reports the Justice Department was among roughly 80 agencies hit by an AI-assisted campaign exploiting Microsoft flaws patched Dec. 8, with data on federal law-enforcement staff stolen. Separately, Allstate told the SEC its Thanksgiving outage stemmed from near-continuous AI-driven attacks, and it is compensating affected agents.",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    },
-    {
-      "tag": "Software",
-      "headline": "Google tightens rules for AI agents in Gmail and Drive",
-      "summary": "Starting Feb. 1, third-party AI tools that touch Gmail, Drive or other Workspace data must go through Google's MCP servers or Workspace command-line tool instead of the regular APIs, and can't keep account-derived memory beyond 30 days. Google also launched Gemini Live Duplex 1, a voice model that can listen and talk at the same time.",
-      "source": "Android Authority via AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Replit buys Cline; Samsung ups Texas chip bet to $133 billion",
-      "summary": "Coding platform Replit agreed to acquire AI coding-agent maker Cline in an all-stock deal valued near $110 million. Samsung raised its planned investment in Taylor, Texas, to $133 billion with three new 2-nanometer fabs, a major boost for US chipmaking.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
-    }
-  ],
-  "markets": {
-    "asOf": "market close, Dec 17 (futures mixed early Dec 18)",
-    "summary": "Stocks posted their best day in months Thursday as chipmakers surged after Lutnick's testimony and strong jobless data; futures were wavering before Friday's open, with Micron lower.",
-    "indexes": [
-      {
-        "name": "Dow",
-        "value": "48,974",
-        "change": "+2.2%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "7,197",
-        "change": "+3.2%"
-      },
-      {
-        "name": "Nasdaq",
-        "value": "24,420",
-        "change": "+4.1%"
-      },
-      {
-        "name": "10-yr yield",
-        "value": "4.97%",
-        "change": "+0.08"
-      },
-      {
-        "name": "WTI oil",
-        "value": "$80.64",
-        "change": "+2.9%"
-      },
-      {
-        "name": "Bitcoin",
-        "value": "",
-        "change": ""
-      }
+    "date": "2026-12-18",
+    "dateLabel": "Friday, December 18, 2026",
+    "updated": "11:15 AM CT, Dec 18",
+    "glance": [
+        "The Senate voted 98-1 to join the House in overriding Trump's veto, making the second Epstein files bill law.",
+        "Stocks rose mid-morning (Dow +1.1%, S&P 500 +0.9%) even as Micron sank about 10% on a softer-than-hoped forecast.",
+        "Microsoft and Amazon joined the White House's voluntary AI safety pact alongside Google, OpenAI and Anthropic.",
+        "The EU hit TikTok with a record 1.91 billion euro fine under the Digital Services Act over addictive design.",
+        "Iran's foreign minister said there are no serious talks with Washington and Hormuz stays closed until its conditions are met."
     ],
-    "movers": [
-      {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "-5%",
-        "note": "After-hours drop despite record results and buyback"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "+11.8%",
-        "note": "Thursday: chip rebound after Lutnick hearing"
-      },
-      {
-        "symbol": "AMD",
-        "name": "AMD",
-        "change": "+11.6%",
-        "note": "Thursday: broad semiconductor rally"
-      },
-      {
-        "symbol": "HOOD",
-        "name": "Robinhood",
-        "change": "+12.1%",
-        "note": "Thursday: applied for national trust bank charter"
-      },
-      {
-        "symbol": "LEN",
-        "name": "Lennar",
-        "change": "-5.5%",
-        "note": "Thursday: earnings miss and weak housing starts"
-      }
+    "tech": [
+        {
+            "tag": "Chips",
+            "headline": "Micron sinks about 10% despite a record quarter",
+            "summary": "Micron shares fell roughly 10% in Friday trading after the memory maker guided to about $68 billion in fiscal second-quarter revenue, below some analysts' hopes of more than $70 billion. The selloff came despite record results, revenue up roughly 360% year over year, and a $36 billion buyback, and it dragged on Sandisk and other AI-linked chip stocks after Thursday's huge rally.",
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+        },
+        {
+            "tag": "Policy",
+            "headline": "Microsoft and Amazon sign on to Trump's voluntary AI safety pact",
+            "summary": "Microsoft and Amazon joined the non-binding AI safety agreement first signed in September by six companies including Google, OpenAI and Anthropic. Original signers must publish internal-control plans by Dec. 31 and hold independent board committee reviews by Jan. 31. The pact brings nearly every major US AI developer under one framework, though it carries no legal force.",
+            "source": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        },
+        {
+            "tag": "Policy",
+            "headline": "EU fines TikTok a record 1.91 billion euros over addictive design",
+            "summary": "The European Commission imposed the largest Digital Services Act penalty yet, roughly $2 billion, citing infinite scroll, autoplay and personalized feeds as harmful design. TikTok, which has about 189 million EU users, has until May 2027 to submit a compliance plan and says it will appeal.",
+            "source": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+        },
+        {
+            "tag": "Chips",
+            "headline": "Chip export fight: Trump signals more sales to China as smuggling report lands",
+            "summary": "Beijing's readout of Trump's G20 meeting with Xi said the US is willing to export more computing chips to China, without specifics. That came alongside a CBS report on a State Department cable saying at least $1.2 billion in Nvidia chips reached China via smuggling networks, and a now-public rift between Commerce Secretary Lutnick and Treasury Secretary Bessent over export controls.",
+            "source": "Associated Press via Millennium Post",
+            "url": "https://www.millenniumpost.in/world/trump-tells-xi-us-is-willing-to-export-more-chips-to-china-687209"
+        },
+        {
+            "tag": "AI",
+            "headline": "OpenAI's $20 billion raise stalls; Anthropic adds voice dictation",
+            "summary": "OpenAI has reportedly closed only $11 billion of a planned $20 billion round and trimmed its target valuation to $1.25 trillion amid investor concern over cash burn; it is also hiring for retail investor relations ahead of a possible 2027 IPO. Rival Anthropic launched Quick Write, a beta that lets Claude users dictate text into nearly any app, and expanded voice mode to 50 languages.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+        },
+        {
+            "tag": "Security",
+            "headline": "DOJ confirms breach tied to AI-powered hacking wave",
+            "summary": "Attackers broke into a legacy Justice Department system used to send emergency alerts to federal staff, copying files believed to include employee phone numbers and messages. Researchers tied the intrusion to an AI attack framework called ARTEX. Separately, CISA ordered agencies to patch a maximum-severity SAP NetWeaver login bypass that is being actively exploited.",
+            "source": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+        },
+        {
+            "tag": "Startups",
+            "headline": "Ramp raises $3 billion at $78 billion; Apple strikes US memory deal",
+            "summary": "Corporate card and finance startup Ramp raised $3 billion led by Coatue, nearly doubling its valuation in six months. Apple committed about $8.5 billion to buy US-made memory from Micron's Virginia plant for its in-house modems starting in 2028, while Samsung lifted its planned Texas chip investment to as much as $133 billion.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        }
     ],
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-  },
-  "other": [
-    {
-      "tag": "US",
-      "headline": "House overrides Trump veto on Epstein files bill",
-      "summary": "The House voted 415-5 to override President Trump's veto of a bill requiring release of more Epstein-related files. The Senate is moving toward its own override vote, which would make the bill law.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    "markets": {
+        "asOf": "9:45 AM CT, Dec 18 (intraday)",
+        "summary": "Stocks extended Thursday's rally in morning trading led by the Dow, shrugging off a steep Micron drop on quadruple-witching day, while bitcoin slipped below $45,000.",
+        "indexes": [
+            {
+                "name": "Dow",
+                "value": "49,505",
+                "change": "+1.1%"
+            },
+            {
+                "name": "S&P 500",
+                "value": "7,259",
+                "change": "+0.9%"
+            },
+            {
+                "name": "Nasdaq",
+                "value": "24,612",
+                "change": "+0.8%"
+            },
+            {
+                "name": "10-yr yield",
+                "value": "4.99%",
+                "change": "+0.01"
+            },
+            {
+                "name": "WTI oil",
+                "value": "$81.43",
+                "change": "+0.6%"
+            },
+            {
+                "name": "Bitcoin",
+                "value": "$44,892",
+                "change": "-1.3%"
+            }
+        ],
+        "movers": [
+            {
+                "symbol": "MU",
+                "name": "Micron",
+                "change": "-10.2%",
+                "note": "Q2 revenue guide fell short of lofty AI-memory hopes"
+            },
+            {
+                "symbol": "SNDK",
+                "name": "Sandisk",
+                "change": "-6%",
+                "note": "Premarket: memory peers hit by Micron forecast"
+            },
+            {
+                "symbol": "NKE",
+                "name": "Nike",
+                "change": "-3.4%",
+                "note": "Early trade: revenue down 11%, China sales down 29%"
+            },
+            {
+                "symbol": "MSTR",
+                "name": "Strategy",
+                "change": "-4%",
+                "note": "Early trade: bitcoin back below $45,000"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     },
-    {
-      "tag": "US",
-      "headline": "Supreme Court to hear Trump appeal in E. Jean Carroll case",
-      "summary": "The justices agreed to take up Trump's appeal of the verdict in writer E. Jean Carroll's lawsuit, setting up a ruling likely next year.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
-      "tag": "Business",
-      "headline": "Jobless claims match 57-year low as ECB raises rates",
-      "summary": "US initial jobless claims fell to 181,000, tying a 57-year low and pointing to a still-tight labor market. In Europe, the ECB raised interest rates, weighing on the dollar.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
-      "tag": "World",
-      "headline": "Hormuz tensions escalate after tanker hits mine",
-      "summary": "Iran said a tanker caught fire after striking a mine east of the Strait of Hormuz, and an Iranian commander said plans exist to break the US naval blockade. The attacks pushed oil up nearly 3% Thursday.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
-    },
-    {
-      "tag": "World",
-      "headline": "Record 341 journalists jailed worldwide, CPJ says",
-      "summary": "The Committee to Protect Journalists' annual census counted at least 341 reporters behind bars, a record, with China the top jailer, followed by Israel, Russia, Azerbaijan and Egypt.",
-      "source": "Committee to Protect Journalists",
-      "url": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/"
-    },
-    {
-      "tag": "Health",
-      "headline": "Gaza dialysis supplies could run out within weeks",
-      "summary": "Gaza's health ministry said hospitals have about two weeks of citric acid needed to run dialysis machines, putting 683 kidney patients at risk.",
-      "source": "Drop Site News",
-      "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
-    }
-  ]
+    "other": [
+        {
+            "tag": "US",
+            "headline": "Epstein files bill becomes law as Senate overrides veto 98-1",
+            "summary": "The Senate joined the House, which voted 415-5, in overriding President Trump's veto of the second Epstein Files Transparency Act, which allows states and victims to sue for release of the files. It is a rare bipartisan rebuke of the president by a Republican-led Congress.",
+            "source": "The Hill",
+            "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/"
+        },
+        {
+            "tag": "World",
+            "headline": "Iran rules out serious talks with US; Hormuz stays shut",
+            "summary": "Foreign Minister Abbas Araghchi said Iran is only exchanging messages with Washington through intermediaries and that the Strait of Hormuz remains closed until the US lifts sanctions and its naval blockade. Tensions rose this week after a tanker struck a mine east of the strait.",
+            "source": "Asharq Al-Awsat",
+            "url": "https://english.aawsat.com/world/5354176-araghchi-no-serious-talks-washington-no-rush-resume-them"
+        },
+        {
+            "tag": "World",
+            "headline": "EU opens final negotiating clusters with Ukraine",
+            "summary": "The EU opened accession talks with Ukraine on its last two policy clusters, covering agriculture and environment, so Kyiv is now negotiating in all six areas. The enlargement commissioner said rule-of-law progress is key to closing chapters in 2027.",
+            "source": "Asharq Al-Awsat",
+            "url": "https://english.aawsat.com/world/5354256-rule-law-key-advancing-ukraines-eu-membership-talks-commissioner-says"
+        },
+        {
+            "tag": "World",
+            "headline": "Nepal protests after Israeli strike kills four UN peacekeepers",
+            "summary": "An Israeli artillery strike in southern Syria killed four Nepali UN peacekeepers and wounded 11, prompting protests in Kathmandu. Israel has ordered an investigation, and Nepal's foreign minister is visiting Syria and Israel through Dec. 23.",
+            "source": "Asharq Al-Awsat",
+            "url": "https://english.aawsat.com/world/5354148-nepal-minister-visit-syria-israel-amid-protests-over-peacekeeper-deaths"
+        },
+        {
+            "tag": "Business",
+            "headline": "Block fined nearly $1 billion; BOJ raises rates",
+            "summary": "Cash App operator Block was fined close to $1 billion over money-laundering compliance failures. The Bank of Japan raised interest rates, following the ECB's hike a day earlier, as the dollar hovered near a 21-month high.",
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+        }
+    ]
 }
