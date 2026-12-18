@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-17",
-  "dateLabel": "Thursday, December 17, 2026",
-  "updated": "4:16 PM CT, Dec 17",
+  "date": "2026-12-18",
+  "dateLabel": "Friday, December 18, 2026",
+  "updated": "6:21 AM CT, Dec 18",
   "glance": [
-    "Stocks closed sharply higher: Nasdaq +4.1%, S&P 500 +3.2% and Dow +1,057 points as chip stocks staged a big rebound.",
-    "Micron posted record revenue of $63.6 billion and guided higher, but shares slipped about 5% after hours.",
-    "Nvidia jumped nearly 12% after Commerce Secretary Lutnick's Senate testimony on chip smuggling to China.",
-    "The House voted 415-5 to override Trump's veto of a bill releasing more Epstein files; the Senate is also moving to override.",
-    "Jobless claims fell to 181,000, matching a 57-year low, while Iran's Hormuz attacks kept oil near $81."
+    "Stock futures were wavering early Friday after Thursday's huge chip-led rally (Nasdaq +4.1%, S&P 500 +3.2%).",
+    "Micron shares fell after hours despite a record $63.6 billion quarter and a $36 billion buyback plan.",
+    "OpenAI's $20 billion fundraise has reportedly stalled, with its target valuation trimmed to $1.25 trillion.",
+    "A leaked State Department cable says at least $1.2 billion in Nvidia chips reached China while Commerce held off on flagged firms.",
+    "The House voted 415-5 to override Trump's veto of the Epstein files bill; the Senate is moving to follow."
   ],
   "tech": [
     {
-      "tag": "Chips",
-      "headline": "Micron posts record $63.6 billion quarter, stock dips after hours",
-      "summary": "Micron's fiscal first-quarter revenue soared 366% from a year ago to $63.6 billion, beating forecasts near $62.2 billion, and adjusted earnings of $39.93 a share also topped estimates. It guided next quarter to about $68 billion with gross margins near 87%. Shares, which closed up more than 7% on the day, fell roughly 4-5% after hours as investors had priced in a lot. The results confirm AI memory demand remains extremely strong.",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia soars 12% as chip stocks rebound after Lutnick hearing",
-      "summary": "Nvidia closed up about 11.8%, with AMD up 11.6% and Broadcom nearly 8%, in a second straight day of recovery for chipmakers after a steep selloff. The rally followed Commerce Secretary Howard Lutnick's Senate Banking Committee testimony on Nvidia chips smuggled to China, which investors saw as not escalating the scandal. Lutnick denied obstructing enforcement and said new indictments in the Megaspeed diversion case are coming.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
       "tag": "AI",
-      "headline": "Anthropic reportedly seeks $17 billion to buy Nvidia chips",
-      "summary": "Anthropic is in talks with lenders including Apollo, Blackstone and Goldman Sachs to raise about $17 billion for Nvidia hardware, according to Bloomberg. It would be the first deal under the companies' compute partnership and helped lift Nvidia shares. It shows how heavily debt is now funding the AI build-out.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+      "headline": "OpenAI's $20 billion raise stalls at a lower valuation",
+      "summary": "OpenAI has reportedly closed only $11 billion of a $20 billion round it opened in early November, and has cut its target valuation from at least $1.4 trillion to $1.25 trillion. Investors reportedly pointed to softer fourth-quarter revenue, heavy cash burn, and the option of buying publicly traded Anthropic shares instead. It is a rare sign of investor pushback on the AI leader's pricing.",
+      "source": "Fortune via AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Micron posts record quarter, but shares slip",
+      "summary": "Micron reported record revenue of $63.6 billion, guided higher for next quarter, and announced a $36 billion buyback, saying AI memory demand remains intense. Shares still fell roughly 5% after hours as investors focused on margins holding flat rather than expanding, following a 7% run-up on Thursday.",
+      "source": "RTTNews",
+      "url": "https://www.rttnews.com/3724376/micron-q1-results-surge-plans-36-bln-buyback-sees-strong-q2-but-stable-margin-shares-drop.aspx"
     },
     {
       "tag": "Policy",
-      "headline": "Amazon and Microsoft cleared to join White House AI accord",
-      "summary": "President Trump said Amazon and Microsoft will be allowed to sign the White House Accord on Super Intelligence, a non-binding set of voluntary AI safety commitments. Separately, states led by New Mexico asked a federal court to force major AI developers, including OpenAI, Anthropic and Google, to build their products more safely.",
-      "source": "Fox Business via Around Prague",
-      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-17-2026-house-overrides-epstein-veto-415-5-supreme"
+      "headline": "Cable says $1.2 billion in Nvidia chips slipped into China",
+      "summary": "CBS reports a classified June State Department cable warned Commerce that at least $1.2 billion in advanced Nvidia chips reached China through Taiwan-based networks over 18 months. State referred 12 suspected smugglers for blacklisting, and Commerce reportedly acted on none. The report landed the same day Commerce Secretary Lutnick faced senators over chip exports.",
+      "source": "CBS News via AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
     },
     {
       "tag": "Policy",
-      "headline": "Google pays $1 billion to settle FTC case over AI and kids",
-      "summary": "Google agreed to a record $1 billion FTC settlement over claims it switched on AI features in Search and Gemini for children without proper parental notice. Schools and parents will be able to turn off AI Overviews, AI Mode and Gemini for kids.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Databricks, Ramp lead a wave of year-end mega-rounds",
-      "summary": "Databricks raised $4 billion at a $236 billion valuation, saying its revenue run rate has passed $8 billion. Ramp raised $3 billion at $78 billion, Cyera $1 billion at $20 billion, and robotics AI firm Physical Intelligence reportedly more than $1.5 billion. The deals cap a record year for late-stage AI-linked funding.",
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/17/startup-funding-news-today-december-17-2026-databricks-ramp-cyera-coinflow-launchpoint-teamworks-more/"
+      "headline": "Former lab staff say AI safety was loosened before launches",
+      "summary": "Sworn statements from ex-researchers at OpenAI and Anthropic, filed in the four-state lawsuit seeking to freeze the most advanced AI models, allege safety requirements were relaxed shortly before product launches. Kentucky is one of the four states, alongside Rhode Island, New Mexico and New Hampshire; the companies reject the claims.",
+      "source": "TechCrunch via AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
     },
     {
       "tag": "Security",
-      "headline": "Google's Gemini Titanium hunts software flaws",
-      "summary": "Google unveiled Gemini Titanium, an AI model built to find and fix security vulnerabilities, offered only to approved cybersecurity partners and powering an agent in its Wiz unit. Separately, the State Department reportedly took some computer systems offline during a security probe.",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "headline": "AI-assisted hacking wave hits DOJ and Allstate",
+      "summary": "Forbes reports the Justice Department was among roughly 80 agencies hit by an AI-assisted campaign exploiting Microsoft flaws patched Dec. 8, with data on federal law-enforcement staff stolen. Separately, Allstate told the SEC its Thanksgiving outage stemmed from near-continuous AI-driven attacks, and it is compensating affected agents.",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    },
+    {
+      "tag": "Software",
+      "headline": "Google tightens rules for AI agents in Gmail and Drive",
+      "summary": "Starting Feb. 1, third-party AI tools that touch Gmail, Drive or other Workspace data must go through Google's MCP servers or Workspace command-line tool instead of the regular APIs, and can't keep account-derived memory beyond 30 days. Google also launched Gemini Live Duplex 1, a voice model that can listen and talk at the same time.",
+      "source": "Android Authority via AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Replit buys Cline; Samsung ups Texas chip bet to $133 billion",
+      "summary": "Coding platform Replit agreed to acquire AI coding-agent maker Cline in an all-stock deal valued near $110 million. Samsung raised its planned investment in Taylor, Texas, to $133 billion with three new 2-nanometer fabs, a major boost for US chipmaking.",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 17",
-    "summary": "Stocks posted their best day in months as chipmakers surged for a second session after Lutnick's testimony and strong jobless data, even as yields and oil rose.",
+    "asOf": "market close, Dec 17 (futures mixed early Dec 18)",
+    "summary": "Stocks posted their best day in months Thursday as chipmakers surged after Lutnick's testimony and strong jobless data; futures were wavering before Friday's open, with Micron lower.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,40 +91,40 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$45,970",
-        "change": "+4.7%"
+        "value": "",
+        "change": ""
       }
     ],
     "movers": [
       {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "-5%",
+        "note": "After-hours drop despite record results and buyback"
+      },
+      {
         "symbol": "NVDA",
         "name": "Nvidia",
         "change": "+11.8%",
-        "note": "Chip rebound; Anthropic's reported $17B hardware purchase"
+        "note": "Thursday: chip rebound after Lutnick hearing"
       },
       {
         "symbol": "AMD",
         "name": "AMD",
         "change": "+11.6%",
-        "note": "Broad semiconductor rally"
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "+7.2%",
-        "note": "Apple deal; slipped about 5% after hours on earnings"
+        "note": "Thursday: broad semiconductor rally"
       },
       {
         "symbol": "HOOD",
         "name": "Robinhood",
         "change": "+12.1%",
-        "note": "Applied for a national trust bank charter"
+        "note": "Thursday: applied for national trust bank charter"
       },
       {
         "symbol": "LEN",
         "name": "Lennar",
         "change": "-5.5%",
-        "note": "Earnings miss and weak housing starts"
+        "note": "Thursday: earnings miss and weak housing starts"
       }
     ],
     "source": "Yahoo Finance",
@@ -134,44 +134,44 @@
     {
       "tag": "US",
       "headline": "House overrides Trump veto on Epstein files bill",
-      "summary": "The House voted 415-5 to override President Trump's veto of a bill requiring the Justice Department to release more records on Jeffrey Epstein, with reports that the Senate followed with a lopsided override vote.",
-      "source": "Around Prague (news roundup)",
-      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-17-2026-house-overrides-epstein-veto-415-5-supreme"
+      "summary": "The House voted 415-5 to override President Trump's veto of a bill requiring release of more Epstein-related files. The Senate is moving toward its own override vote, which would make the bill law.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
       "tag": "US",
       "headline": "Supreme Court to hear Trump appeal in E. Jean Carroll case",
-      "summary": "The Supreme Court agreed to review Trump's appeal of the $83.3 million defamation verdict won by writer E. Jean Carroll.",
-      "source": "NPR via Around Prague",
-      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-17-2026-house-overrides-epstein-veto-415-5-supreme"
+      "summary": "The justices agreed to take up Trump's appeal of the verdict in writer E. Jean Carroll's lawsuit, setting up a ruling likely next year.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
       "tag": "Business",
-      "headline": "Jobless claims hit 57-year low; ECB raises rates",
-      "summary": "Initial unemployment claims fell to 181,000, matching the lowest since 1969, though November housing starts dropped nearly 10%. The ECB raised its deposit rate a quarter point to 2.75%, following the Fed's hike earlier this month.",
+      "headline": "Jobless claims match 57-year low as ECB raises rates",
+      "summary": "US initial jobless claims fell to 181,000, tying a 57-year low and pointing to a still-tight labor market. In Europe, the ECB raised interest rates, weighing on the dollar.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
       "tag": "World",
-      "headline": "Iran widens strikes on Hormuz shipping",
-      "summary": "Iran said it has entered a new phase of managing the Strait of Hormuz and hit more tankers, while Saudi Arabia intercepted Houthi missiles. The attacks pushed oil up about 3% today.",
+      "headline": "Hormuz tensions escalate after tanker hits mine",
+      "summary": "Iran said a tanker caught fire after striking a mine east of the Strait of Hormuz, and an Iranian commander said plans exist to break the US naval blockade. The attacks pushed oil up nearly 3% Thursday.",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
     },
     {
-      "tag": "Health",
-      "headline": "Moderna surges on early cancer shot data",
-      "summary": "Moderna shares soared on early results for its personalized mRNA cancer treatment combined with Merck's Keytruda in bladder cancer. Fuller data, including survival, are still to come.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      "tag": "World",
+      "headline": "Record 341 journalists jailed worldwide, CPJ says",
+      "summary": "The Committee to Protect Journalists' annual census counted at least 341 reporters behind bars, a record, with China the top jailer, followed by Israel, Russia, Azerbaijan and Egypt.",
+      "source": "Committee to Protect Journalists",
+      "url": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/"
     },
     {
-      "tag": "Business",
-      "headline": "EU and India sign free trade agreement",
-      "summary": "The European Union and India signed a long-negotiated free trade deal in Brussels, cutting tariffs across a market of nearly 2 billion people.",
-      "source": "AP",
-      "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+      "tag": "Health",
+      "headline": "Gaza dialysis supplies could run out within weeks",
+      "summary": "Gaza's health ministry said hospitals have about two weeks of citric acid needed to run dialysis machines, putting 683 kidney patients at risk.",
+      "source": "Drop Site News",
+      "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
     }
   ]
 }
