@@ -1,21 +1,21 @@
 {
     "date": "2026-12-18",
     "dateLabel": "Friday, December 18, 2026",
-    "updated": "11:15 AM CT, Dec 18",
+    "updated": "4:19 PM CT, Dec 18",
     "glance": [
+        "Stocks closed higher for a third straight day (S&P 500 +1.5%, Nasdaq +1.9%), capping a 3.3% weekly gain for the S&P.",
         "The Senate voted 98-1 to join the House in overriding Trump's veto, making the second Epstein files bill law.",
-        "Stocks rose mid-morning (Dow +1.1%, S&P 500 +0.9%) even as Micron sank about 10% on a softer-than-hoped forecast.",
+        "Micron trimmed its slide to about 6% at the close after a forecast that fell short of lofty AI-memory hopes.",
         "Microsoft and Amazon joined the White House's voluntary AI safety pact alongside Google, OpenAI and Anthropic.",
-        "The EU hit TikTok with a record 1.91 billion euro fine under the Digital Services Act over addictive design.",
-        "Iran's foreign minister said there are no serious talks with Washington and Hormuz stays closed until its conditions are met."
+        "The EU hit TikTok with a record 1.91 billion euro fine under the Digital Services Act over addictive design."
     ],
     "tech": [
         {
             "tag": "Chips",
-            "headline": "Micron sinks about 10% despite a record quarter",
-            "summary": "Micron shares fell roughly 10% in Friday trading after the memory maker guided to about $68 billion in fiscal second-quarter revenue, below some analysts' hopes of more than $70 billion. The selloff came despite record results, revenue up roughly 360% year over year, and a $36 billion buyback, and it dragged on Sandisk and other AI-linked chip stocks after Thursday's huge rally.",
-            "source": "Yahoo Finance",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+            "headline": "Micron ends down about 6% despite a record quarter",
+            "summary": "Micron shares closed roughly 6% lower Friday, recovering from a 10% drop earlier in the day, after the memory maker guided to about $68 billion in fiscal second-quarter revenue, below some analysts' hopes of more than $70 billion. The selloff came despite a record quarter of about $63.6 billion and a $36 billion buyback, and Micron flagged export-control and China headwinds; it weighed on memory peers even as the broader chip sector held up.",
+            "source": "The Company Chronicle",
+            "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
         },
         {
             "tag": "Policy",
@@ -61,68 +61,74 @@
         }
     ],
     "markets": {
-        "asOf": "9:45 AM CT, Dec 18 (intraday)",
-        "summary": "Stocks extended Thursday's rally in morning trading led by the Dow, shrugging off a steep Micron drop on quadruple-witching day, while bitcoin slipped below $45,000.",
+        "asOf": "market close, Dec 18",
+        "summary": "Stocks rallied for a third day on quadruple-witching Friday, led by tech and cybersecurity names, shrugging off Micron's drop to post a strong weekly gain.",
         "indexes": [
             {
                 "name": "Dow",
-                "value": "49,505",
-                "change": "+1.1%"
+                "value": "49,575",
+                "change": "+1.2%"
             },
             {
                 "name": "S&P 500",
-                "value": "7,259",
-                "change": "+0.9%"
+                "value": "7,301",
+                "change": "+1.5%"
             },
             {
                 "name": "Nasdaq",
-                "value": "24,612",
-                "change": "+0.8%"
+                "value": "24,888",
+                "change": "+1.9%"
             },
             {
                 "name": "10-yr yield",
-                "value": "4.99%",
-                "change": "+0.01"
+                "value": "4.98%",
+                "change": "-0.01"
             },
             {
                 "name": "WTI oil",
-                "value": "$81.43",
-                "change": "+0.6%"
+                "value": "$80.95",
+                "change": "-0.7%"
             },
             {
                 "name": "Bitcoin",
-                "value": "$44,892",
-                "change": "-1.3%"
+                "value": "",
+                "change": ""
             }
         ],
         "movers": [
             {
                 "symbol": "MU",
                 "name": "Micron",
-                "change": "-10.2%",
-                "note": "Q2 revenue guide fell short of lofty AI-memory hopes"
-            },
-            {
-                "symbol": "SNDK",
-                "name": "Sandisk",
-                "change": "-6%",
-                "note": "Premarket: memory peers hit by Micron forecast"
+                "change": "-6.2%",
+                "note": "Revenue guide fell short of lofty AI-memory hopes"
             },
             {
                 "symbol": "NKE",
                 "name": "Nike",
-                "change": "-3.4%",
-                "note": "Early trade: revenue down 11%, China sales down 29%"
+                "change": "-6.6%",
+                "note": "Revenue miss and steep China sales slump"
             },
             {
-                "symbol": "MSTR",
-                "name": "Strategy",
-                "change": "-4%",
-                "note": "Early trade: bitcoin back below $45,000"
+                "symbol": "CCL",
+                "name": "Carnival",
+                "change": "+6.5%",
+                "note": "Strong Q4, 33% dividend hike, bookings into 2028"
+            },
+            {
+                "symbol": "DRI",
+                "name": "Darden",
+                "change": "+6.0%",
+                "note": "Sales beat; raised low end of earnings guidance"
+            },
+            {
+                "symbol": "CRWD",
+                "name": "CrowdStrike",
+                "change": "+5.8%",
+                "note": "Led a broad cybersecurity rally with Fortinet, Palo Alto"
             }
         ],
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+        "source": "The Company Chronicle / Unusual Whales",
+        "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
     },
     "other": [
         {
