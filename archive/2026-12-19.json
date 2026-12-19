@@ -1,13 +1,14 @@
 {
   "date": "2026-12-19",
   "dateLabel": "Saturday, December 19, 2026",
-  "updated": "6:16 AM CT, Dec 19",
+  "updated": "11:20 AM CT, Dec 19",
   "glance": [
     "Google, OpenAI and Meta all shipped new AI models Friday: Gemini Helium, GPT-Live-1.2 and the open Muse Glimmer 1.5.",
     "Commerce blacklisted 47 entities, including Indonesia's Megaspeed, after a probe into diverted Nvidia chips.",
-    "Stocks closed Friday up for a third straight day, and the S&P 500 gained 3.3% on the week. Markets are closed for the weekend.",
+    "Stocks closed Friday up for a third straight day, and the S&P 500 gained 3.3% on the week. Markets are closed for the weekend; Bitcoin bounced back near $47,000.",
     "The Epstein files bill is now law after the veto override, and the Justice Department says it will challenge it.",
-    "Congo's Ebola outbreak has passed 13,000 confirmed cases, the WHO says."
+    "Congo's Ebola outbreak has passed 13,000 confirmed cases, the WHO says.",
+    "College Football Playoff first round continues today: Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami."
   ],
   "tech": [
     {
@@ -61,7 +62,7 @@
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 18 (markets closed for the weekend)",
+    "asOf": "market close, Dec 18 (Bitcoin as of 1:54 AM ET, Dec 19)",
     "summary": "Stocks rallied for a third day on quadruple-witching Friday, led by tech and cybersecurity names, shrugging off Micron's drop to post a strong weekly gain.",
     "indexes": [
       {
@@ -91,8 +92,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "",
-        "change": ""
+        "value": "$47,024",
+        "change": "+4.9%"
       }
     ],
     "movers": [
@@ -172,6 +173,13 @@
       "summary": "The WHO counts more than 13,000 confirmed cases and about 6,700 deaths from the Bundibugyo strain, which has no approved vaccine. In the US, the FDA approved Novo Nordisk's Glemway, a weekly injection that pairs semaglutide with cagrilintide.",
       "source": "US News America",
       "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "Three College Football Playoff first-round games on campus today",
+      "summary": "No. 11 Iowa visits No. 6 Tennessee at 11 a.m. CT on ABC, No. 12 Boise State plays at No. 5 Texas at 2:30 p.m. CT on TNT, and No. 10 Texas Tech visits No. 7 Miami at 6:30 p.m. CT. Defending champion Indiana opened the bracket at BYU on Friday night. Georgia, Utah, Notre Dame and Wake Forest have byes into the quarterfinals.",
+      "source": "NBC Sports",
+      "url": "https://www.nbcchicago.com/news/sports/ncaaf/cfp-bracket-schedule-first-round-2026"
     }
   ]
 }
