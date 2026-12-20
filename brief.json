@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
-  "dateLabel": "Saturday, December 19, 2026",
-  "updated": "4:19 PM CT, Dec 19",
+  "date": "2026-12-20",
+  "dateLabel": "Sunday, December 20, 2026",
+  "updated": "6:19 AM CT, Dec 20",
   "glance": [
-    "Google, OpenAI and Meta all shipped new AI models Friday: Gemini Helium, GPT-Live-1.2 and the open Muse Glimmer 1.5.",
-    "A powerful Christmas-week storm threatens travel across about 35 states, with heavy rain reaching the Tennessee Valley on Christmas Eve.",
-    "Commerce blacklisted 47 entities, including Indonesia's Megaspeed, after a probe into diverted Nvidia chips.",
-    "Stocks closed Friday up for a third straight day, and the S&P 500 gained 3.3% on the week. Markets are closed for the weekend.",
-    "The Epstein files bill is now law after the veto override, and the Justice Department says it will challenge it."
+    "Quiet Sunday: markets are closed and the week ahead is shortened by Christmas; stocks enter it after a 3.3% weekly gain for the S&P 500.",
+    "Friday's AI triple launch (Google Gemini Helium, OpenAI GPT-Live-1.2, Meta's open Muse Glimmer 1.5) is the tech story to watch as developers test them this week.",
+    "A powerful Christmas-week storm threatens travel across roughly 35 states, with heavy rain forecast for the Tennessee Valley around Christmas Eve.",
+    "The Nvidia chip-smuggling fallout continues after Commerce blacklisted 47 entities tied to diverted AI chips.",
+    "The Hormuz standoff drags on, with tanker attacks keeping oil prices elevated near $81."
   ],
   "tech": [
     {
@@ -61,8 +61,8 @@
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 18 (Bitcoin as of 1:54 AM ET, Dec 19)",
-    "summary": "Stocks rallied for a third day on quadruple-witching Friday, led by tech and cybersecurity names, shrugging off Micron's drop to post a strong weekly gain.",
+    "asOf": "market close, Fri Dec 18 (markets closed for the weekend)",
+    "summary": "Stocks closed Friday up for a third straight day on quadruple witching, led by tech and cybersecurity, and futures reopen Sunday evening ahead of a holiday-shortened week.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,8 +91,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$47,024",
-        "change": "+4.9%"
+        "value": "",
+        "change": ""
       }
     ],
     "movers": [
@@ -133,8 +133,8 @@
   "other": [
     {
       "tag": "US",
-      "headline": "Christmas-week storm threatens travel across 35 states",
-      "summary": "Forecasters expect a powerful storm system to start snarling travel Tuesday, with snow and possible blizzard conditions in the Plains and Upper Midwest and a risk of severe storms from the Ark-La-Tex to Atlanta. Heavy rain spreads from the Gulf Coast through the Tennessee Valley and into the East on Christmas Eve, followed by a sharp temperature drop on Christmas Day.",
+      "headline": "Christmas-week storm threatens travel chaos across much of the US",
+      "summary": "Forecasters expect a powerful storm system to start snarling travel Tuesday, with snow and possible blizzard conditions in the Plains and Upper Midwest and a risk of severe storms from the Ark-La-Tex to Atlanta. Heavy rain spreads from the Gulf Coast through the Tennessee Valley and into the East on Christmas Eve, followed by a sharp temperature drop on Christmas Day. Travelers heading out midweek should watch updated forecasts for Kentucky and Tennessee.",
       "source": "Fox Weather",
       "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
     },
@@ -179,13 +179,6 @@
       "summary": "The WHO counts more than 13,000 confirmed cases and about 6,700 deaths from the Bundibugyo strain, which has no approved vaccine. In the US, the FDA approved Novo Nordisk's Glemway, a weekly injection that pairs semaglutide with cagrilintide.",
       "source": "US News America",
       "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
-    },
-    {
-      "tag": "Sports",
-      "headline": "College Football Playoff first round wraps up on campus today",
-      "summary": "No. 11 Iowa at No. 6 Tennessee and No. 12 Boise State at No. 5 Texas were played earlier today. No. 10 Texas Tech visits No. 7 Miami tonight at 6:30 p.m. CT to close out the first round.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcchicago.com/news/sports/ncaaf/cfp-bracket-schedule-first-round-2026"
     }
   ]
 }

@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-20",
+  "dateLabel": "Sunday, December 20, 2026",
+  "updated": "6:19 AM CT, Dec 20",
+  "glance": [
+    "Quiet Sunday: markets are closed and the week ahead is shortened by Christmas; stocks enter it after a 3.3% weekly gain for the S&P 500.",
+    "Friday's AI triple launch (Google Gemini Helium, OpenAI GPT-Live-1.2, Meta's open Muse Glimmer 1.5) is the tech story to watch as developers test them this week.",
+    "A powerful Christmas-week storm threatens travel across roughly 35 states, with heavy rain forecast for the Tennessee Valley around Christmas Eve.",
+    "The Nvidia chip-smuggling fallout continues after Commerce blacklisted 47 entities tied to diverted AI chips.",
+    "The Hormuz standoff drags on, with tanker attacks keeping oil prices elevated near $81."
+  ],
+  "tech": [
+    {
+      "tag": "AI",
+      "headline": "Google, OpenAI and Meta all launch new models on the same day",
+      "summary": "Google released Gemini Helium, a midrange model that it says cuts some coding costs by up to 30% compared with its predecessor. OpenAI made GPT-Live-1.2 the default for ChatGPT voice mode; the model can watch live video while it talks. Meta released Muse Glimmer 1.5, an open 30-billion-parameter model built to run on a single consumer GPU or a Mac. Three launches in one day show how fast the rivals are now releasing models.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models"
+    },
+    {
+      "tag": "Chips",
+      "headline": "US blacklists 47 entities as the Nvidia chip-smuggling probe widens",
+      "summary": "The Commerce Department added 47 entities to its trade blacklist on Friday, among them Indonesia's Megaspeed, over alleged diversion of advanced chips and servers to China. The move came after Commerce Secretary Lutnick faced tough Senate questioning about how earlier warnings were handled. Senators also plan to seek public testimony from Nvidia's board chair and several directors.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic puts up to $100 million behind AI-generated biology ideas",
+      "summary": "Anthropic launched Claude Conjectures, a public catalog of 270 candidate biology discoveries that Claude agents produced from millions of leads and humans then reviewed. Researchers who test them can win grants of $120,000 in cash plus $100,000 in Claude credits. Separately, Anthropic is reportedly negotiating a $17 billion loan to buy Nvidia chips.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Regulators approve the gas pipeline for OpenAI's giant New Mexico data center",
+      "summary": "Federal energy regulators unanimously approved the Green Chile natural gas pipeline. It will power Oracle's Project Jupiter campus for OpenAI, a project valued at up to $165 billion. An air permit for the site's fuel cells is still pending.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Micron's 2027 HBM supply is sold out, but the stock still fell",
+      "summary": "Micron says it has sold all of its high-bandwidth memory capacity for 2027 and will raise contract prices in January. Investors focused instead on a revenue forecast that missed the most bullish hopes, and the shares closed down about 6% Friday. Apple also announced an $8.5 billion US memory-chip deal with Micron this week.",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+      "tag": "Security",
+      "headline": "Spyware firm Candiru linked to a zero-click exploit against WeChat",
+      "summary": "Citizen Lab says a now-patched exploit that hit Android WeChat users through friend requests needed no taps from the victim, and it ties the exploit to the Israeli spyware maker Candiru. The finding adds to a month already marked by AI-driven attacks on Allstate and the Justice Department.",
+      "source": "Citizen Lab",
+      "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Renesas to buy Aras for $2.25 billion; Thinking Machines debuts a real-time model",
+      "summary": "Japanese chipmaker Renesas agreed to buy the industrial software company Aras for $2.25 billion, extending its reach into product-design software. Mira Murati's Thinking Machines unveiled Inkling Interaction, a model that follows a user's screen or video and responds in real time.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Fri Dec 18 (markets closed for the weekend)",
+    "summary": "Stocks closed Friday up for a third straight day on quadruple witching, led by tech and cybersecurity, and futures reopen Sunday evening ahead of a holiday-shortened week.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "49,575",
+        "change": "+1.2%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,301",
+        "change": "+1.5%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888",
+        "change": "+1.9%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "4.98%",
+        "change": "-0.01"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$80.95",
+        "change": "-0.7%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "-6.2%",
+        "note": "Revenue guide fell short of lofty AI-memory hopes"
+      },
+      {
+        "symbol": "NKE",
+        "name": "Nike",
+        "change": "-6.6%",
+        "note": "Revenue miss and steep China sales slump"
+      },
+      {
+        "symbol": "CCL",
+        "name": "Carnival",
+        "change": "+6.5%",
+        "note": "Strong Q4, 33% dividend hike, bookings into 2028"
+      },
+      {
+        "symbol": "DRI",
+        "name": "Darden",
+        "change": "+6.0%",
+        "note": "Sales beat; raised low end of earnings guidance"
+      },
+      {
+        "symbol": "CRWD",
+        "name": "CrowdStrike",
+        "change": "+5.8%",
+        "note": "Led a broad cybersecurity rally with Fortinet, Palo Alto"
+      }
+    ],
+    "source": "The Company Chronicle / Unusual Whales",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  "other": [
+    {
+      "tag": "US",
+      "headline": "Christmas-week storm threatens travel chaos across much of the US",
+      "summary": "Forecasters expect a powerful storm system to start snarling travel Tuesday, with snow and possible blizzard conditions in the Plains and Upper Midwest and a risk of severe storms from the Ark-La-Tex to Atlanta. Heavy rain spreads from the Gulf Coast through the Tennessee Valley and into the East on Christmas Eve, followed by a sharp temperature drop on Christmas Day. Travelers heading out midweek should watch updated forecasts for Kentucky and Tennessee.",
+      "source": "Fox Weather",
+      "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
+    },
+    {
+      "tag": "US",
+      "headline": "Epstein files bill is now law; DOJ says it will challenge it",
+      "summary": "The Senate voted 98-1 and the House 415-5 to override President Trump's veto, so the second Epstein files bill became law without his signature. The Justice Department says it will challenge the law.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/"
+    },
+    {
+      "tag": "US",
+      "headline": "Senate sends the farm bill to the president; judge blocks Guantanamo detentions",
+      "summary": "The Senate passed the farm bill 88-9. It delays planned SNAP food-aid cuts by two years. Separately, a federal judge barred the administration from holding immigration detainees at Guantanamo Bay.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/federal-judge-strikes-down-policy-of-holding-immigration-detainees-at-guantanamo-bay/"
+    },
+    {
+      "tag": "US",
+      "headline": "Mangione sentenced to 35 years in federal prison",
+      "summary": "Luigi Mangione received a federal sentence of 35 years and five months for killing UnitedHealthcare CEO Brian Thompson.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/luigi-mangione-sentenced-to-35-years-and-five-months-in-federal-prison-for-killing-unitedhealthcare-ceo-brian-thompson/"
+    },
+    {
+      "tag": "World",
+      "headline": "Tanker attacks mount in the Gulf as the Hormuz standoff drags on",
+      "summary": "At least eight tankers were struck in the Gulf and the Gulf of Oman in a single day. Iran has ruled out serious talks with Washington, and President Trump says Iran's crude exports could be halted within two weeks.",
+      "source": "Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/world/5354176-araghchi-no-serious-talks-washington-no-rush-resume-them"
+    },
+    {
+      "tag": "Business",
+      "headline": "Bank of Japan lifts rates to a 31-year high",
+      "summary": "The BOJ raised its policy rate a quarter point to 1.50% in a 7-2 vote, the highest level since the mid-1990s, as it keeps unwinding years of ultra-loose policy.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    },
+    {
+      "tag": "Health",
+      "headline": "Ebola outbreak in Congo passes 13,000 cases; FDA clears a new weight-loss shot",
+      "summary": "The WHO counts more than 13,000 confirmed cases and about 6,700 deaths from the Bundibugyo strain, which has no approved vaccine. In the US, the FDA approved Novo Nordisk's Glemway, a weekly injection that pairs semaglutide with cagrilintide.",
+      "source": "US News America",
+      "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    }
+  ]
+}
