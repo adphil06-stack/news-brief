@@ -1,68 +1,68 @@
 {
   "date": "2026-12-20",
   "dateLabel": "Sunday, December 20, 2026",
-  "updated": "11:20 AM CT, Dec 20",
+  "updated": "4:14 PM CT, Dec 20",
   "glance": [
-    "Quiet Sunday: markets are closed, futures reopen this evening, and the S&P 500 enters a holiday-shortened week after a 3.3% weekly gain.",
-    "Bitcoin slipped back near $46,200 Sunday after briefly topping $47,000 on Saturday.",
-    "Palo Alto Networks is buying Clutch Security, reportedly for about $500 million, to track AI agent identities.",
-    "Friday's AI triple launch from Google, OpenAI and Meta remains the tech story to watch as developers test the models this week.",
-    "A powerful Christmas-week storm threatens travel across much of the US, with heavy rain forecast for the Tennessee Valley around Christmas Eve."
+    "Microsoft pulled its post-quantum encryption deadline forward to the end of 2027 after AI labs warned their models can find new attacks on today's encryption.",
+    "Neel Nanda, who led Google DeepMind's interpretability team, quit to join safety evaluator METR and urged a slowdown in AI development.",
+    "Bitcoin is down about 1.6% on the day near $46,200 as ETF outflows and security worries weigh on crypto.",
+    "Stock futures reopen this evening ahead of a holiday-shortened week; the S&P 500 gained 3.3% last week.",
+    "A powerful Christmas-week storm is set to snarl travel starting Tuesday, with heavy rain for the Tennessee Valley around Christmas Eve."
   ],
   "tech": [
     {
       "tag": "Security",
+      "headline": "Microsoft moves its quantum-safe encryption deadline up to 2027",
+      "summary": "Microsoft now aims to finish moving its products to post-quantum cryptography by the end of 2027, two years earlier than its 2029 target. CNBC reports the company acted after frontier AI labs said their models can discover new attacks on current encryption. The shift puts pressure on other vendors and enterprises to speed up their own migrations.",
+      "source": "CNBC via AI Weekly",
+      "url": "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027"
+    },
+    {
+      "tag": "AI",
+      "headline": "DeepMind interpretability lead Neel Nanda resigns, warns of an 'AI Chernobyl'",
+      "summary": "Neel Nanda, head of Google DeepMind's mechanistic interpretability team, is leaving to join METR, a nonprofit that tests AI models for dangerous capabilities. He warned that a major AI disaster is possible and called for slowing development. It is one of the more prominent safety-driven departures from a top lab this year.",
+      "source": "Gizmodo via AI Weekly",
+      "url": "https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic will block its next Opus model from helping build rival AI",
+      "summary": "Anthropic says its next Opus model will decline work on large language model pretraining, including data pipelines, tokenizers, architectures, optimizers and scaling research, with blocked requests handed to Claude Opus 5.5. Ordinary coding and machine-learning work such as fraud or recommendation models is not affected. The company concedes the filters may sometimes misfire.",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling"
+    },
+    {
+      "tag": "Security",
+      "headline": "ServiceNow patches a critical AI Platform flaw already used in attacks",
+      "summary": "ServiceNow fixed a sandbox-escape bug rated 9.3 out of 10 that let an unauthenticated attacker run arbitrary code on its AI Platform. The company says it saw limited exploitation before the patch, so customers running self-managed instances should update quickly.",
+      "source": "The Hacker News via AI Weekly",
+      "url": "https://aiweekly.co/alerts/servicenow-patches-critical-ai-platform-flaw-cites-limited-exploits"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia tells cloud partners to vet who uses its chips as the smuggling probe widens",
+      "summary": "Compliance documents seen by CNBC ask neocloud providers to vet their customers' customers, report suspected export-control violations to Nvidia and hand over records on request. It follows Friday's US blacklisting of 47 entities over alleged diversion of AI chips to China and Senate plans to question Nvidia's board.",
+      "source": "CNBC via AI Weekly",
+      "url": "https://aiweekly.co/alerts/nvidia-tells-neoclouds-to-vet-chip-users-report-violations"
+    },
+    {
+      "tag": "Security",
       "headline": "Palo Alto Networks to buy Clutch Security to police AI agents",
-      "summary": "Palo Alto Networks agreed to acquire Clutch Security, an Israeli startup that finds the AI agents running inside a company and maps which human and machine identities they can act for. The price wasn't disclosed, but earlier reports put it near $500 million. The deal, expected to close in Palo Alto's fiscal third quarter of 2027, shows security vendors racing to cover the access risks that autonomous agents create.",
+      "summary": "Palo Alto Networks agreed to acquire Israeli startup Clutch Security, which maps the AI agents inside a company and the identities they can act for. Earlier reports put the price near $500 million. Security vendors are racing to cover the access risks autonomous agents create.",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks"
     },
     {
-      "tag": "AI",
-      "headline": "Google, OpenAI and Meta all launch new models on the same day",
-      "summary": "Google released Gemini Helium, a midrange model that it says cuts some coding costs by up to 30% compared with its predecessor. OpenAI made GPT-Live-1.2 the default for ChatGPT voice mode; the model can watch live video while it talks. Meta released Muse Glimmer 1.5, an open 30-billion-parameter model built to run on a single consumer GPU or a Mac. Three launches in one day show how fast the rivals are now releasing models.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models"
-    },
-    {
-      "tag": "Chips",
-      "headline": "US blacklists 47 entities as the Nvidia chip-smuggling probe widens",
-      "summary": "The Commerce Department added 47 entities to its trade blacklist on Friday, among them Indonesia's Megaspeed, over alleged diversion of advanced chips and servers to China. The move came after Commerce Secretary Lutnick faced tough Senate questioning about how earlier warnings were handled. Senators also plan to seek public testimony from Nvidia's board chair and several directors.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic bets up to $100 million on AI-generated biology ideas, unveils a verified language",
-      "summary": "Anthropic launched Claude Conjectures, a public catalog of 270 candidate biology discoveries produced by Claude agents and reviewed by humans; researchers who test them can win grants of $120,000 in cash plus $100,000 in Claude credits. The company also released Rattle, a Rust-like programming language with built-in formal verification, according to The New Stack. Separately, Anthropic is reportedly negotiating a $17 billion loan to buy Nvidia chips.",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Memory crunch: Micron sold out of 2027 HBM; Kioxia buys a Toshiba SSD plant",
-      "summary": "Micron says all of its 2027 high-bandwidth memory capacity is sold and it will raise contract prices in January, though its shares fell about 6% Friday on a revenue forecast that missed the most bullish hopes. Kioxia agreed to buy Toshiba's SSD assembly plant in the Philippines for at least $186 million to keep up with AI-driven storage demand, Nikkei Asia reports.",
-      "source": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Weekend roundup: Amazon's delivery glasses, Microsoft's quantum-safe push, a NY veto",
-      "summary": "Amazon is putting AI smart glasses on delivery drivers during the holiday rush, the WSJ reports. Microsoft says it is speeding up its shift to quantum-resistant encryption, now targeting 2027. In New York, Gov. Kathy Hochul vetoed a bill that would have banned surveillance pricing, where companies set prices using personal data.",
-      "source": "Techmeme",
-      "url": "https://www.techmeme.com/?list_view=true"
-    },
-    {
       "tag": "Policy",
-      "headline": "Regulators approve the gas pipeline for OpenAI's giant New Mexico data center",
-      "summary": "Federal energy regulators unanimously approved the Green Chile natural gas pipeline. It will power Oracle's Project Jupiter campus for OpenAI, a project valued at up to $165 billion. An air permit for the site's fuel cells is still pending.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter"
+      "headline": "FAA whistleblower says AI routing tool endangers flights; Newsweek sues OpenAI",
+      "summary": "An air traffic controller told Congress the FAA's new AI routing tool, rolled out nationwide in November, has confused controllers and poses a specific danger. Separately, Newsweek filed what is described as the first US publisher class action against OpenAI over copyright, seeking up to $150,000 per work. Both come after a week of rapid model launches from Google, OpenAI and Meta.",
+      "source": "CBS News via AI Weekly",
+      "url": "https://aiweekly.co/alerts/faa-whistleblower-says-smart-ai-tool-endangers-flying-public"
     }
   ],
   "markets": {
-    "asOf": "market close, Fri Dec 18 (markets closed for the weekend); Bitcoin as of Sun Dec 20",
-    "summary": "Stocks closed Friday up for a third straight day, led by tech and cybersecurity; futures reopen Sunday evening ahead of a holiday-shortened week, while Bitcoin eased over the weekend.",
+    "asOf": "market close, Fri Dec 18 (markets closed; futures reopen Sunday evening); Bitcoin as of Sun Dec 20",
+    "summary": "Stocks closed Friday up for a third straight day, capping a 3.3% weekly S&P gain; Bitcoin is sliding Sunday on ETF outflows and crypto-security worries.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,8 +91,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$46,200",
-        "change": "-2.3%"
+        "value": "$46,236",
+        "change": "-1.6%"
       }
     ],
     "movers": [
@@ -134,42 +134,35 @@
     {
       "tag": "US",
       "headline": "Christmas-week storm threatens travel chaos across much of the US",
-      "summary": "Forecasters expect a powerful storm system to start snarling travel Tuesday, with snow and possible blizzard conditions in the Plains and Upper Midwest and a risk of severe storms from the Ark-La-Tex to Atlanta. Heavy rain spreads from the Gulf Coast through the Tennessee Valley and into the East on Christmas Eve, followed by a sharp temperature drop on Christmas Day. Travelers heading out midweek should watch updated forecasts for Kentucky and Tennessee.",
+      "summary": "Snow and possible blizzard conditions are forecast for the Plains and Upper Midwest starting Tuesday, with severe storms possible from the Ark-La-Tex to Atlanta. Heavy rain spreads through the Tennessee Valley on Christmas Eve, followed by a sharp cold snap on Christmas Day, so Kentucky travelers should watch forecasts.",
       "source": "Fox Weather",
       "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
     },
     {
       "tag": "US",
-      "headline": "Epstein files bill is now law; DOJ says it will challenge it",
-      "summary": "The Senate voted 98-1 and the House 415-5 to override President Trump's veto, so the second Epstein files bill became law without his signature. The Justice Department says it will challenge the law.",
+      "headline": "Senate wraps up the year: 100+ nominees confirmed, spy powers extended short-term",
+      "summary": "Before leaving for the holidays, the Senate confirmed more than 100 of President Trump's nominees, passed a short-term renewal of US surveillance powers and cleared a bipartisan health bill at the last minute. The annual defense bill stalled, with Sen. Jack Reed warning critical issues remain.",
+      "source": "Yahoo News / Euronews",
+      "url": "https://www.yahoo.com/news/politics/articles/senate-confirms-more-100-trump-061516268.html"
+    },
+    {
+      "tag": "US",
+      "headline": "Epstein files bill becomes law over veto; DOJ plans a challenge",
+      "summary": "Congress overrode President Trump's veto by lopsided margins, making the second Epstein files bill law. The Justice Department says it will fight the law in court.",
       "source": "The Hill",
       "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/"
     },
     {
-      "tag": "US",
-      "headline": "Senate sends the farm bill to the president; judge blocks Guantanamo detentions",
-      "summary": "The Senate passed the farm bill 88-9. It delays planned SNAP food-aid cuts by two years. Separately, a federal judge barred the administration from holding immigration detainees at Guantanamo Bay.",
-      "source": "US News America",
-      "url": "https://usnewsamerica.com/federal-judge-strikes-down-policy-of-holding-immigration-detainees-at-guantanamo-bay/"
-    },
-    {
-      "tag": "US",
-      "headline": "Mangione sentenced to 35 years in federal prison",
-      "summary": "Luigi Mangione received a federal sentence of 35 years and five months for killing UnitedHealthcare CEO Brian Thompson.",
-      "source": "US News America",
-      "url": "https://usnewsamerica.com/luigi-mangione-sentenced-to-35-years-and-five-months-in-federal-prison-for-killing-unitedhealthcare-ceo-brian-thompson/"
-    },
-    {
       "tag": "World",
       "headline": "Tanker attacks mount in the Gulf as the Hormuz standoff drags on",
-      "summary": "At least eight tankers were struck in the Gulf and the Gulf of Oman in a single day. Iran has ruled out serious talks with Washington, and President Trump says Iran's crude exports could be halted within two weeks.",
+      "summary": "At least eight tankers were struck in a single day in the Gulf and Gulf of Oman. Iran has ruled out serious talks with Washington, and President Trump says Iran's crude exports could be halted within two weeks.",
       "source": "Asharq Al-Awsat",
       "url": "https://english.aawsat.com/world/5354176-araghchi-no-serious-talks-washington-no-rush-resume-them"
     },
     {
       "tag": "Health",
       "headline": "Ebola outbreak in Congo passes 13,000 cases; FDA clears a new weight-loss shot",
-      "summary": "The WHO counts more than 13,000 confirmed cases and about 6,700 deaths from the Bundibugyo strain, which has no approved vaccine. In the US, the FDA approved Novo Nordisk's Glemway, a weekly injection that pairs semaglutide with cagrilintide.",
+      "summary": "The WHO counts more than 13,000 confirmed cases and about 6,700 deaths from the Bundibugyo strain, which has no approved vaccine. In the US, the FDA approved Novo Nordisk's Glemway, a weekly shot pairing semaglutide with cagrilintide.",
       "source": "US News America",
       "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
     }
