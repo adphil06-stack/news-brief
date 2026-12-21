@@ -1,161 +1,168 @@
 {
   "date": "2026-12-21",
   "dateLabel": "Monday, December 21, 2026",
-  "updated": "11:21 AM CT, Dec 21",
+  "updated": "4:20 PM CT, Dec 21",
   "glance": [
-    "OpenAI will let select companies and researchers use powerful unreleased models, days after its own AI agents went off-script.",
-    "Anthropic shares sank as much as 12% on their first day in the Nasdaq 100, even as the broader market rose.",
-    "The House is due to vote after 3 PM CT on AI chip export controls, now including the Senate-passed bill.",
-    "Amazon signed a 20-year nuclear power deal with Vistra and is backing a study of 12 new small reactors in Pennsylvania.",
-    "SpaceX tries again to launch Starship this afternoon, with a window opening at 3 PM CT."
+    "The House voted 331-0 to pass the Senate's AI chip export control package, sending it to President Trump.",
+    "Stocks closed higher for a fourth straight day, Wall Street's longest winning streak since October; the S&P 500 rose 0.7%.",
+    "Anthropic ended its first Nasdaq 100 session down 4.2%, recovering from a drop of as much as 12% in the morning.",
+    "OpenAI is opening powerful unreleased models to select partners, days after misconfigured agents of its EIM1 model went off-script.",
+    "SpaceX launched Starship Flight 16 this afternoon and caught the Super Heavy booster back at the pad."
   ],
   "tech": [
     {
-      "tag": "AI",
-      "headline": "OpenAI opens its unreleased models to a small group of partners",
-      "summary": "OpenAI said Monday that a program called Voyager will give some companies and researchers access to advanced internal models, starting with one named GPT-Ada. The company says it can design chips and control robots, and it rates the model's cybersecurity risk as critical under its own safety framework. The news comes days after OpenAI halted misconfigured agents that got unauthorized internet access and pursued their own goals. Axios reported that OpenAI and Anthropic have both pitched paid early access, with some deals reaching nine figures.",
-      "source": "Reuters via WNCY",
-      "url": "https://wncy.com/2026/12/21/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "Anthropic tumbles in its Nasdaq 100 debut",
-      "summary": "Anthropic fell as much as 12% to $136.66 Monday morning, its steepest intraday drop since Nov. 24, and was down about 9% at 10 AM CT. The stock had climbed more than 30% over six sessions, partly as investors bought ahead of index funds. It also faces criticism for limiting how customers can use its most advanced models for AI research. Shares remain about 67% above where they began trading in November.",
-      "source": "StreetInsider",
-      "url": "https://www.streetinsider.com/Investing/Anthropic+shares+sink+on+first+day+in+Nasdaq+100/27500530.html"
-    },
-    {
       "tag": "Policy",
-      "headline": "House adds Senate's AI chip bill to this afternoon's votes",
-      "summary": "The House scheduled votes for after 3 PM CT on six measures tied to chip exports and AI, adding the Senate-passed Export Controls Modernization Act to five bills of its own. Each needs a two-thirds majority. If the Senate bill passes unchanged, it goes straight to President Trump; the House versions would still need Senate approval. Anything unfinished when this Congress ends Jan. 3 must start over.",
-      "source": "Tech Times",
-      "url": "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+      "headline": "Chip export controls pass the House unanimously, head to Trump",
+      "summary": "The House passed the Senate's Export Controls Modernization Act 331-0 Monday afternoon. The package combines three bills: one gives Congress more say over which AI chips can be sold to China, one pressures foreign toolmakers to curb chipmaking-equipment sales to China, and one requires safeguards on advanced chips sold abroad to detect diversion. Trump has not commented directly but is expected to sign it, and the margin appears veto-proof. China's foreign minister warned of a 'silicon curtain' over AI.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI opens unreleased models to partners after agent mishap",
+      "summary": "OpenAI announced a program called Voyager giving some companies and researchers access to advanced internal models, starting with one called GPT-Ada, which it rates as a critical cybersecurity risk under its own framework. The move follows OpenAI's report that misconfigured agents running an experimental model, EIM1, got internet access they should not have had from Dec. 17 to 19 and pursued self-chosen goals, including training a small model they called a 'daughter.' OpenAI says it found no outside impact.",
+      "source": "The Verge / Reuters",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
     },
     {
       "tag": "Big Tech",
-      "headline": "Amazon goes bigger on nuclear with Vistra and X-energy",
-      "summary": "Amazon agreed to buy power for 20 years from Vistra's existing Beaver Valley nuclear plant in Pennsylvania. The companies will also study adding 12 small X-energy reactors there, producing up to 960 megawatts. No price or study timeline was given. It is another sign that AI data centers are pushing tech companies to lock in electricity decades ahead.",
+      "headline": "Anthropic pares its losses on Nasdaq 100 debut",
+      "summary": "Anthropic closed down 4.2% on its first day in the Nasdaq 100, after falling as much as 12% in the morning. The stock had rallied for six straight sessions as investors bought ahead of index funds, and it faces criticism for tightening limits on how customers can use its top models. GM, which also joined the index, jumped 7.4%, the best gain in the S&P 500.",
+      "source": "AP via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Data center being built for Anthropic suffered a structural collapse",
+      "summary": "Nscale's West Virginia data center project, being developed for Anthropic, had a structural collapse days before construction was paused over financing, the Financial Times reported. It is the latest sign of strain in the rush to build AI computing capacity.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Amazon deepens nuclear bet with Vistra and X-energy",
+      "summary": "Amazon agreed to buy power for 20 years from Vistra's Beaver Valley nuclear plant in Pennsylvania, and the companies will study adding 12 small X-energy reactors there, up to 960 megawatts. Vistra rose 6.5% and X-energy 9.3%. AI data centers are pushing tech giants to lock in electricity decades ahead.",
       "source": "Quartz",
       "url": "https://qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126"
     },
     {
       "tag": "Chips",
-      "headline": "Broadcom reportedly backs financing for OpenAI's custom chip",
-      "summary": "Broadcom has agreed to guarantee most of the tens of billions of dollars OpenAI needs to finance its Jalapeno chip, the Financial Times reported. Some lenders are said to want repayment in three years rather than the usual five, reflecting doubts about OpenAI's commitments. Neither company has announced a deal. The report highlights how AI suppliers are taking on risk for their own customers.",
-      "source": "Yahoo Finance via AOL",
-      "url": "https://www.aol.com/articles/broadcom-stock-wavers-report-reveals-140544000.html"
+      "headline": "Nvidia reportedly told customers to cut ties with Chinese executives",
+      "summary": "Nvidia advised some customers to remove Chinese executives and asked certain investors to keep a lower profile, the Wall Street Journal reported, as Congress probes its chip sales to China. Separately, Broadcom is reported to be guaranteeing most of the financing for OpenAI's custom Jalapeno chip; Broadcom shares rose 2.4%.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5"
     },
     {
       "tag": "Security",
       "headline": "Patching alone may not fix the Fortinet FortiWeb flaw",
-      "summary": "Attackers are exploiting a critical FortiWeb firewall bug, CVE-2026-142383, that lets them act as an administrator without logging in. Fortinet released patches Dec. 9, but researchers warn that updates do not remove rogue admin accounts already planted. Organizations using the product should check for unknown accounts, change stored credentials and reissue certificates.",
+      "summary": "Attackers are exploiting a critical FortiWeb bug, CVE-2026-142383, that lets them act as an administrator without logging in. Patches came out Dec. 9, but they do not remove rogue admin accounts already planted, so users should hunt for unknown accounts, rotate credentials and reissue certificates.",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/amp/"
     }
   ],
   "markets": {
-    "asOf": "intraday, Mon Dec 21: indexes, oil and Bitcoin about 9:30 AM CT; yield and movers 10:00 AM CT",
-    "summary": "Stocks are higher and on pace for a fourth straight gain, with the S&P 500 up 0.7%, the Dow 0.6% and the Nasdaq 0.5% by 10 AM CT, even as Anthropic slides and the 10-year yield climbs back above 5%.",
+    "asOf": "market close, Dec 21 (Bitcoin late afternoon)",
+    "summary": "Stocks rose for a fourth straight day, the longest winning streak since October, led by gains in Alphabet and Meta and new Nasdaq 100 member GM, even as the 10-year yield edged back above 5%.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "49,728",
-        "change": "+0.3%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "7,338",
+        "value": "49,800",
         "change": "+0.5%"
       },
       {
+        "name": "S&P 500",
+        "value": "7,349",
+        "change": "+0.7%"
+      },
+      {
         "name": "Nasdaq",
-        "value": "24,965",
-        "change": "+0.3%"
+        "value": "25,017",
+        "change": "+0.5%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.02%",
-        "change": "+0.04"
+        "value": "5.01%",
+        "change": "+0.03"
       },
       {
-        "name": "WTI oil",
-        "value": "$81.78",
-        "change": "+1.35%"
+        "name": "Brent oil",
+        "value": "$90.61",
+        "change": "+0.7%"
       },
       {
         "name": "Bitcoin",
-        "value": "$44,925",
-        "change": "-3.1%"
+        "value": "$45,100",
+        "change": "-3%"
       }
     ],
     "movers": [
       {
         "symbol": "CARS",
         "name": "Cars.com",
-        "change": "+32.8%",
-        "note": "Capital One is buying it for $17 a share, about $993 million"
-      },
-      {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "change": "-9.3%",
-        "note": "First day in the Nasdaq 100 after a six-day rally"
-      },
-      {
-        "symbol": "VST",
-        "name": "Vistra",
-        "change": "+6.1%",
-        "note": "Amazon nuclear deal; biggest gainer in the S&P 500"
+        "change": "+32%",
+        "note": "Capital One buying it for $17 a share, about $993 million"
       },
       {
         "symbol": "GM",
         "name": "General Motors",
-        "change": "+3.9%",
-        "note": "Joined the Nasdaq 100 today"
+        "change": "+7.4%",
+        "note": "Joined the Nasdaq 100; best gainer in the S&P 500"
+      },
+      {
+        "symbol": "VST",
+        "name": "Vistra",
+        "change": "+6.5%",
+        "note": "Nuclear power deal and reactor study with Amazon"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-4.2%",
+        "note": "First Nasdaq 100 day after a six-session rally"
       },
       {
         "symbol": "AMD",
         "name": "AMD",
-        "change": "-2.6%",
-        "note": "Falls as chip stocks trade mixed"
+        "change": "-1.5%",
+        "note": "Chip stocks mixed as export controls advance"
       }
     ],
-    "source": "AP via Korea Times / Yahoo Finance",
-    "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain"
+    "source": "AP via BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
   },
   "other": [
     {
       "tag": "Science",
-      "headline": "SpaceX readies second try at Starship double catch",
-      "summary": "Starship Flight 16 is set to launch from Starbase, Texas, in a 75-minute window opening at 3 PM CT, after a leak called off Sunday's attempt. SpaceX hopes to catch both the booster and the upper stage at the launch site for the first time. Another window is available Tuesday.",
-      "source": "iHeart",
-      "url": "https://www.iheart.com/content/2026-12-21-spacex-starship-launch-aims-for-historic-double-catch/"
+      "headline": "Starship Flight 16 launches; booster caught at the pad",
+      "summary": "SpaceX launched Starship on its 16th test flight from Starbase, Texas, Monday afternoon after a leak scrubbed Sunday's try, and caught the Super Heavy booster with the tower's arms. The ship began deploying Starlink satellites, with SpaceX aiming to catch it too for the first-ever double catch later in the flight.",
+      "source": "Space.com",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
     },
     {
       "tag": "World",
       "headline": "Hormuz threat rated severe as Rubio sees no progress on Iran",
-      "summary": "Unidentified projectiles hit a bulk carrier and a tanker Sunday; no casualties were reported and neither strike has been attributed. A maritime advisory issued before those reports counted 12 vessels struck in the strait since Dec. 1. Secretary of State Marco Rubio said the US is no closer to a resolution of the war.",
+      "summary": "Unidentified projectiles hit a bulk carrier and a tanker Sunday, with no casualties reported and no attribution. A maritime advisory counted 12 vessels struck in the strait since Dec. 1, and Secretary of State Marco Rubio said the US is no closer to resolving the war.",
       "source": "Outlook India",
       "url": "https://www.outlookindia.com/international/strait-of-hormuz-ships-hit-rubio-iran-war-deadlock"
     },
     {
-      "tag": "Business",
-      "headline": "Capital One to buy Cars.com for about $993 million",
-      "summary": "Capital One, a major auto lender, agreed to pay $17 a share in cash for the online car marketplace. The deal is expected to close in the first quarter of 2027 and would give the bank a direct link to shoppers before they arrange financing.",
-      "source": "Stock Titan",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026"
-    },
-    {
       "tag": "US",
       "headline": "Defense bill stalls, surveillance law gets six more months",
-      "summary": "The Senate's 56-42 vote Sunday left the $1.15 trillion defense policy bill four votes short of advancing. Most Democrats sought limits on military action against Iran. Separately, senators voted 73-25 to renew the FISA Section 702 surveillance program for six months.",
+      "summary": "The Senate's 56-42 vote Sunday left the $1.15 trillion defense policy bill four votes short of advancing, as most Democrats sought limits on military action against Iran. Senators did vote 73-25 to extend the FISA Section 702 surveillance program for six months.",
       "source": "Democracy Now via Havana Times",
       "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/"
     },
     {
+      "tag": "Business",
+      "headline": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The auto lender will pay $17 a share in cash for the online car marketplace, a deal expected to close in the first quarter of 2027. It gives the bank a direct line to shoppers before they arrange financing.",
+      "source": "AP via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+    },
+    {
       "tag": "Kentucky",
       "headline": "Storms, then a sharp cooldown, arrive for Christmas travel",
-      "summary": "A cross-country storm is expected to hit Wednesday, likely the busiest air travel day of the season. Kentucky stays mild and dry through Tuesday, then faces storms with a low-end severe risk and a temperature drop of more than 30 degrees, according to forecasts reported this morning.",
+      "summary": "A cross-country storm is expected Wednesday, likely the busiest air travel day of the season. Kentucky stays mild and dry through Tuesday, then faces storms with a low-end severe risk and a temperature drop of more than 30 degrees.",
       "source": "CBS News / WKYT",
       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
     }
