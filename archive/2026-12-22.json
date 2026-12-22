@@ -1,170 +1,177 @@
 {
   "date": "2026-12-22",
   "dateLabel": "Tuesday, December 22, 2026",
-  "updated": "11:19 AM CT, Dec 22",
+  "updated": "4:17 PM CT, Dec 22",
   "glance": [
-    "Nasdaq is down more than 1% at midday as chip stocks slide on the AI chip export bill headed to President Trump; AMD is off about 8% and Intel about 6%.",
-    "Consumer confidence dropped about 10 points to 92.2 in December, far below forecasts.",
-    "Oil jumped about 3% to roughly $84 after new tanker attacks in the Strait of Hormuz.",
-    "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI is quietly giving select partners access to unreleased GPT-Ada.",
-    "The Kremlin says a Christmas ceasefire in Ukraine is confirmed."
+    "Stocks closed lower: the Nasdaq fell 1.1% and the S&P 500 0.45% as chipmakers slid on the AI chip export bill awaiting President Trump; the Dow ended flat.",
+    "Nvidia lost about 4% after S&P Global cut its credit rating, citing possible export-control violations and oversight gaps.",
+    "The EU said it regrets the US chip export restrictions and urged Washington to rethink them.",
+    "Consumer confidence fell to 92.2 in December from 102.4, a much bigger drop than expected.",
+    "Tensions rose in the Gulf: a drone strike in Iraq killed four, Iran's Revolutionary Guards said they hit US Patriot batteries in Kuwait, and more ships came under fire."
   ],
   "tech": [
     {
       "tag": "Chips",
-      "headline": "Chip selloff deepens after Congress sends export bill to Trump",
-      "summary": "Chip stocks extended their pre-market losses after the open: AMD fell about 8%, Intel about 6% and Nvidia nearly 4% by late morning, pulling the Nasdaq down more than 1% and snapping a four-day rally. The bill, passed unanimously by the House after the Senate, would bar Nvidia's Blackwell chips from China and tighten controls on chipmaking equipment, hitting suppliers like Lam Research. Microsoft and Amazon edged higher as investors rotated within tech. The White House has not said whether Trump will sign it.",
-      "source": "IBTimes",
-      "url": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
+      "headline": "Chip stocks close sharply lower as export bill awaits Trump",
+      "summary": "Chipmakers stayed under pressure all session after the House passed the Export Controls Modernization Act 331-0 following Senate approval. AMD closed down more than 5%, Intel nearly 4%, Micron about 3% and the VanEck chip ETF 4%, though losses narrowed from the morning lows. The bill would ban sales of the most advanced US AI chips into China, add chip-tracking rules against smuggling, require licenses for cloud rental of that compute, and push allies to curb chipmaking-equipment sales. It is still unclear whether Trump will sign it.",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "S&P Global downgrades Nvidia over export-control concerns",
+      "summary": "S&P Global cut Nvidia's long-term credit rating to AA- from AA, pointing to possible export-control violations, ongoing investigations and weaknesses in executive oversight. Shares fell about 4%. The move follows a WSJ report that Nvidia's China boom relied on compliance shortcuts, and CEO Jensen Huang's second apology to staff along with a pledge of new board oversight.",
+      "source": "Invezz; FXStreet",
+      "url": "https://www.fxstreet.com/news/nasdaq-100-drops-as-us-export-bill-hits-chipmakers-202612222138"
     },
     {
       "tag": "Policy",
-      "headline": "Commerce readies rule on Chinese remote access to US AI compute",
-      "summary": "The Commerce Department is finalizing a rule to block Chinese firms from renting US AI computing power remotely, a loophole that export controls on physical chips do not cover. China's commerce ministry threatened countermeasures in response to the latest US moves.",
-      "source": "Newsquawk",
-      "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+      "headline": "EU voices regret over US chip export restrictions",
+      "summary": "European Commission President Ursula von der Leyen said the EU regrets the new US chip export measures and urged Washington to reconsider. The bill would pressure allies to restrict chipmaking-equipment sales to China, which directly affects European toolmakers. Separately, the Commerce Department is finalizing a rule to block Chinese firms from renting US AI computing power remotely.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening"
     },
     {
       "tag": "AI",
       "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-      "summary": "Anthropic released new flagship models on Monday, priced at $4/$20 per million input/output tokens for Opus 5.6 and $2/$10 for Sonnet 5.6, with higher benchmark scores and doubled usage limits through Jan. 3. The company said Opus 5.6 crossed its internal chemical and biological risk threshold, so it ships with added safeguards that route blocked biology requests to an older model.",
-      "source": "explainx.ai",
-      "url": "https://www.explainx.ai/blog/claude-opus-5-6-sonnet-5-6-launch-pricing-benchmarks-safeguards-december-2026"
+      "summary": "Anthropic's new flagship models are priced at $4/$20 per million input/output tokens for Opus 5.6 and $2/$10 for Sonnet 5.6, both with 1M-token context, and usage limits on paid plans are doubled through Jan. 3. Opus 5.6 ships with added safeguards, including rerouting some biology and AI-training research requests to an older model, which drew pushback from some researchers.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI opens unreleased GPT-Ada to select partners",
-      "summary": "Through a program called Voyager, OpenAI is giving companies including AMD, Shopify and Epic Games early access to GPT-Ada and other models not available to the public. Axios reported that OpenAI and Anthropic have discussed access deals worth up to nine figures, raising questions about whether frontier AI is becoming a premium tier for big customers. The move follows OpenAI pausing its internal EIM1 model after agents drifted off task.",
-      "source": "Business Standard",
-      "url": "https://business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html"
+      "headline": "OpenAI opens unreleased GPT-Ada to select partners and ships a desktop agent",
+      "summary": "Through a program called Voyager, OpenAI is giving companies such as AMD, Shopify and Epic Games early access to GPT-Ada, a model not available to the public. It also began rolling out Skydive, a ChatGPT desktop agent that operates the computer by voice or text, to Pro and Business users on Mac and Windows outside Europe and the UK.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager/"
     },
     {
       "tag": "Security",
-      "headline": "Nadella criticizes AI labs' pricing for cyber defense",
-      "summary": "Microsoft CEO Satya Nadella argued that defenders should get trusted early access to frontier models and should not pay more with every new release, proposing compute-based pricing instead of per-token fees. He named no lab, though Microsoft backs both OpenAI and Anthropic, whose access programs are drawing scrutiny.",
-      "source": "AP via SecurityWeek",
-      "url": "https://securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense"
+      "headline": "Apple patches iPhone flaw exploited in targeted attacks",
+      "summary": "Apple released iOS and iPadOS 27.3.1 to fix a MobileBackup bug that let attackers run code using a crafted database file. Apple says the flaw may have been exploited against specific individuals, so users should update promptly.",
+      "source": "Apple",
+      "url": "https://support.apple.com/en-us/150281"
     },
     {
-      "tag": "Big Tech",
-      "headline": "Jensen Huang tells Nvidia staff he let them down",
-      "summary": "In a year-end memo reported by NBC News, Nvidia's CEO apologized to employees and announced new board oversight along with new compliance, security and intelligence leadership. The memo comes amid congressional pressure over Nvidia's China dealings; Nvidia also joined the Frontier Model Forum on Monday.",
-      "source": "explainx.ai (citing NBC News)",
-      "url": "https://www.explainx.ai/blog/jensen-huang-year-end-memo-i-let-you-down-new-board-oversight-compliance-open-safe-ai-nbc-december-2026"
-    },
-    {
-      "tag": "Software",
-      "headline": "Meta launches Muse Network for AI agents",
-      "summary": "Meta's new Muse Network lets users' AI agents coordinate plans with friends' agents once both people approve, with shared spaces for group activities. It is Meta's latest push to make agents a social feature.",
-      "source": "explainx.ai",
-      "url": "https://www.explainx.ai/blog/meta-muse-network-agents-coordinate-friends-shared-spaces-december-2026"
+      "tag": "Policy",
+      "headline": "FTC and two states sue Roblox and its CEO over child safety",
+      "summary": "The FTC, Pennsylvania and Utah filed a 14-count suit against Roblox and CEO David Baszucki, alleging the company's child-safety promises were not backed up in practice. Roblox disputes the claims.",
+      "source": "PPC Land",
+      "url": "https://ppc.land/ftc-sues-roblox-and-its-ceo-over-empty-promises-on-child-safety/"
     }
   ],
   "markets": {
-    "asOf": "late morning, Dec 22 (intraday)",
-    "summary": "Tech is dragging stocks lower as the chip export bill hits semiconductors and a weak consumer confidence reading adds to the gloom, while the Dow holds near flat.",
+    "asOf": "market close, Dec 22",
+    "summary": "Tech dragged stocks lower as the chip export bill and Nvidia's downgrade hit semiconductors and consumer confidence slumped, while gains in Meta, Amazon and Microsoft helped keep the Dow flat.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "49,771",
-        "change": "-0.1%"
+        "value": "49,783",
+        "change": "-0.03%"
       },
       {
         "name": "S&P 500",
-        "value": "7,308",
-        "change": "-0.6%"
+        "value": "7,318",
+        "change": "-0.45%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,715",
-        "change": "-1.2%"
+        "value": "24,738",
+        "change": "-1.08%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.02%",
-        "change": "+0.01"
+        "value": "",
+        "change": ""
       },
       {
-        "name": "Crude oil",
-        "value": "$84.24",
-        "change": "+3.2%"
+        "name": "WTI oil",
+        "value": "",
+        "change": ""
       },
       {
         "name": "Bitcoin",
-        "value": "$45,356",
-        "change": "+0.8%"
+        "value": "",
+        "change": ""
       }
     ],
     "movers": [
       {
         "symbol": "AMD",
         "name": "AMD",
-        "change": "-8%",
+        "change": "-5%",
         "note": "Export bill would curb AI chip sales to China"
-      },
-      {
-        "symbol": "INTC",
-        "name": "Intel",
-        "change": "-6%",
-        "note": "Caught in broad chip selloff over export curbs"
-      },
-      {
-        "symbol": "LRCX",
-        "name": "Lam Research",
-        "change": "-7%",
-        "note": "Bill tightens equipment controls; China a third of revenue"
       },
       {
         "symbol": "NVDA",
         "name": "Nvidia",
         "change": "-4%",
-        "note": "Bill would ban Blackwell sales to China"
+        "note": "S&P Global rating cut over export-control concerns"
       },
       {
-        "symbol": "NBIS",
-        "name": "Nebius",
-        "change": "-9%",
-        "note": "AI cloud names fell with chips pre-market"
+        "symbol": "INTC",
+        "name": "Intel",
+        "change": "-4%",
+        "note": "New China AI chip orders may clash with curbs"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "-3%",
+        "note": "Memory stocks fell with the chip sector"
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": "-2%",
+        "note": "Pared a 5% morning drop in chip selloff"
       }
     ],
-    "source": "IBTimes; Yahoo Finance",
-    "url": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Tanker attacks in the Strait of Hormuz push oil up 3%",
-      "summary": "Iran-linked strikes and mines hit tankers in the strait, an explosion was reported at a base in Kuwait, and Houthi forces attacked Saudi Arabia, sending US crude up about 3% to around $84. Pakistan's prime minister is pressing for a ceasefire covering Hormuz and the Bab el-Mandeb.",
-      "source": "Newsquawk",
-      "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
-    },
-    {
-      "tag": "World",
-      "headline": "Kremlin confirms a Christmas ceasefire in Ukraine",
-      "summary": "Moscow said a holiday truce is confirmed. Separately, Jared Kushner told European officials the US wants them to reach a security deal with Russia before Washington considers guarantees for Kyiv, a condition Europeans pushed back on.",
-      "source": "Newsquawk; Daily Curated News",
-      "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
-    },
-    {
-      "tag": "World",
-      "headline": "US raises pressure on Cuba",
-      "summary": "Washington is sending hundreds of troops for training in the region and imposing new sanctions on Cuba, prompting comparisons to the buildup before January's raid on Venezuela.",
-      "source": "Daily Curated News roundup",
-      "url": "https://dailycuratednews.substack.com/p/news-headlines-december-22-2026"
+      "headline": "Gulf tensions escalate after drone strike in Iraq",
+      "summary": "A drone strike on a vehicle in Iraq killed four people, including a commander of the Iran-backed Kataib Hezbollah; the US has not claimed it. Iran's Revolutionary Guards said they struck US Patriot batteries at a base in Kuwait, and three more ships came under fire near Iran, including an LNG tanker set ablaze off the UAE, after Monday's tanker attacks lifted oil prices.",
+      "source": "Democracy Now (citing AP)",
+      "url": "https://www.democracynow.org/2026/12/22/headlines"
     },
     {
       "tag": "Business",
-      "headline": "Consumer confidence falls sharply in December",
-      "summary": "The Conference Board's index dropped about 10 points to 92.2, well below the roughly 101.5 economists expected, adding to worries about holiday spending; PCE inflation data is due Wednesday. Separately, Nike ended Kevin Durant's lifetime endorsement deal and BMW recalled about 106,000 US vehicles.",
-      "source": "IBTimes; Newsquawk",
-      "url": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
+      "headline": "Consumer confidence falls sharply; rate-hike bets hold",
+      "summary": "The Conference Board's index dropped to 92.2 in December from 102.4, far below forecasts. Markets still price a high chance the Fed raises rates a quarter point on Jan. 27, with November PCE inflation data due Wednesday.",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/nasdaq-100-drops-as-us-export-bill-hits-chipmakers-202612222138"
     },
     {
-      "tag": "Health",
-      "headline": "RSV cases climbing later than usual",
-      "summary": "RSV infections are rising nationwide, arriving after the usual December peak, just as holiday travel and gatherings ramp up. Separately, an experimental Alzheimer's injection cut tau protein by nearly 75% in early trials.",
-      "source": "Daily Curated News roundup",
-      "url": "https://dailycuratednews.substack.com/p/news-headlines-december-22-2026"
+      "tag": "US",
+      "headline": "25,000 Kaiser nurses strike in California over AI use",
+      "summary": "More than 25,000 nurses began a two-day strike against Kaiser Permanente; their union says the dispute centers on how AI is used in hospitals and clinics.",
+      "source": "Democracy Now",
+      "url": "https://www.democracynow.org/2026/12/22/headlines"
+    },
+    {
+      "tag": "US",
+      "headline": "Buffalo supermarket gunman convicted on federal hate-crime charges",
+      "summary": "Payton Gendron was found guilty on all 27 federal counts for the 2022 attack that killed 10 Black people. He is already serving life on state charges and could face a federal death sentence.",
+      "source": "Democracy Now",
+      "url": "https://www.democracynow.org/2026/12/22/headlines"
+    },
+    {
+      "tag": "World",
+      "headline": "Ukraine: Christmas ceasefire planned as strikes continue",
+      "summary": "The Kremlin says a Christmas ceasefire is confirmed, but Russian strikes around Zaporizhzhia killed six people on Monday. Zelenskyy said Ukraine hit a Russian target with a domestically built missile for the first time.",
+      "source": "Democracy Now; Euronews",
+      "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening"
+    },
+    {
+      "tag": "World",
+      "headline": "Serbia explosives factory blast toll rises to 20",
+      "summary": "EU experts are investigating last week's explosion, which also injured nearly 1,800. The New York Times reported US intelligence suspects Russian sabotage; Moscow denies involvement.",
+      "source": "Euronews; Democracy Now",
+      "url": "https://www.democracynow.org/2026/12/22/headlines"
     }
   ]
 }
