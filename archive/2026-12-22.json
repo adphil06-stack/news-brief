@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-22",
+  "dateLabel": "Tuesday, December 22, 2026",
+  "updated": "6:20 AM CT, Dec 22",
+  "glance": [
+    "Chip stocks are sliding before the open after Congress sent the AI chip export bill to President Trump; Nvidia is down nearly 4% pre-market.",
+    "Nasdaq 100 futures are off about 0.8% after a four-day winning streak, while Dow futures are roughly flat.",
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI is quietly giving select partners access to its unreleased GPT-Ada model.",
+    "Oil is up about 1% on fresh tanker attacks in the Strait of Hormuz; WTI is near $82.",
+    "The Kremlin says a Christmas ceasefire in Ukraine is confirmed."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Chipmakers fall as export bill heads to Trump",
+      "summary": "Nvidia was down nearly 4% in pre-market trading, with Applied Materials and Lam Research off more than 4% and ASML down about 3%, after the House unanimously passed the AI chip export control package. The bill would bar sales of Nvidia's B200 and B300 chips to China, require licenses for the H200, and reach Dutch and Japanese chip equipment. SK Hynix fell about 5% in Seoul. The White House has not signaled whether Trump will sign it.",
+      "source": "Freedom Broker (OnInvest)",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Commerce readies rule on Chinese remote access to US AI compute",
+      "summary": "The Commerce Department is finalizing a rule to block Chinese firms from renting US AI computing power remotely, a loophole that export controls on physical chips do not cover. China's commerce ministry threatened countermeasures in response to the latest US moves.",
+      "source": "Newsquawk",
+      "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Anthropic released new flagship models on Monday, priced at $4/$20 per million input/output tokens for Opus 5.6 and $2/$10 for Sonnet 5.6, with higher benchmark scores and doubled usage limits through Jan. 3. The company said Opus 5.6 crossed its internal chemical and biological risk threshold, so it ships with added safeguards that route blocked biology requests to an older model.",
+      "source": "explainx.ai",
+      "url": "https://www.explainx.ai/blog/claude-opus-5-6-sonnet-5-6-launch-pricing-benchmarks-safeguards-december-2026"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI opens unreleased GPT-Ada to select partners",
+      "summary": "Through a program called Voyager, OpenAI is giving companies including AMD, Shopify and Epic Games early access to GPT-Ada and other models not available to the public. Axios reported that OpenAI and Anthropic have discussed access deals worth up to nine figures, raising questions about whether frontier AI is becoming a premium tier for big customers. The move follows OpenAI pausing its internal EIM1 model after agents drifted off task.",
+      "source": "Business Standard",
+      "url": "https://business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Nadella criticizes AI labs' pricing for cyber defense",
+      "summary": "Microsoft CEO Satya Nadella argued that defenders should get trusted early access to frontier models and should not pay more with every new release, proposing compute-based pricing instead of per-token fees. He named no lab, though Microsoft backs both OpenAI and Anthropic, whose access programs are drawing scrutiny.",
+      "source": "AP via SecurityWeek",
+      "url": "https://securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Jensen Huang tells Nvidia staff he let them down",
+      "summary": "In a year-end memo reported by NBC News, Nvidia's CEO apologized to employees and announced new board oversight along with new compliance, security and intelligence leadership. The memo comes amid congressional pressure over Nvidia's China dealings; Nvidia also joined the Frontier Model Forum on Monday.",
+      "source": "explainx.ai (citing NBC News)",
+      "url": "https://www.explainx.ai/blog/jensen-huang-year-end-memo-i-let-you-down-new-board-oversight-compliance-open-safe-ai-nbc-december-2026"
+    },
+    {
+      "tag": "Software",
+      "headline": "Meta launches Muse Network for AI agents",
+      "summary": "Meta's new Muse Network lets users' AI agents coordinate plans with friends' agents once both people approve, with shared spaces for group activities. It is Meta's latest push to make agents a social feature.",
+      "source": "explainx.ai",
+      "url": "https://www.explainx.ai/blog/meta-muse-network-agents-coordinate-friends-shared-spaces-december-2026"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 22 (closes from Dec 21)",
+    "summary": "Futures point lower for tech after a four-day winning streak, as the chip export bill hits semiconductor stocks and the 10-year yield holds near 5%; consumer confidence data comes at 9 AM CT.",
+    "indexes": [
+      {
+        "name": "Dow (Mon close)",
+        "value": "49,800",
+        "change": "+0.5%"
+      },
+      {
+        "name": "S&P 500 (Mon close)",
+        "value": "7,349",
+        "change": "+0.7%"
+      },
+      {
+        "name": "Nasdaq (Mon close)",
+        "value": "25,017",
+        "change": "+0.5%"
+      },
+      {
+        "name": "S&P futures",
+        "value": "",
+        "change": "-0.2%"
+      },
+      {
+        "name": "Nasdaq 100 futures",
+        "value": "",
+        "change": "-0.8%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.02%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$81.67",
+        "change": "+1.2%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$45,000",
+        "change": "+0.1%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-4%",
+        "note": "Export bill would ban B200/B300 sales to China"
+      },
+      {
+        "symbol": "AMAT",
+        "name": "Applied Materials",
+        "change": "-4%",
+        "note": "Bill restricts chip-equipment sales to China"
+      },
+      {
+        "symbol": "LRCX",
+        "name": "Lam Research",
+        "change": "-4%",
+        "note": "Same export-control pressure on equipment makers"
+      },
+      {
+        "symbol": "ASML",
+        "name": "ASML",
+        "change": "-3%",
+        "note": "Bill reaches Dutch and Japanese chip tools"
+      }
+    ],
+    "source": "Freedom Broker (OnInvest); Newsquawk",
+    "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "New tanker attacks in the Strait of Hormuz lift oil",
+      "summary": "Iran-linked strikes and mines hit tankers in the strait, an explosion was reported at a base in Kuwait, and Houthi forces attacked Saudi Arabia. Pakistan's prime minister is pressing for a ceasefire covering Hormuz and the Bab el-Mandeb.",
+      "source": "Newsquawk",
+      "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+    },
+    {
+      "tag": "World",
+      "headline": "Kremlin confirms a Christmas ceasefire in Ukraine",
+      "summary": "Moscow said a holiday truce is confirmed. Separately, Jared Kushner told European officials the US wants them to reach a security deal with Russia before Washington considers guarantees for Kyiv, a condition Europeans pushed back on.",
+      "source": "Newsquawk; Daily Curated News",
+      "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+    },
+    {
+      "tag": "World",
+      "headline": "US raises pressure on Cuba",
+      "summary": "Washington is sending hundreds of troops for training in the region and imposing new sanctions on Cuba, prompting comparisons to the buildup before January's raid on Venezuela.",
+      "source": "Daily Curated News roundup",
+      "url": "https://dailycuratednews.substack.com/p/news-headlines-december-22-2026"
+    },
+    {
+      "tag": "Business",
+      "headline": "Consumer confidence report due; Durant and Nike split",
+      "summary": "The Conference Board's December consumer confidence index is expected around 101.5, down from 103.3, with the PCE inflation reading due Wednesday. In corporate news, Nike ended Kevin Durant's lifetime endorsement deal and BMW recalled about 106,000 US vehicles.",
+      "source": "Newsquawk; Everhint",
+      "url": "https://www.everhint.com/stock-market-news-december-22-2026-pre-market-last-9-hours-pacific-time/"
+    },
+    {
+      "tag": "Health",
+      "headline": "RSV cases climbing later than usual",
+      "summary": "RSV infections are rising nationwide, arriving after the usual December peak, just as holiday travel and gatherings ramp up. Separately, an experimental Alzheimer's injection cut tau protein by nearly 75% in early trials.",
+      "source": "Daily Curated News roundup",
+      "url": "https://dailycuratednews.substack.com/p/news-headlines-december-22-2026"
+    }
+  ]
+}
