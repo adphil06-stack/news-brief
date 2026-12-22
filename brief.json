@@ -1,21 +1,21 @@
 {
   "date": "2026-12-22",
   "dateLabel": "Tuesday, December 22, 2026",
-  "updated": "6:20 AM CT, Dec 22",
+  "updated": "11:19 AM CT, Dec 22",
   "glance": [
-    "Chip stocks are sliding before the open after Congress sent the AI chip export bill to President Trump; Nvidia is down nearly 4% pre-market.",
-    "Nasdaq 100 futures are off about 0.8% after a four-day winning streak, while Dow futures are roughly flat.",
-    "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI is quietly giving select partners access to its unreleased GPT-Ada model.",
-    "Oil is up about 1% on fresh tanker attacks in the Strait of Hormuz; WTI is near $82.",
+    "Nasdaq is down more than 1% at midday as chip stocks slide on the AI chip export bill headed to President Trump; AMD is off about 8% and Intel about 6%.",
+    "Consumer confidence dropped about 10 points to 92.2 in December, far below forecasts.",
+    "Oil jumped about 3% to roughly $84 after new tanker attacks in the Strait of Hormuz.",
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI is quietly giving select partners access to unreleased GPT-Ada.",
     "The Kremlin says a Christmas ceasefire in Ukraine is confirmed."
   ],
   "tech": [
     {
       "tag": "Chips",
-      "headline": "Chipmakers fall as export bill heads to Trump",
-      "summary": "Nvidia was down nearly 4% in pre-market trading, with Applied Materials and Lam Research off more than 4% and ASML down about 3%, after the House unanimously passed the AI chip export control package. The bill would bar sales of Nvidia's B200 and B300 chips to China, require licenses for the H200, and reach Dutch and Japanese chip equipment. SK Hynix fell about 5% in Seoul. The White House has not signaled whether Trump will sign it.",
-      "source": "Freedom Broker (OnInvest)",
-      "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"
+      "headline": "Chip selloff deepens after Congress sends export bill to Trump",
+      "summary": "Chip stocks extended their pre-market losses after the open: AMD fell about 8%, Intel about 6% and Nvidia nearly 4% by late morning, pulling the Nasdaq down more than 1% and snapping a four-day rally. The bill, passed unanimously by the House after the Senate, would bar Nvidia's Blackwell chips from China and tighten controls on chipmaking equipment, hitting suppliers like Lam Research. Microsoft and Amazon edged higher as investors rotated within tech. The White House has not said whether Trump will sign it.",
+      "source": "IBTimes",
+      "url": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
     },
     {
       "tag": "Policy",
@@ -61,84 +61,80 @@
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 22 (closes from Dec 21)",
-    "summary": "Futures point lower for tech after a four-day winning streak, as the chip export bill hits semiconductor stocks and the 10-year yield holds near 5%; consumer confidence data comes at 9 AM CT.",
+    "asOf": "late morning, Dec 22 (intraday)",
+    "summary": "Tech is dragging stocks lower as the chip export bill hits semiconductors and a weak consumer confidence reading adds to the gloom, while the Dow holds near flat.",
     "indexes": [
       {
-        "name": "Dow (Mon close)",
-        "value": "49,800",
-        "change": "+0.5%"
+        "name": "Dow",
+        "value": "49,771",
+        "change": "-0.1%"
       },
       {
-        "name": "S&P 500 (Mon close)",
-        "value": "7,349",
-        "change": "+0.7%"
+        "name": "S&P 500",
+        "value": "7,308",
+        "change": "-0.6%"
       },
       {
-        "name": "Nasdaq (Mon close)",
-        "value": "25,017",
-        "change": "+0.5%"
-      },
-      {
-        "name": "S&P futures",
-        "value": "",
-        "change": "-0.2%"
-      },
-      {
-        "name": "Nasdaq 100 futures",
-        "value": "",
-        "change": "-0.8%"
+        "name": "Nasdaq",
+        "value": "24,715",
+        "change": "-1.2%"
       },
       {
         "name": "10-yr yield",
         "value": "5.02%",
-        "change": ""
+        "change": "+0.01"
       },
       {
-        "name": "WTI oil",
-        "value": "$81.67",
-        "change": "+1.2%"
+        "name": "Crude oil",
+        "value": "$84.24",
+        "change": "+3.2%"
       },
       {
         "name": "Bitcoin",
-        "value": "$45,000",
-        "change": "+0.1%"
+        "value": "$45,356",
+        "change": "+0.8%"
       }
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "-4%",
-        "note": "Export bill would ban B200/B300 sales to China"
+        "symbol": "AMD",
+        "name": "AMD",
+        "change": "-8%",
+        "note": "Export bill would curb AI chip sales to China"
       },
       {
-        "symbol": "AMAT",
-        "name": "Applied Materials",
-        "change": "-4%",
-        "note": "Bill restricts chip-equipment sales to China"
+        "symbol": "INTC",
+        "name": "Intel",
+        "change": "-6%",
+        "note": "Caught in broad chip selloff over export curbs"
       },
       {
         "symbol": "LRCX",
         "name": "Lam Research",
-        "change": "-4%",
-        "note": "Same export-control pressure on equipment makers"
+        "change": "-7%",
+        "note": "Bill tightens equipment controls; China a third of revenue"
       },
       {
-        "symbol": "ASML",
-        "name": "ASML",
-        "change": "-3%",
-        "note": "Bill reaches Dutch and Japanese chip tools"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-4%",
+        "note": "Bill would ban Blackwell sales to China"
+      },
+      {
+        "symbol": "NBIS",
+        "name": "Nebius",
+        "change": "-9%",
+        "note": "AI cloud names fell with chips pre-market"
       }
     ],
-    "source": "Freedom Broker (OnInvest); Newsquawk",
-    "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"
+    "source": "IBTimes; Yahoo Finance",
+    "url": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "New tanker attacks in the Strait of Hormuz lift oil",
-      "summary": "Iran-linked strikes and mines hit tankers in the strait, an explosion was reported at a base in Kuwait, and Houthi forces attacked Saudi Arabia. Pakistan's prime minister is pressing for a ceasefire covering Hormuz and the Bab el-Mandeb.",
+      "headline": "Tanker attacks in the Strait of Hormuz push oil up 3%",
+      "summary": "Iran-linked strikes and mines hit tankers in the strait, an explosion was reported at a base in Kuwait, and Houthi forces attacked Saudi Arabia, sending US crude up about 3% to around $84. Pakistan's prime minister is pressing for a ceasefire covering Hormuz and the Bab el-Mandeb.",
       "source": "Newsquawk",
       "url": "https://newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
     },
@@ -158,10 +154,10 @@
     },
     {
       "tag": "Business",
-      "headline": "Consumer confidence report due; Durant and Nike split",
-      "summary": "The Conference Board's December consumer confidence index is expected around 101.5, down from 103.3, with the PCE inflation reading due Wednesday. In corporate news, Nike ended Kevin Durant's lifetime endorsement deal and BMW recalled about 106,000 US vehicles.",
-      "source": "Newsquawk; Everhint",
-      "url": "https://www.everhint.com/stock-market-news-december-22-2026-pre-market-last-9-hours-pacific-time/"
+      "headline": "Consumer confidence falls sharply in December",
+      "summary": "The Conference Board's index dropped about 10 points to 92.2, well below the roughly 101.5 economists expected, adding to worries about holiday spending; PCE inflation data is due Wednesday. Separately, Nike ended Kevin Durant's lifetime endorsement deal and BMW recalled about 106,000 US vehicles.",
+      "source": "IBTimes; Newsquawk",
+      "url": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
     },
     {
       "tag": "Health",
