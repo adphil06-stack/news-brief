@@ -1,15 +1,22 @@
 {
   "date": "2026-12-23",
   "dateLabel": "Wednesday, December 23, 2026",
-  "updated": "6:15 AM CT, Dec 23",
+  "updated": "11:16 AM CT, Dec 23",
   "glance": [
-    "Stock futures are steady to slightly higher ahead of November PCE inflation data at 7:30 AM CT; markets still price a January Fed rate hike.",
-    "The AI chip export bill sits on Trump's desk; he told the WSJ curbs should cover only Blackwell and newer chips, and China is reportedly weighing rare-earth retaliation.",
-    "Trump told Iran to effectively surrender or face a US decision in January, while saying no immediate strikes are planned.",
-    "A ransomware gang says it stole unreleased-product files from Apple and is threatening mass leaks.",
-    "Senate Armed Services will call Defense Secretary Hegseth to testify on the Iran war on Jan. 12."
+    "November PCE inflation came in at 3.8% year over year, a bit hotter than the 3.7% forecast; core held at 3.4%, keeping a January Fed rate hike in play.",
+    "Stocks edged up in early trading after a flat open, with rare-earth miners jumping on reports China may retaliate against the US chip export bill.",
+    "OpenAI released GPT-6.2 Cyber, a less-restricted model for vetted security red teams.",
+    "SpaceX completed its first full Starship 'double catch,' recovering both the booster and the upper stage at the tower.",
+    "The chip export bill still awaits Trump's signature; he says curbs should cover only Blackwell-class and newer chips."
   ],
   "tech": [
+    {
+      "tag": "AI",
+      "headline": "OpenAI loosens limits for security teams with GPT-6.2 Cyber",
+      "summary": "OpenAI released GPT-6.2 Cyber to selected organizations in its Daybreak Red program, a model built for offensive security testing that its main GPT-6.3 Astra model usually refuses. OpenAI says it beat Astra, Google's Gemini Titanium and Anthropic's Claude Mythos 5.2 on an exploit benchmark, though it used about twice the tokens. The company is also expanding its defensive Daybreak Blue program and piloting a cryptography track, while Microsoft's Satya Nadella warned about the rising cost of defending against each new frontier model.",
+      "source": "Dataconomy",
+      "url": "https://dataconomy.com/2026/12/23/openai-unveils-gpt-62-cyber-and-eases-security-model"
+    },
     {
       "tag": "Policy",
       "headline": "Chip export bill awaits Trump as he signals narrower curbs",
@@ -19,10 +26,17 @@
     },
     {
       "tag": "Chips",
-      "headline": "Nvidia steadies after credit downgrade on SpaceX chip report",
-      "summary": "Nvidia shares edged up about 0.7% in premarket trading after the New York Times reported SpaceX is on track to buy roughly $250 billion of Nvidia chips next year. The stock fell about 4% Tuesday after S&P Global cut its rating to AA- with a negative outlook, citing probes into internal controls and possible export-control violations. The Times also reported that Iranian drones have used Nvidia Jetson modules.",
-      "source": "Reuters via WTBX",
-      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+      "headline": "Nvidia flat to lower as chip stocks try to stabilize",
+      "summary": "Nvidia slipped about 0.3% in early trading after a 4% drop Tuesday, when S&P Global cut its credit rating to AA- with a negative outlook over internal-control probes and possible export-control violations. A New York Times report that SpaceX may buy roughly $250 billion of Nvidia chips next year briefly lifted shares premarket. The broader chip group was mixed, with Intel and Micron lower.",
+      "source": "Reuters via Shattered",
+      "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google DeepMind adds a real-time security guard for AI agents",
+      "summary": "DeepMind detailed an oversight agent that screens an AI agent's tool calls before they run and returns allow, ask or deny verdicts, mixing fixed rules, Safe Browsing lookups and selective model judgment. In red-team tests it cut successful prompt-injection attacks by more than half versus existing safeguards. It is rolling out in Google's Antigravity coding tool and in Gemini app code execution.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
       "tag": "Security",
@@ -32,13 +46,6 @@
       "url": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid"
     },
     {
-      "tag": "Security",
-      "headline": "W3C breached through its public HTML validator",
-      "summary": "An attacker got into the World Wide Web Consortium's network through a critical flaw in its HTML validation service and copied its database of hashed account passwords. W3C has forced a password reset for every account. Separately, JFrog found more than 8,000 malicious coding-agent 'skills' delivering a Windows infostealer, some boosted up a popular skills leaderboard.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    },
-    {
       "tag": "AI",
       "headline": "Meta sued over claims its Muse AI read Signal messages",
       "summary": "A California man filed a federal lawsuit alleging Meta's Muse assistant scanned his end-to-end encrypted Signal messages by reading Android push notifications, and also accessed health and financial records. The case, filed in the Northern District of California, adds to scrutiny of how deeply AI assistants reach into phones.",
@@ -46,91 +53,98 @@
       "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
     },
     {
-      "tag": "AI",
-      "headline": "New models keep arriving: Claude 5.6 and Reflection's gated Beam 2.0",
-      "summary": "Independent tests from Artificial Analysis put Anthropic's new Claude Opus 5.6 at the top of its intelligence index, matching Fable 5.2 at a fraction of the per-task cost, with pricing unchanged from 5.5. Reflection AI released an 839-billion-parameter Beam 2.0 Base model but, unlike its predecessor, put the weights behind a trusted-access program, promising an open release of the tuned model in early 2027.",
-      "source": "Artificial Analysis",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "tag": "Chips",
-      "headline": "AMD starts production of Zen 6 EPYC 9006 server chips",
-      "summary": "AMD said its EPYC 9006 SP8 processors, spanning 8 to 128 cores per socket, are now in production, with partner servers shipping in the first half of 2027. AMD claims up to 50% better performance per server dollar than a dual-socket Intel Xeon 6980P setup.",
-      "source": "AMD",
-      "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
+      "tag": "Security",
+      "headline": "W3C breached through its public HTML validator",
+      "summary": "An attacker got into the World Wide Web Consortium's network through a critical flaw in its HTML validation service and copied its database of hashed account passwords. W3C has forced a password reset for every account. Separately, JFrog found more than 8,000 malicious coding-agent 'skills' delivering a Windows infostealer, some boosted up a popular skills leaderboard.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
     }
   ],
   "markets": {
-    "asOf": "pre-market, ~5:30 AM ET, Dec 23",
-    "summary": "Futures are flat to slightly higher after Tuesday's chip-led selloff (S&P 500 closed at 7,315, down 0.47%; Dow 49,782, flat), as traders wait for November PCE inflation and watch the chip export bill.",
+    "asOf": "early trading, Dec 23 (intraday); oil and Bitcoin as of ~7 AM CT",
+    "summary": "Stocks opened flat and turned modestly higher after November PCE inflation ran slightly hot but core matched forecasts; oil fell as Trump said no immediate Iran strikes are planned. Markets close early Thursday and are shut Friday for Christmas.",
     "indexes": [
       {
-        "name": "Dow futures",
+        "name": "Dow",
         "value": "",
-        "change": "+0.3%"
+        "change": "+0.34%"
       },
       {
-        "name": "S&P 500 futures",
+        "name": "S&P 500",
         "value": "",
-        "change": "+0.1%"
+        "change": "+0.26%"
       },
       {
-        "name": "Nasdaq 100 futures",
+        "name": "Nasdaq",
         "value": "",
-        "change": "+0.04%"
+        "change": "+0.34%"
       },
       {
         "name": "10-yr yield",
-        "value": "~5%",
-        "change": ""
+        "value": "5.02%",
+        "change": "+0.01"
       },
       {
         "name": "WTI oil",
-        "value": "",
-        "change": "-1.7%"
+        "value": "$81.99",
+        "change": "-2.8%"
       },
       {
         "name": "Bitcoin",
-        "value": "",
-        "change": ""
+        "value": "$46,910",
+        "change": "+4.0%"
       }
     ],
     "movers": [
       {
         "symbol": "CRML",
         "name": "Critical Metals",
-        "change": "+11%",
+        "change": "+13.5%",
         "note": "Report China may curb rare-earth exports over chip bill"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth",
-        "change": "+6.6%",
+        "change": "+7%",
         "note": "Same rare-earth retaliation report"
       },
       {
         "symbol": "MP",
         "name": "MP Materials",
-        "change": "+5.6%",
+        "change": "+5.8%",
         "note": "Rare-earth rally on China report"
       },
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "+0.7%",
-        "note": "Report SpaceX plans about $250B of Nvidia chip purchases"
+        "symbol": "XRX",
+        "name": "Xerox",
+        "change": "+11.3%",
+        "note": "Fifth straight session of gains"
       },
       {
         "symbol": "KBH",
         "name": "KB Home",
-        "change": "-2.1%",
+        "change": "-3%",
         "note": "Lower fourth-quarter adjusted profit"
       }
     ],
-    "source": "Reuters via WTBX",
-    "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+    "source": "Reuters via Shattered; Yahoo Finance",
+    "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
   },
   "other": [
+    {
+      "tag": "Business",
+      "headline": "Fed's preferred inflation gauge runs slightly hot in November",
+      "summary": "The PCE price index rose 3.8% from a year earlier, above the 3.7% economists expected, though monthly inflation slowed; core PCE held at 3.4%, in line with forecasts. Third-quarter GDP growth was confirmed at a 4.3% annual rate. Futures markets still put better-than-even odds on a Fed rate hike in January.",
+      "source": "Reuters via Shattered",
+      "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+    },
+    {
+      "tag": "Science",
+      "headline": "SpaceX pulls off first full Starship double catch",
+      "summary": "After catching the Super Heavy booster on Monday, SpaceX caught the Starship upper stage with its launch tower on Tuesday following an orbital flight that deployed 24 Starlink satellites. Elon Musk called it the first full recovery of an orbital rocket, a key step toward rapid reuse.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/technology/double-catch-spacex-makes-spaceflight-history-with-first-full-starship-recovery-1.500793274"
+    },
     {
       "tag": "World",
       "headline": "Trump tells Iran to surrender or face a January decision",
@@ -151,20 +165,6 @@
       "summary": "Sen. Jack Reed, incoming chair of the Senate Armed Services Committee, said Defense Secretary Pete Hegseth must testify on the 10-month war, including the Hormuz blockade and planning for Iran's closure of the strait. Reed noted Congress has held no public hearing on the conflict.",
       "source": "Gulf News",
       "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
-    },
-    {
-      "tag": "Business",
-      "headline": "PCE inflation report due as Fed hike bets hold",
-      "summary": "November's PCE price index, the Fed's preferred inflation gauge, is out at 7:30 AM CT, with Reuters citing forecasts of 3.7% headline and 3.4% core year over year. Futures markets largely price a quarter-point rate hike in January.",
-      "source": "Reuters via WTBX",
-      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
-    },
-    {
-      "tag": "US",
-      "headline": "Congress passes ban on prediction-market bets on deaths and wars",
-      "summary": "The House approved the Death Bets Act, which bars prediction-market wagers on wars, terrorism and people's deaths, after controversy over such contracts during the Iran conflict.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
     },
     {
       "tag": "World",
