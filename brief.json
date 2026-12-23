@@ -1,15 +1,29 @@
 {
   "date": "2026-12-23",
   "dateLabel": "Wednesday, December 23, 2026",
-  "updated": "11:16 AM CT, Dec 23",
+  "updated": "4:15 PM CT, Dec 23",
   "glance": [
-    "November PCE inflation came in at 3.8% year over year, a bit hotter than the 3.7% forecast; core held at 3.4%, keeping a January Fed rate hike in play.",
-    "Stocks edged up in early trading after a flat open, with rare-earth miners jumping on reports China may retaliate against the US chip export bill.",
-    "OpenAI released GPT-6.2 Cyber, a less-restricted model for vetted security red teams.",
-    "SpaceX completed its first full Starship 'double catch,' recovering both the booster and the upper stage at the tower.",
-    "The chip export bill still awaits Trump's signature; he says curbs should cover only Blackwell-class and newer chips."
+    "Stocks closed higher, with the Dow back above 50,000 and the Nasdaq up 1.1%, as Nvidia rebounded 4.4% from Tuesday's slide.",
+    "Late in the session the US and China extended their trade truce six months to July 10, 2027, keeping China's rare-earth export curbs on hold.",
+    "The chip export bill is still unsigned; Trump told the WSJ it could set off a large-scale trade war.",
+    "November PCE inflation ran 3.8% year over year, slightly hotter than forecast, keeping a January Fed hike in play.",
+    "OpenAI released GPT-6.2 Cyber for vetted security red teams; SpaceX completed its first full Starship double catch."
   ],
   "tech": [
+    {
+      "tag": "Policy",
+      "headline": "US and China extend trade truce as chip bill sits unsigned",
+      "summary": "Treasury Secretary Scott Bessent and trade representative Jamieson Greer said just before the close that the US-China trade truce will run six more months, to July 10, 2027. That keeps China's suspension of sweeping rare-earth export controls in place past a January 10 deadline, after Beijing had threatened countermeasures over Congress's AI chip export bill. Trump has not signed that bill, which passed the House 331-0, and told the Wall Street Journal it could trigger a large-scale trade war; a veto would need two-thirds of each chamber to override.",
+      "source": "Stock Titan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia rebounds 4% after credit downgrade selloff",
+      "summary": "Nvidia closed up about 4.4%, recovering Tuesday's 4.6% drop, and a chip ETF rose 1.8%. The stock had fallen after S&P Global cut Nvidia's credit rating to AA- with a negative outlook over export-control and oversight concerns. A New York Times report that SpaceX could buy about $250 billion of Nvidia chips in 2027 added support, though shares remain more than 40% below their October high.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64411844/whats-going-on-with-nvidia-stock-wednesday-8"
+    },
     {
       "tag": "AI",
       "headline": "OpenAI loosens limits for security teams with GPT-6.2 Cyber",
@@ -18,18 +32,11 @@
       "url": "https://dataconomy.com/2026/12/23/openai-unveils-gpt-62-cyber-and-eases-security-model"
     },
     {
-      "tag": "Policy",
-      "headline": "Chip export bill awaits Trump as he signals narrower curbs",
-      "summary": "Congress sent Trump a bipartisan package, passed 331-0 in the House, that restricts advanced AI chip exports to China, Iran, Cuba and North Korea and adds chip-tracking rules. Asked whether he will sign, Trump said 'we'll see,' and told the Wall Street Journal the limits should apply only to Nvidia's Blackwell and future top-end chips. Reuters reports Beijing is weighing broad new rare-earth export restrictions in response, sending rare-earth stocks sharply higher before the open.",
-      "source": "Reuters via WTBX",
-      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia flat to lower as chip stocks try to stabilize",
-      "summary": "Nvidia slipped about 0.3% in early trading after a 4% drop Tuesday, when S&P Global cut its credit rating to AA- with a negative outlook over internal-control probes and possible export-control violations. A New York Times report that SpaceX may buy roughly $250 billion of Nvidia chips next year briefly lifted shares premarket. The broader chip group was mixed, with Intel and Micron lower.",
-      "source": "Reuters via Shattered",
-      "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+      "tag": "Gadgets",
+      "headline": "Tesla hands over first Cybercab to a private buyer",
+      "summary": "Tesla delivered its first Cybercab robotaxi to a private owner in Austin, priced at $29,990 plus a $299 monthly fee, and reportedly applied for a California DMV permit to test driverless Robotaxi vehicles. Tesla shares edged up about 0.5%.",
+      "source": "Vista Partners",
+      "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
     },
     {
       "tag": "AI",
@@ -51,100 +58,79 @@
       "summary": "A California man filed a federal lawsuit alleging Meta's Muse assistant scanned his end-to-end encrypted Signal messages by reading Android push notifications, and also accessed health and financial records. The case, filed in the Northern District of California, adds to scrutiny of how deeply AI assistants reach into phones.",
       "source": "AI Weekly (Bloomberg Law)",
       "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
-    },
-    {
-      "tag": "Security",
-      "headline": "W3C breached through its public HTML validator",
-      "summary": "An attacker got into the World Wide Web Consortium's network through a critical flaw in its HTML validation service and copied its database of hashed account passwords. W3C has forced a password reset for every account. Separately, JFrog found more than 8,000 malicious coding-agent 'skills' delivering a Windows infostealer, some boosted up a popular skills leaderboard.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
     }
   ],
   "markets": {
-    "asOf": "early trading, Dec 23 (intraday); oil and Bitcoin as of ~7 AM CT",
-    "summary": "Stocks opened flat and turned modestly higher after November PCE inflation ran slightly hot but core matched forecasts; oil fell as Trump said no immediate Iran strikes are planned. Markets close early Thursday and are shut Friday for Christmas.",
+    "asOf": "market close, Dec 23",
+    "summary": "Stocks rose for the last full session before Christmas, led by chips, shrugging off hot PCE inflation; rare-earth names faded after the US-China truce extension and oil fell as Trump said no immediate Iran strikes are planned. Markets close early Thursday and are shut Friday.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "",
-        "change": "+0.34%"
+        "value": "50,106",
+        "change": "+0.65%"
       },
       {
         "name": "S&P 500",
-        "value": "",
-        "change": "+0.26%"
+        "value": "7,378",
+        "change": "+0.82%"
       },
       {
         "name": "Nasdaq",
-        "value": "",
-        "change": "+0.34%"
+        "value": "25,029",
+        "change": "+1.14%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.02%",
-        "change": "+0.01"
+        "value": "5.03%",
+        "change": "+0.02"
       },
       {
         "name": "WTI oil",
-        "value": "$81.99",
-        "change": "-2.8%"
+        "value": "$81.27",
+        "change": "-3.6%"
       },
       {
         "name": "Bitcoin",
-        "value": "$46,910",
-        "change": "+4.0%"
+        "value": "$46,893",
+        "change": "-2.3%"
       }
     ],
     "movers": [
       {
-        "symbol": "CRML",
-        "name": "Critical Metals",
-        "change": "+13.5%",
-        "note": "Report China may curb rare-earth exports over chip bill"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "+4.4%",
+        "note": "Rebound after Tuesday's downgrade-driven drop"
       },
       {
-        "symbol": "USAR",
-        "name": "USA Rare Earth",
-        "change": "+7%",
-        "note": "Same rare-earth retaliation report"
+        "symbol": "MDXG",
+        "name": "MiMedx",
+        "change": "+19.9%",
+        "note": "FTC cleared its Sanara MedTech acquisition"
+      },
+      {
+        "symbol": "CRML",
+        "name": "Critical Metals",
+        "change": "+14.3%",
+        "note": "Rare-earth rally; gains faded after truce extension"
+      },
+      {
+        "symbol": "HUBG",
+        "name": "Hub Group",
+        "change": "-11.6%",
+        "note": "Auditor EY won't stand for reappointment, citing governance concerns"
       },
       {
         "symbol": "MP",
         "name": "MP Materials",
-        "change": "+5.8%",
-        "note": "Rare-earth rally on China report"
-      },
-      {
-        "symbol": "XRX",
-        "name": "Xerox",
-        "change": "+11.3%",
-        "note": "Fifth straight session of gains"
-      },
-      {
-        "symbol": "KBH",
-        "name": "KB Home",
-        "change": "-3%",
-        "note": "Lower fourth-quarter adjusted profit"
+        "change": "-1.8%",
+        "note": "Reversed earlier gains on US-China truce news"
       }
     ],
-    "source": "Reuters via Shattered; Yahoo Finance",
-    "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+    "source": "Stock Titan; Vista Partners",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
   },
   "other": [
-    {
-      "tag": "Business",
-      "headline": "Fed's preferred inflation gauge runs slightly hot in November",
-      "summary": "The PCE price index rose 3.8% from a year earlier, above the 3.7% economists expected, though monthly inflation slowed; core PCE held at 3.4%, in line with forecasts. Third-quarter GDP growth was confirmed at a 4.3% annual rate. Futures markets still put better-than-even odds on a Fed rate hike in January.",
-      "source": "Reuters via Shattered",
-      "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
-    },
-    {
-      "tag": "Science",
-      "headline": "SpaceX pulls off first full Starship double catch",
-      "summary": "After catching the Super Heavy booster on Monday, SpaceX caught the Starship upper stage with its launch tower on Tuesday following an orbital flight that deployed 24 Starlink satellites. Elon Musk called it the first full recovery of an orbital rocket, a key step toward rapid reuse.",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/technology/double-catch-spacex-makes-spaceflight-history-with-first-full-starship-recovery-1.500793274"
-    },
     {
       "tag": "World",
       "headline": "Trump tells Iran to surrender or face a January decision",
@@ -160,6 +146,13 @@
       "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
     },
     {
+      "tag": "Business",
+      "headline": "Fed's preferred inflation gauge runs slightly hot in November",
+      "summary": "The PCE price index rose 3.8% from a year earlier, above the 3.7% expected; core PCE was 3.4%. Third-quarter GDP growth was confirmed at a 4.3% annual rate, while November new home sales fell to a 562,000 pace and durable goods orders dropped 1.6%. Futures still lean toward a Fed rate hike in January.",
+      "source": "Reuters via Shattered",
+      "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+    },
+    {
       "tag": "US",
       "headline": "Hegseth summoned to testify on Iran war Jan. 12",
       "summary": "Sen. Jack Reed, incoming chair of the Senate Armed Services Committee, said Defense Secretary Pete Hegseth must testify on the 10-month war, including the Hormuz blockade and planning for Iran's closure of the strait. Reed noted Congress has held no public hearing on the conflict.",
@@ -172,6 +165,13 @@
       "summary": "Russian ballistic missiles struck Kyiv overnight, damaging infrastructure and homes, and Moscow said it hit Ukrainian energy, transport and port sites, even as a holiday truce is planned.",
       "source": "Newsquawk via StockNow",
       "url": "https://stocknow.ai/en/breaking-news/t9shc5ktof7kytk7v80sc1ee/newsquawk-daily-european-opening-news-23rd-december-2026"
+    },
+    {
+      "tag": "Science",
+      "headline": "SpaceX pulls off first full Starship double catch",
+      "summary": "After catching the Super Heavy booster on Monday, SpaceX caught the Starship upper stage with its launch tower on Tuesday following an orbital flight that deployed 24 Starlink satellites. Elon Musk called it the first full recovery of an orbital rocket, a key step toward rapid reuse.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/technology/double-catch-spacex-makes-spaceflight-history-with-first-full-starship-recovery-1.500793274"
     }
   ]
 }
