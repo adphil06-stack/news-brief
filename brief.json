@@ -1,93 +1,93 @@
 {
-  "date": "2026-12-22",
-  "dateLabel": "Tuesday, December 22, 2026",
-  "updated": "4:17 PM CT, Dec 22",
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "updated": "6:15 AM CT, Dec 23",
   "glance": [
-    "Stocks closed lower: the Nasdaq fell 1.1% and the S&P 500 0.45% as chipmakers slid on the AI chip export bill awaiting President Trump; the Dow ended flat.",
-    "Nvidia lost about 4% after S&P Global cut its credit rating, citing possible export-control violations and oversight gaps.",
-    "The EU said it regrets the US chip export restrictions and urged Washington to rethink them.",
-    "Consumer confidence fell to 92.2 in December from 102.4, a much bigger drop than expected.",
-    "Tensions rose in the Gulf: a drone strike in Iraq killed four, Iran's Revolutionary Guards said they hit US Patriot batteries in Kuwait, and more ships came under fire."
+    "Stock futures are steady to slightly higher ahead of November PCE inflation data at 7:30 AM CT; markets still price a January Fed rate hike.",
+    "The AI chip export bill sits on Trump's desk; he told the WSJ curbs should cover only Blackwell and newer chips, and China is reportedly weighing rare-earth retaliation.",
+    "Trump told Iran to effectively surrender or face a US decision in January, while saying no immediate strikes are planned.",
+    "A ransomware gang says it stole unreleased-product files from Apple and is threatening mass leaks.",
+    "Senate Armed Services will call Defense Secretary Hegseth to testify on the Iran war on Jan. 12."
   ],
   "tech": [
     {
-      "tag": "Chips",
-      "headline": "Chip stocks close sharply lower as export bill awaits Trump",
-      "summary": "Chipmakers stayed under pressure all session after the House passed the Export Controls Modernization Act 331-0 following Senate approval. AMD closed down more than 5%, Intel nearly 4%, Micron about 3% and the VanEck chip ETF 4%, though losses narrowed from the morning lows. The bill would ban sales of the most advanced US AI chips into China, add chip-tracking rules against smuggling, require licenses for cloud rental of that compute, and push allies to curb chipmaking-equipment sales. It is still unclear whether Trump will sign it.",
-      "source": "Invezz",
-      "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks"
-    },
-    {
-      "tag": "Big Tech",
-      "headline": "S&P Global downgrades Nvidia over export-control concerns",
-      "summary": "S&P Global cut Nvidia's long-term credit rating to AA- from AA, pointing to possible export-control violations, ongoing investigations and weaknesses in executive oversight. Shares fell about 4%. The move follows a WSJ report that Nvidia's China boom relied on compliance shortcuts, and CEO Jensen Huang's second apology to staff along with a pledge of new board oversight.",
-      "source": "Invezz; FXStreet",
-      "url": "https://www.fxstreet.com/news/nasdaq-100-drops-as-us-export-bill-hits-chipmakers-202612222138"
-    },
-    {
       "tag": "Policy",
-      "headline": "EU voices regret over US chip export restrictions",
-      "summary": "European Commission President Ursula von der Leyen said the EU regrets the new US chip export measures and urged Washington to reconsider. The bill would pressure allies to restrict chipmaking-equipment sales to China, which directly affects European toolmakers. Separately, the Commerce Department is finalizing a rule to block Chinese firms from renting US AI computing power remotely.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening"
+      "headline": "Chip export bill awaits Trump as he signals narrower curbs",
+      "summary": "Congress sent Trump a bipartisan package, passed 331-0 in the House, that restricts advanced AI chip exports to China, Iran, Cuba and North Korea and adds chip-tracking rules. Asked whether he will sign, Trump said 'we'll see,' and told the Wall Street Journal the limits should apply only to Nvidia's Blackwell and future top-end chips. Reuters reports Beijing is weighing broad new rare-earth export restrictions in response, sending rare-earth stocks sharply higher before the open.",
+      "source": "Reuters via WTBX",
+      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
     },
     {
-      "tag": "AI",
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-      "summary": "Anthropic's new flagship models are priced at $4/$20 per million input/output tokens for Opus 5.6 and $2/$10 for Sonnet 5.6, both with 1M-token context, and usage limits on paid plans are doubled through Jan. 3. Opus 5.6 ships with added safeguards, including rerouting some biology and AI-training research requests to an older model, which drew pushback from some researchers.",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI opens unreleased GPT-Ada to select partners and ships a desktop agent",
-      "summary": "Through a program called Voyager, OpenAI is giving companies such as AMD, Shopify and Epic Games early access to GPT-Ada, a model not available to the public. It also began rolling out Skydive, a ChatGPT desktop agent that operates the computer by voice or text, to Pro and Business users on Mac and Windows outside Europe and the UK.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/voyager/"
+      "tag": "Chips",
+      "headline": "Nvidia steadies after credit downgrade on SpaceX chip report",
+      "summary": "Nvidia shares edged up about 0.7% in premarket trading after the New York Times reported SpaceX is on track to buy roughly $250 billion of Nvidia chips next year. The stock fell about 4% Tuesday after S&P Global cut its rating to AA- with a negative outlook, citing probes into internal controls and possible export-control violations. The Times also reported that Iranian drones have used Nvidia Jetson modules.",
+      "source": "Reuters via WTBX",
+      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
     },
     {
       "tag": "Security",
-      "headline": "Apple patches iPhone flaw exploited in targeted attacks",
-      "summary": "Apple released iOS and iPadOS 27.3.1 to fix a MobileBackup bug that let attackers run code using a crafted database file. Apple says the flaw may have been exploited against specific individuals, so users should update promptly.",
-      "source": "Apple",
-      "url": "https://support.apple.com/en-us/150281"
+      "headline": "Ransomware gang claims it stole Apple's unreleased-product files",
+      "summary": "A ransomware group says it took confidential Apple data, including files on new and unannounced products, and is threatening mass leaks unless it is paid. Apple has not confirmed a breach. The claim comes days after Apple patched an iPhone flaw exploited in targeted attacks.",
+      "source": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid"
     },
     {
-      "tag": "Policy",
-      "headline": "FTC and two states sue Roblox and its CEO over child safety",
-      "summary": "The FTC, Pennsylvania and Utah filed a 14-count suit against Roblox and CEO David Baszucki, alleging the company's child-safety promises were not backed up in practice. Roblox disputes the claims.",
-      "source": "PPC Land",
-      "url": "https://ppc.land/ftc-sues-roblox-and-its-ceo-over-empty-promises-on-child-safety/"
+      "tag": "Security",
+      "headline": "W3C breached through its public HTML validator",
+      "summary": "An attacker got into the World Wide Web Consortium's network through a critical flaw in its HTML validation service and copied its database of hashed account passwords. W3C has forced a password reset for every account. Separately, JFrog found more than 8,000 malicious coding-agent 'skills' delivering a Windows infostealer, some boosted up a popular skills leaderboard.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "tag": "AI",
+      "headline": "Meta sued over claims its Muse AI read Signal messages",
+      "summary": "A California man filed a federal lawsuit alleging Meta's Muse assistant scanned his end-to-end encrypted Signal messages by reading Android push notifications, and also accessed health and financial records. The case, filed in the Northern District of California, adds to scrutiny of how deeply AI assistants reach into phones.",
+      "source": "AI Weekly (Bloomberg Law)",
+      "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
+    },
+    {
+      "tag": "AI",
+      "headline": "New models keep arriving: Claude 5.6 and Reflection's gated Beam 2.0",
+      "summary": "Independent tests from Artificial Analysis put Anthropic's new Claude Opus 5.6 at the top of its intelligence index, matching Fable 5.2 at a fraction of the per-task cost, with pricing unchanged from 5.5. Reflection AI released an 839-billion-parameter Beam 2.0 Base model but, unlike its predecessor, put the weights behind a trusted-access program, promising an open release of the tuned model in early 2027.",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "tag": "Chips",
+      "headline": "AMD starts production of Zen 6 EPYC 9006 server chips",
+      "summary": "AMD said its EPYC 9006 SP8 processors, spanning 8 to 128 cores per socket, are now in production, with partner servers shipping in the first half of 2027. AMD claims up to 50% better performance per server dollar than a dual-socket Intel Xeon 6980P setup.",
+      "source": "AMD",
+      "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 22",
-    "summary": "Tech dragged stocks lower as the chip export bill and Nvidia's downgrade hit semiconductors and consumer confidence slumped, while gains in Meta, Amazon and Microsoft helped keep the Dow flat.",
+    "asOf": "pre-market, ~5:30 AM ET, Dec 23",
+    "summary": "Futures are flat to slightly higher after Tuesday's chip-led selloff (S&P 500 closed at 7,315, down 0.47%; Dow 49,782, flat), as traders wait for November PCE inflation and watch the chip export bill.",
     "indexes": [
       {
-        "name": "Dow",
-        "value": "49,783",
-        "change": "-0.03%"
+        "name": "Dow futures",
+        "value": "",
+        "change": "+0.3%"
       },
       {
-        "name": "S&P 500",
-        "value": "7,318",
-        "change": "-0.45%"
+        "name": "S&P 500 futures",
+        "value": "",
+        "change": "+0.1%"
       },
       {
-        "name": "Nasdaq",
-        "value": "24,738",
-        "change": "-1.08%"
+        "name": "Nasdaq 100 futures",
+        "value": "",
+        "change": "+0.04%"
       },
       {
         "name": "10-yr yield",
-        "value": "",
+        "value": "~5%",
         "change": ""
       },
       {
         "name": "WTI oil",
         "value": "",
-        "change": ""
+        "change": "-1.7%"
       },
       {
         "name": "Bitcoin",
@@ -97,81 +97,81 @@
     ],
     "movers": [
       {
-        "symbol": "AMD",
-        "name": "AMD",
-        "change": "-5%",
-        "note": "Export bill would curb AI chip sales to China"
+        "symbol": "CRML",
+        "name": "Critical Metals",
+        "change": "+11%",
+        "note": "Report China may curb rare-earth exports over chip bill"
+      },
+      {
+        "symbol": "USAR",
+        "name": "USA Rare Earth",
+        "change": "+6.6%",
+        "note": "Same rare-earth retaliation report"
+      },
+      {
+        "symbol": "MP",
+        "name": "MP Materials",
+        "change": "+5.6%",
+        "note": "Rare-earth rally on China report"
       },
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-4%",
-        "note": "S&P Global rating cut over export-control concerns"
+        "change": "+0.7%",
+        "note": "Report SpaceX plans about $250B of Nvidia chip purchases"
       },
       {
-        "symbol": "INTC",
-        "name": "Intel",
-        "change": "-4%",
-        "note": "New China AI chip orders may clash with curbs"
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "-3%",
-        "note": "Memory stocks fell with the chip sector"
-      },
-      {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": "-2%",
-        "note": "Pared a 5% morning drop in chip selloff"
+        "symbol": "KBH",
+        "name": "KB Home",
+        "change": "-2.1%",
+        "note": "Lower fourth-quarter adjusted profit"
       }
     ],
-    "source": "Invezz",
-    "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks"
+    "source": "Reuters via WTBX",
+    "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Gulf tensions escalate after drone strike in Iraq",
-      "summary": "A drone strike on a vehicle in Iraq killed four people, including a commander of the Iran-backed Kataib Hezbollah; the US has not claimed it. Iran's Revolutionary Guards said they struck US Patriot batteries at a base in Kuwait, and three more ships came under fire near Iran, including an LNG tanker set ablaze off the UAE, after Monday's tanker attacks lifted oil prices.",
-      "source": "Democracy Now (citing AP)",
-      "url": "https://www.democracynow.org/2026/12/22/headlines"
+      "headline": "Trump tells Iran to surrender or face a January decision",
+      "summary": "Speaking in Palm Beach after meeting Israeli Prime Minister Gadi Eisenkot, Trump said Iran's military is badly degraded and it must effectively give up or the US will make a decision, while saying no immediate strikes are planned. Iran's Revolutionary Guards threatened a crushing response after a drone strike in Iraq killed three IRGC members, and claimed a missile strike on a US Patriot site in Kuwait that the US has not confirmed.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
+    },
+    {
+      "tag": "World",
+      "headline": "More ships hit in the Gulf; UN reports progress on Hormuz plan",
+      "summary": "A Qatari LNG carrier was struck by an unidentified object with no injuries, US aircraft disabled a Panama-flagged ship trying to evade the blockade of Iranian ports, and Iran said two more tankers hit mines east of Hormuz. A UN official reported progress in Tehran on a mechanism to coordinate shipping through the strait, though it needs a political deal first.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
+    },
+    {
+      "tag": "US",
+      "headline": "Hegseth summoned to testify on Iran war Jan. 12",
+      "summary": "Sen. Jack Reed, incoming chair of the Senate Armed Services Committee, said Defense Secretary Pete Hegseth must testify on the 10-month war, including the Hormuz blockade and planning for Iran's closure of the strait. Reed noted Congress has held no public hearing on the conflict.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
     },
     {
       "tag": "Business",
-      "headline": "Consumer confidence falls sharply; rate-hike bets hold",
-      "summary": "The Conference Board's index dropped to 92.2 in December from 102.4, far below forecasts. Markets still price a high chance the Fed raises rates a quarter point on Jan. 27, with November PCE inflation data due Wednesday.",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/nasdaq-100-drops-as-us-export-bill-hits-chipmakers-202612222138"
+      "headline": "PCE inflation report due as Fed hike bets hold",
+      "summary": "November's PCE price index, the Fed's preferred inflation gauge, is out at 7:30 AM CT, with Reuters citing forecasts of 3.7% headline and 3.4% core year over year. Futures markets largely price a quarter-point rate hike in January.",
+      "source": "Reuters via WTBX",
+      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
     },
     {
       "tag": "US",
-      "headline": "25,000 Kaiser nurses strike in California over AI use",
-      "summary": "More than 25,000 nurses began a two-day strike against Kaiser Permanente; their union says the dispute centers on how AI is used in hospitals and clinics.",
-      "source": "Democracy Now",
-      "url": "https://www.democracynow.org/2026/12/22/headlines"
-    },
-    {
-      "tag": "US",
-      "headline": "Buffalo supermarket gunman convicted on federal hate-crime charges",
-      "summary": "Payton Gendron was found guilty on all 27 federal counts for the 2022 attack that killed 10 Black people. He is already serving life on state charges and could face a federal death sentence.",
-      "source": "Democracy Now",
-      "url": "https://www.democracynow.org/2026/12/22/headlines"
+      "headline": "Congress passes ban on prediction-market bets on deaths and wars",
+      "summary": "The House approved the Death Bets Act, which bars prediction-market wagers on wars, terrorism and people's deaths, after controversy over such contracts during the Iran conflict.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
     },
     {
       "tag": "World",
-      "headline": "Ukraine: Christmas ceasefire planned as strikes continue",
-      "summary": "The Kremlin says a Christmas ceasefire is confirmed, but Russian strikes around Zaporizhzhia killed six people on Monday. Zelenskyy said Ukraine hit a Russian target with a domestically built missile for the first time.",
-      "source": "Democracy Now; Euronews",
-      "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening"
-    },
-    {
-      "tag": "World",
-      "headline": "Serbia explosives factory blast toll rises to 20",
-      "summary": "EU experts are investigating last week's explosion, which also injured nearly 1,800. The New York Times reported US intelligence suspects Russian sabotage; Moscow denies involvement.",
-      "source": "Euronews; Democracy Now",
-      "url": "https://www.democracynow.org/2026/12/22/headlines"
+      "headline": "Russian missiles hit Kyiv ahead of planned Christmas ceasefire",
+      "summary": "Russian ballistic missiles struck Kyiv overnight, damaging infrastructure and homes, and Moscow said it hit Ukrainian energy, transport and port sites, even as a holiday truce is planned.",
+      "source": "Newsquawk via StockNow",
+      "url": "https://stocknow.ai/en/breaking-news/t9shc5ktof7kytk7v80sc1ee/newsquawk-daily-european-opening-news-23rd-december-2026"
     }
   ]
 }

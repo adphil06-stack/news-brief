@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "updated": "6:15 AM CT, Dec 23",
+  "glance": [
+    "Stock futures are steady to slightly higher ahead of November PCE inflation data at 7:30 AM CT; markets still price a January Fed rate hike.",
+    "The AI chip export bill sits on Trump's desk; he told the WSJ curbs should cover only Blackwell and newer chips, and China is reportedly weighing rare-earth retaliation.",
+    "Trump told Iran to effectively surrender or face a US decision in January, while saying no immediate strikes are planned.",
+    "A ransomware gang says it stole unreleased-product files from Apple and is threatening mass leaks.",
+    "Senate Armed Services will call Defense Secretary Hegseth to testify on the Iran war on Jan. 12."
+  ],
+  "tech": [
+    {
+      "tag": "Policy",
+      "headline": "Chip export bill awaits Trump as he signals narrower curbs",
+      "summary": "Congress sent Trump a bipartisan package, passed 331-0 in the House, that restricts advanced AI chip exports to China, Iran, Cuba and North Korea and adds chip-tracking rules. Asked whether he will sign, Trump said 'we'll see,' and told the Wall Street Journal the limits should apply only to Nvidia's Blackwell and future top-end chips. Reuters reports Beijing is weighing broad new rare-earth export restrictions in response, sending rare-earth stocks sharply higher before the open.",
+      "source": "Reuters via WTBX",
+      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia steadies after credit downgrade on SpaceX chip report",
+      "summary": "Nvidia shares edged up about 0.7% in premarket trading after the New York Times reported SpaceX is on track to buy roughly $250 billion of Nvidia chips next year. The stock fell about 4% Tuesday after S&P Global cut its rating to AA- with a negative outlook, citing probes into internal controls and possible export-control violations. The Times also reported that Iranian drones have used Nvidia Jetson modules.",
+      "source": "Reuters via WTBX",
+      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Ransomware gang claims it stole Apple's unreleased-product files",
+      "summary": "A ransomware group says it took confidential Apple data, including files on new and unannounced products, and is threatening mass leaks unless it is paid. Apple has not confirmed a breach. The claim comes days after Apple patched an iPhone flaw exploited in targeted attacks.",
+      "source": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid"
+    },
+    {
+      "tag": "Security",
+      "headline": "W3C breached through its public HTML validator",
+      "summary": "An attacker got into the World Wide Web Consortium's network through a critical flaw in its HTML validation service and copied its database of hashed account passwords. W3C has forced a password reset for every account. Separately, JFrog found more than 8,000 malicious coding-agent 'skills' delivering a Windows infostealer, some boosted up a popular skills leaderboard.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "tag": "AI",
+      "headline": "Meta sued over claims its Muse AI read Signal messages",
+      "summary": "A California man filed a federal lawsuit alleging Meta's Muse assistant scanned his end-to-end encrypted Signal messages by reading Android push notifications, and also accessed health and financial records. The case, filed in the Northern District of California, adds to scrutiny of how deeply AI assistants reach into phones.",
+      "source": "AI Weekly (Bloomberg Law)",
+      "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
+    },
+    {
+      "tag": "AI",
+      "headline": "New models keep arriving: Claude 5.6 and Reflection's gated Beam 2.0",
+      "summary": "Independent tests from Artificial Analysis put Anthropic's new Claude Opus 5.6 at the top of its intelligence index, matching Fable 5.2 at a fraction of the per-task cost, with pricing unchanged from 5.5. Reflection AI released an 839-billion-parameter Beam 2.0 Base model but, unlike its predecessor, put the weights behind a trusted-access program, promising an open release of the tuned model in early 2027.",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "tag": "Chips",
+      "headline": "AMD starts production of Zen 6 EPYC 9006 server chips",
+      "summary": "AMD said its EPYC 9006 SP8 processors, spanning 8 to 128 cores per socket, are now in production, with partner servers shipping in the first half of 2027. AMD claims up to 50% better performance per server dollar than a dual-socket Intel Xeon 6980P setup.",
+      "source": "AMD",
+      "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, ~5:30 AM ET, Dec 23",
+    "summary": "Futures are flat to slightly higher after Tuesday's chip-led selloff (S&P 500 closed at 7,315, down 0.47%; Dow 49,782, flat), as traders wait for November PCE inflation and watch the chip export bill.",
+    "indexes": [
+      {
+        "name": "Dow futures",
+        "value": "",
+        "change": "+0.3%"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "",
+        "change": "+0.1%"
+      },
+      {
+        "name": "Nasdaq 100 futures",
+        "value": "",
+        "change": "+0.04%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "~5%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "",
+        "change": "-1.7%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "CRML",
+        "name": "Critical Metals",
+        "change": "+11%",
+        "note": "Report China may curb rare-earth exports over chip bill"
+      },
+      {
+        "symbol": "USAR",
+        "name": "USA Rare Earth",
+        "change": "+6.6%",
+        "note": "Same rare-earth retaliation report"
+      },
+      {
+        "symbol": "MP",
+        "name": "MP Materials",
+        "change": "+5.6%",
+        "note": "Rare-earth rally on China report"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "+0.7%",
+        "note": "Report SpaceX plans about $250B of Nvidia chip purchases"
+      },
+      {
+        "symbol": "KBH",
+        "name": "KB Home",
+        "change": "-2.1%",
+        "note": "Lower fourth-quarter adjusted profit"
+      }
+    ],
+    "source": "Reuters via WTBX",
+    "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Trump tells Iran to surrender or face a January decision",
+      "summary": "Speaking in Palm Beach after meeting Israeli Prime Minister Gadi Eisenkot, Trump said Iran's military is badly degraded and it must effectively give up or the US will make a decision, while saying no immediate strikes are planned. Iran's Revolutionary Guards threatened a crushing response after a drone strike in Iraq killed three IRGC members, and claimed a missile strike on a US Patriot site in Kuwait that the US has not confirmed.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
+    },
+    {
+      "tag": "World",
+      "headline": "More ships hit in the Gulf; UN reports progress on Hormuz plan",
+      "summary": "A Qatari LNG carrier was struck by an unidentified object with no injuries, US aircraft disabled a Panama-flagged ship trying to evade the blockade of Iranian ports, and Iran said two more tankers hit mines east of Hormuz. A UN official reported progress in Tehran on a mechanism to coordinate shipping through the strait, though it needs a political deal first.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
+    },
+    {
+      "tag": "US",
+      "headline": "Hegseth summoned to testify on Iran war Jan. 12",
+      "summary": "Sen. Jack Reed, incoming chair of the Senate Armed Services Committee, said Defense Secretary Pete Hegseth must testify on the 10-month war, including the Hormuz blockade and planning for Iran's closure of the strait. Reed noted Congress has held no public hearing on the conflict.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
+    },
+    {
+      "tag": "Business",
+      "headline": "PCE inflation report due as Fed hike bets hold",
+      "summary": "November's PCE price index, the Fed's preferred inflation gauge, is out at 7:30 AM CT, with Reuters citing forecasts of 3.7% headline and 3.4% core year over year. Futures markets largely price a quarter-point rate hike in January.",
+      "source": "Reuters via WTBX",
+      "url": "https://wtbx.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+    },
+    {
+      "tag": "US",
+      "headline": "Congress passes ban on prediction-market bets on deaths and wars",
+      "summary": "The House approved the Death Bets Act, which bars prediction-market wagers on wars, terrorism and people's deaths, after controversy over such contracts during the Iran conflict.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
+    },
+    {
+      "tag": "World",
+      "headline": "Russian missiles hit Kyiv ahead of planned Christmas ceasefire",
+      "summary": "Russian ballistic missiles struck Kyiv overnight, damaging infrastructure and homes, and Moscow said it hit Ukrainian energy, transport and port sites, even as a holiday truce is planned.",
+      "source": "Newsquawk via StockNow",
+      "url": "https://stocknow.ai/en/breaking-news/t9shc5ktof7kytk7v80sc1ee/newsquawk-daily-european-opening-news-23rd-december-2026"
+    }
+  ]
+}
