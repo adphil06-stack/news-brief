@@ -1,21 +1,28 @@
 {
   "date": "2026-12-24",
   "dateLabel": "Thursday, December 24, 2026",
-  "updated": "6:22 AM CT, Dec 24",
+  "updated": "11:15 AM CT, Dec 24",
   "glance": [
-    "Stock futures are up about 0.3% after Wednesday's chip-led gains; markets close early at noon CT today and are shut Friday.",
-    "The AI chip export bill still awaits Trump's decision; he warned it could spark a trade war, and China is reportedly weighing broader rare-earth curbs.",
-    "Cloudflare says emergency calls to its attack-response team jumped about 3,000% this month, which it ties to AI-driven hacking.",
-    "A US-brokered Christmas truce between Russia and Ukraine took effect overnight after deadly strikes on Kyiv and Zaporizhzhia.",
-    "A huge storm is bringing flooding rain to the East Coast on Christmas Eve and a sharp cooldown for about 160 million people."
+    "Stocks are edging up about 0.2-0.3% in a shortened Christmas Eve session that ends at noon CT; markets are closed Friday.",
+    "Bitcoin is up about 6% today to near $50,000, its best day in weeks, lifting crypto stocks like Strategy and Coinbase.",
+    "Trump still hasn't said whether he'll sign the AI chip export bill, as Chinese tech giants pledge up to $22B in Intel AI chip orders.",
+    "A Christmas Eve storm is bringing flooding rain and flight delays to the East Coast ahead of a sharp cooldown.",
+    "The Russia-Ukraine Christmas truce is holding into Christmas Eve, with more holiday pauses planned."
   ],
   "tech": [
     {
       "tag": "Policy",
       "headline": "Chip export bill standoff deepens even as US-China truce is extended",
-      "summary": "Trump reportedly warned that the AI chip export bill Congress sent him could set off a large-scale trade war, and Axios reported he hinted at a veto. Reuters reports Beijing is weighing a broader rare-earth export ban and curbs on foreign chipmaking tools that contain Chinese rare earths if the bill becomes law. The standoff comes just after Washington and Beijing extended their trade truce six months, to July 10, keeping tariff caps and rare-earth supplies in place for now.",
+      "summary": "The AI chip export bill Congress passed 331-0 is still on Trump's desk; he has warned it could set off a large-scale trade war and has only said 'we'll see' about signing. Reuters reports Beijing is weighing a broader rare-earth export ban if it becomes law. Washington says the US-China trade truce now runs to July 10, though Beijing has not confirmed it.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Chinese tech giants pledge to buy up to $22B of Intel AI chips as Nvidia pauses",
+      "summary": "ByteDance, Alibaba and Tencent have committed to buy more than 2 million Intel AI accelerators worth as much as $22 billion, according to reports this week, as Nvidia's China shipments stall. The deal would make Intel a major AI chip supplier in China for the first time and lands squarely in the middle of the fight in Washington over export limits.",
+      "source": "South China Morning Post",
+      "url": "https://scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
     },
     {
       "tag": "Security",
@@ -25,13 +32,6 @@
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
     {
-      "tag": "Big Tech",
-      "headline": "SpaceX admits it capped Starlink speeds in Ukraine over drone use",
-      "summary": "SpaceX acknowledged for the first time that in October it imposed an 80-mph default speed limit on Ukraine's Starlink service, saying it suspected drone use not covered by its US Air Force contract. It later lifted the cap in Ukrainian-controlled areas. Ukraine's embassy says it was not warned beforehand and that some restrictions remain.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
-    },
-    {
       "tag": "AI",
       "headline": "Sam Altman calls for a new federal agency to oversee frontier AI",
       "summary": "OpenAI's CEO argued that today's AI models are smarter than people in some respects and that safety now needs direct federal attention. His proposed agency would focus on the handful of companies building the most powerful systems, building on a plan OpenAI pitched to Congress earlier this month.",
@@ -39,116 +39,118 @@
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
+      "tag": "Big Tech",
+      "headline": "SpaceX admits it capped Starlink speeds in Ukraine over drone use",
+      "summary": "SpaceX acknowledged for the first time that in October it imposed an 80-mph default speed limit on Ukraine's Starlink service, saying it suspected drone use not covered by its US Air Force contract. It later lifted the cap in Ukrainian-controlled areas. Ukraine's embassy says it was not warned beforehand and that some restrictions remain.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "SpaceX lands its first Starship 'double catch'",
+      "summary": "SpaceX used its launch tower to catch both the Super Heavy booster and the Starship upper stage on the same flight for the first time. Recovering both stages is the key step toward the fully reusable rocket Musk says will cut launch costs sharply and support Starlink and Moon missions.",
+      "source": "ABC7 (AP)",
+      "url": "https://abc7.com/post/spacex-scores-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/20188473/"
+    },
+    {
       "tag": "Startups",
       "headline": "Palo Alto Networks to buy AI security startup Terra for about $550M",
       "summary": "Palo Alto Networks agreed to acquire Terra Security, a two-year-old Israeli startup whose AI agents simulate cyberattacks to find weaknesses. The deal is reportedly worth about $550 million; Terra had raised $38 million. It extends a string of security acquisitions aimed at AI-era threats.",
       "source": "CTech",
       "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "Elon Musk said the first Cybercab, Tesla's $29,990 two-seat robotaxi with no steering wheel, went to an outside buyer in Austin. The vehicle remains under an NHTSA investigation over compliance with federal vehicle safety standards.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-    },
-    {
-      "tag": "Software",
-      "headline": "Roblox to pay $75 million to settle Texas child-safety suit",
-      "summary": "Roblox agreed to pay $75 million and adopt child-safety changes to resolve a lawsuit brought by the Texas attorney general in 2025. The reforms reportedly include expanded parental controls and stronger age verification. Separately, Singapore prosecutors plan to charge Megaspeed International, linked to the Nvidia chip-smuggling case, on Monday.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/roblox-agrees-pay-75-million-texas-child-safety-lawsuit-2026-12-23/"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 24 (futures as of 5:50 AM ET); closes from Dec 23",
-    "summary": "Futures are modestly higher in thin holiday trade after Wednesday's rally on the US-China truce extension and a chip rebound; markets close at noon CT today, are shut Friday, and traders still see a likely Fed hike in January.",
+    "asOf": "about 9:50 AM CT, Dec 24 (intraday; levels estimated from Wednesday's close)",
+    "summary": "Stocks are modestly higher in thin, shortened holiday trade on the extended US-China truce, while bitcoin jumps and oil slips on easing Iran strike risk.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,106",
-        "change": "+0.65%"
+        "value": "~50,250",
+        "change": "+0.3%"
       },
       {
         "name": "S&P 500",
-        "value": "7,378",
-        "change": "+0.82%"
+        "value": "~7,393",
+        "change": "+0.2%"
       },
       {
         "name": "Nasdaq",
-        "value": "25,029",
-        "change": "+1.14%"
-      },
-      {
-        "name": "Futures (all 3)",
-        "value": "",
+        "value": "~25,100",
         "change": "+0.3%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.02%",
+        "value": "5.03%",
         "change": ""
       },
       {
         "name": "WTI oil",
-        "value": "$81.33",
-        "change": "-0.1%"
+        "value": "$80.26",
+        "change": "-1.2%"
       },
       {
         "name": "Bitcoin",
-        "value": "",
-        "change": ""
+        "value": "$49,756",
+        "change": "+5.9%"
       }
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
+        "symbol": "MSTR",
+        "name": "Strategy",
         "change": "+4.4%",
-        "note": "Wednesday rebound after downgrade-driven selloff"
+        "note": "Premarket; rides bitcoin's jump toward $50,000"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "change": "+11%",
-        "note": "Wednesday bounce after worst two-day drop since November IPO"
+        "symbol": "COIN",
+        "name": "Coinbase",
+        "change": "+3.8%",
+        "note": "Premarket; crypto rally lifts trading platform"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth",
-        "change": "-7%",
-        "note": "After-hours; truce seen doing little for rare-earth independence"
+        "change": "-8%",
+        "note": "Premarket; truce extension eases China rare-earth supply fears"
       },
       {
         "symbol": "MP",
         "name": "MP Materials",
         "change": "-5%",
-        "note": "After-hours slide on same rare-earth comments"
+        "note": "Premarket; same rare-earth unwind after Wednesday's rally"
       },
       {
-        "symbol": "DIS",
-        "name": "Disney",
-        "change": "",
-        "note": "Hit four-year high on several price-target hikes"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-0.6%",
+        "note": "Premarket dip after Wednesday's 4.4% rebound"
       }
     ],
-    "source": "Stocktwits via TradingView; Investing.com",
-    "url": "https://in.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5772746"
+    "source": "AP via Spectrum News; TheStreet; Cointelegraph",
+    "url": "https://spectrumlocalnews.com/nys/central-ny/business/2026/12/24/u-s--stocks-tick-higher-christmas-eve"
   },
   "other": [
     {
+      "tag": "US",
+      "headline": "Christmas Eve storm soaks East Coast and snarls holiday flights",
+      "summary": "Heavy rain and gusty winds are spreading along the I-95 corridor today, with flash-flood risk from the Carolinas to New England, and AccuWeather expects thousands of flight delays and cancellations at eastern hubs. Temperatures drop at least 15 degrees across the eastern half of the country, including the Ohio and Tennessee valleys, by Christmas Day.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/travel/thousands-of-flight-delays-cancellations-expected-as-christmas-storm-hits-eastern-us-hubs/1977939"
+    },
+    {
       "tag": "World",
-      "headline": "Russia-Ukraine Christmas truce begins after a day of deadly strikes",
-      "summary": "The first of three US-brokered holiday truces took effect Wednesday evening and runs through Friday, with more planned around New Year and Orthodox Christmas. Hours earlier, Russian strikes killed at least 5 people in Kyiv and 11 in Zaporizhzhia; Zelenskyy wants the pauses extended to January 7, while Moscow has already alleged Ukrainian violations.",
+      "headline": "Russia-Ukraine Christmas truce holds into Christmas Eve",
+      "summary": "The first of three US-brokered holiday pauses took effect Wednesday evening and runs through Friday, with more planned around New Year and Orthodox Christmas. It followed Russian strikes that killed at least 16 people in Kyiv and Zaporizhzhia; Zelenskyy wants the pauses extended to January 7, and Moscow has already alleged Ukrainian violations.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     },
     {
-      "tag": "US",
-      "headline": "Christmas Eve storm brings East Coast flooding and a big chill",
-      "summary": "A storm spanning 35 states is spreading heavy rain from Florida to Maine today, with flash-flood risk along I-95 and wind gusts up to 60 mph in southern New England, after blizzard conditions in Iowa and a deadly tornado in East Texas. Temperatures drop at least 15 degrees across the eastern half of the country by Christmas Day, including the Ohio and Tennessee valleys.",
-      "source": "Fox Weather",
-      "url": "https://www.foxweather.com/weather-news/timeline-christmas-week-storm-disrupt-holiday-plans"
+      "tag": "World",
+      "headline": "Iran war: Trump signals a January decision as Gulf shipping attacks continue",
+      "summary": "Trump says Iran must effectively give in or the US will decide on next steps in January, while signaling no immediate strikes. Drone attacks on tankers near Basra continued Wednesday, but oil kept sliding Thursday as near-term strike risk faded.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
     },
     {
       "tag": "Business",
@@ -156,13 +158,6 @@
       "summary": "After November's PCE inflation came in at 3.8% (core 3.4%) and third-quarter growth was confirmed at 4.3%, CME FedWatch puts the odds of a January rate hike at about 86%. The 10-year Treasury yield sits just above 5%.",
       "source": "Stocktwits via TradingView",
       "url": "https://www.tradingview.com/news/stocktwits:36146d8c8094b:0-dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus/"
-    },
-    {
-      "tag": "World",
-      "headline": "Iran war: Trump signals a January decision as Gulf shipping attacks continue",
-      "summary": "Trump said this week Iran must effectively give up or the US will make a decision in January, while saying no immediate strikes are planned. More ships were hit in the Gulf, and oil fell more than 3% Wednesday on the reduced near-term strike risk.",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
     }
   ]
 }
