@@ -1,21 +1,21 @@
 {
   "date": "2026-12-25",
   "dateLabel": "Friday, December 25, 2026",
-  "updated": "6:16 AM CT, Dec 25",
+  "updated": "11:19 AM CT, Dec 25",
   "glance": [
     "Merry Christmas: US stock and bond markets are closed today and reopen Monday, Dec. 28.",
-    "China reportedly weighs a full rare-earth export ban if the US AI chip bill becomes law.",
+    "Trump has until Jan. 1 to act on the unanimous AI chip export bill; China weighs a rare-earth ban in response.",
     "USPS confirms a cyberattack as an AI-driven hacking wave hits firms on four continents.",
-    "The 48-hour Russia-Ukraine Christmas truce is holding through today.",
+    "The Russia-Ukraine Christmas truce is holding through today; Trump says no urgency on new Iran strikes.",
     "Stocks closed Christmas Eve higher, with the Dow above 50,500 after a roughly 2% weekly gain."
   ],
   "tech": [
     {
       "tag": "Policy",
-      "headline": "China reportedly weighs a total rare-earth export ban over US chip bill",
-      "summary": "Korean outlet Seoul Economic Daily reports Beijing is considering a full ban on rare-earth exports if the AI chip export bill Congress passed 331-0 becomes law, going beyond the broader curbs Reuters reported earlier in the week. Trump, who has warned the bill could spark a large trade war, still hasn't said whether he'll sign it, even as the US-China truce was extended to July 10. A ban would hit makers of EVs, phones, chips and defense hardware that rely on Chinese magnets and minerals.",
-      "source": "Seoul Economic Daily / Reuters via Techmeme",
-      "url": "https://www.techmeme.com/261223/p32"
+      "headline": "Trump faces Jan. 1 deadline on AI chip export bill as China weighs rare-earth ban",
+      "summary": "Trump has until January 1 to act on the Export Controls Modernization Act, which Congress passed 331-0 and which would block top AI chip sales to China, require chip tracking and press allies to curb chipmaking tool exports. He told the WSJ it could spark a large trade war and has only said 'we'll see' on signing; Democrats, who take control of Congress Jan. 3, signal they'd pass it again. Beijing is reportedly weighing a full rare-earth export ban if it becomes law, a threat to EV, phone, chip and defense supply chains.",
+      "source": "Reuters via Korea Times; Stock Analysis",
+      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
     },
     {
       "tag": "Security",
@@ -147,17 +147,10 @@
     },
     {
       "tag": "World",
-      "headline": "Trump rules out imminent Iran strikes as Gulf tanker attacks mount",
-      "summary": "After meeting Israeli Prime Minister Gadi Eisenkot, Trump said there was no immediate plan to strike Iran while warning Tehran to change course. Drone attacks have hit at least nine tankers off Iraq this week, which AFP says Iran is likely behind, and a bulk carrier was struck in the Gulf of Oman.",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
-    },
-    {
-      "tag": "World",
-      "headline": "Iran war: Trump signals a January decision as Gulf shipping attacks continue",
-      "summary": "Trump defended the US offensive against Iran and indicated a decision on next steps would come in January, while attacks on Gulf shipping continue and Tehran claims a strike on a US base in Kuwait.",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
+      "headline": "Trump says no urgency on new Iran strikes after meeting Israel's new PM",
+      "summary": "After hosting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, Trump said there is no rush to launch new strikes on Iran but the US stays ready to act, with a decision signaled for January. Attacks on tankers in Gulf shipping lanes have continued, keeping oil markets on edge.",
+      "source": "Anadolu Agency; Gulf News",
+      "url": "https://aa.com.tr/en/americas/trump-says-no-urgency-to-launch-new-strikes-on-iran/4169134"
     },
     {
       "tag": "World",
