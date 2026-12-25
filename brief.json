@@ -1,12 +1,12 @@
 {
   "date": "2026-12-25",
   "dateLabel": "Friday, December 25, 2026",
-  "updated": "11:19 AM CT, Dec 25",
+  "updated": "4:14 PM CT, Dec 25",
   "glance": [
-    "Merry Christmas: US stock and bond markets are closed today and reopen Monday, Dec. 28.",
+    "Merry Christmas: a quiet holiday news day; US stock and bond markets are closed and reopen Monday, Dec. 28.",
     "Trump has until Jan. 1 to act on the unanimous AI chip export bill; China weighs a rare-earth ban in response.",
-    "USPS confirms a cyberattack as an AI-driven hacking wave hits firms on four continents.",
-    "The Russia-Ukraine Christmas truce is holding through today; Trump says no urgency on new Iran strikes.",
+    "The Russia-Ukraine 48-hour Christmas truce runs through this evening, after heavy Russian strikes right before it began.",
+    "USPS confirms a cyberattack as an AI-driven hacking wave hits firms on four continents; Woolworths' online store stays down into 2027.",
     "Stocks closed Christmas Eve higher, with the Dow above 50,500 after a roughly 2% weekly gain."
   ],
   "tech": [
@@ -27,7 +27,7 @@
     {
       "tag": "Security",
       "headline": "AI hacking wave: Cloudflare response calls up 3,000% in December",
-      "summary": "Calls to Cloudflare's incident response team have jumped about 3,000% since Dec. 1, which it ties to attackers using autonomous AI tools. The FBI has said one such framework, Artex, can take intruders from first contact to privileged access in under three hours; Woolworths, Changi Airport and Sainsbury's are among December's victims. Palo Alto Networks is buying AI attack-simulation startup Terra Security for about $550 million.",
+      "summary": "Calls to Cloudflare's incident response team have jumped about 3,000% since Dec. 1, which it ties to attackers using autonomous AI tools. The FBI has said one such framework, Artex, can take intruders from first contact to privileged access in under three hours. Australia's Woolworths says its online shopping will stay offline into 2027 after December attacks, and Palo Alto Networks is buying AI attack-simulation startup Terra Security for about $550 million.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
@@ -62,7 +62,7 @@
   ],
   "markets": {
     "asOf": "market close, Dec 24 (markets closed Dec 25)",
-    "summary": "US markets are closed for Christmas; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500, while bitcoin rebounded to around $50,000.",
+    "summary": "US markets were closed for Christmas; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500. Bitcoin figure is from Dec. 24.",
     "indexes": [
       {
         "name": "Dow",
@@ -133,15 +133,15 @@
   "other": [
     {
       "tag": "World",
-      "headline": "Russia-Ukraine Christmas truce holds through Christmas Day",
-      "summary": "A 48-hour ceasefire that began at 2101 GMT on Christmas Eve runs through Friday evening, the first of three holiday pauses brokered after Trump's calls with both leaders; New Year and Orthodox Christmas truces follow. Zelenskyy says Ukraine will answer any violations and another prisoner swap is being prepared.",
+      "headline": "Russia-Ukraine Christmas truce runs through tonight after heavy pre-truce strikes",
+      "summary": "A 48-hour ceasefire that began at 2101 GMT on Christmas Eve runs through Friday evening, the first of three holiday pauses brokered after Trump's calls with both leaders; New Year and Orthodox Christmas truces follow. Russia launched a large wave of attacks in the hours before it took effect, and Zelenskyy says Ukraine will answer any violations while another prisoner swap is prepared.",
       "source": "Anadolu Agency",
       "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
     },
     {
       "tag": "US",
-      "headline": "Storm delays linger for Christmas Day travelers in the East",
-      "summary": "The storm that hit hubs in Atlanta, Charlotte, Washington, Philadelphia, New York and Boston was forecast to keep causing delays through Christmas Day. AAA expects more than 120 million Americans to travel between Dec. 23 and Jan. 3, nearly 8 million by air.",
+      "headline": "Holiday travel snarls ease slowly after East Coast and Midwest storms",
+      "summary": "Storms that hit hubs in Atlanta, Charlotte, Washington, Philadelphia, New York and Boston, plus blizzard conditions in the Midwest, kept causing delays into Christmas Day, with more winter weather possible for post-holiday travel. AAA expects more than 120 million Americans to travel between Dec. 23 and Jan. 3.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/travel/thousands-of-flight-delays-cancellations-expected-as-christmas-storm-hits-eastern-us-hubs/1977939"
     },
