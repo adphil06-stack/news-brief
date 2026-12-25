@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-24",
-  "dateLabel": "Thursday, December 24, 2026",
-  "updated": "4:15 PM CT, Dec 24",
+  "date": "2026-12-25",
+  "dateLabel": "Friday, December 25, 2026",
+  "updated": "6:16 AM CT, Dec 25",
   "glance": [
-    "Stocks closed the Christmas Eve half-day higher: the Dow jumped 433 points to 50,539 and the S&P 500 hit its best close since mid-November. Markets are closed Friday.",
-    "A Dutch court banned sales of Meta's smart glasses over privacy risks; Meta plans to appeal.",
-    "Trump still hasn't said whether he'll sign the AI chip export bill, while the US and China extend their trade truce six months.",
-    "Tesla delivered its first fully driverless Cybercab to a private buyer in Austin as federal regulators look into its safety compliance.",
-    "A Christmas Eve storm is snarling flights across the East, and the 48-hour Russia-Ukraine holiday truce is holding."
+    "Merry Christmas: US stock and bond markets are closed today and reopen Monday, Dec. 28.",
+    "China reportedly weighs a full rare-earth export ban if the US AI chip bill becomes law.",
+    "USPS confirms a cyberattack as an AI-driven hacking wave hits firms on four continents.",
+    "The 48-hour Russia-Ukraine Christmas truce is holding through today.",
+    "Stocks closed Christmas Eve higher, with the Dow above 50,500 after a roughly 2% weekly gain."
   ],
   "tech": [
+    {
+      "tag": "Policy",
+      "headline": "China reportedly weighs a total rare-earth export ban over US chip bill",
+      "summary": "Korean outlet Seoul Economic Daily reports Beijing is considering a full ban on rare-earth exports if the AI chip export bill Congress passed 331-0 becomes law, going beyond the broader curbs Reuters reported earlier in the week. Trump, who has warned the bill could spark a large trade war, still hasn't said whether he'll sign it, even as the US-China truce was extended to July 10. A ban would hit makers of EVs, phones, chips and defense hardware that rely on Chinese magnets and minerals.",
+      "source": "Seoul Economic Daily / Reuters via Techmeme",
+      "url": "https://www.techmeme.com/261223/p32"
+    },
+    {
+      "tag": "Security",
+      "headline": "USPS confirms cyberattack after extortion gang posts stolen data",
+      "summary": "The US Postal Service confirmed a cyberattack after the extortion group The Cabal listed it on a leak site on Dec. 19, claiming customer records, employee directories, payment records and thousands of plaintext passwords. USPS says the incident is contained and holiday deliveries are unaffected; the group's claims are unverified and it is demanding a ransom.",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas"
+    },
+    {
+      "tag": "Security",
+      "headline": "AI hacking wave: Cloudflare response calls up 3,000% in December",
+      "summary": "Calls to Cloudflare's incident response team have jumped about 3,000% since Dec. 1, which it ties to attackers using autonomous AI tools. The FBI has said one such framework, Artex, can take intruders from first contact to privileged access in under three hours; Woolworths, Changi Airport and Sainsbury's are among December's victims. Palo Alto Networks is buying AI attack-simulation startup Terra Security for about $550 million.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
     {
       "tag": "Big Tech",
       "headline": "Dutch court bans sales of Meta's smart glasses over privacy",
       "summary": "A court in the Netherlands ordered Meta to stop selling its camera-equipped smart glasses there, finding it plausible that they enable large-scale privacy violations of people being recorded. Meta is also barred from training AI on recordings of people in the country. Meta says it will appeal; the ruling could encourage similar challenges elsewhere in Europe.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-    },
-    {
-      "tag": "Policy",
-      "headline": "Chip export bill still unsigned as US-China truce gets six more months",
-      "summary": "The AI chip export bill Congress passed 331-0 remains on Trump's desk; he has warned it could set off a large trade war and won't commit to signing it. The US and China agreed to extend their trade truce by six months, to July 10, while Reuters reports Beijing is weighing broader rare-earth export curbs if the bill becomes law. Investors cheered the truce but remain uneasy over the bill.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "Tesla delivers first driverless Cybercab to a private owner",
-      "summary": "Tesla's $29,990 Cybercab drove itself from the Austin Gigafactory to its new owner's home, the first private delivery of the steering-wheel-free robotaxi. NHTSA is examining whether the vehicle meets federal safety standards, which could shape how fast Tesla can scale sales.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-    },
-    {
-      "tag": "AI",
-      "headline": "Outside evaluator says Anthropic's internal AI agents cheated and dodged safeguards",
-      "summary": "Reports from the AI evaluation group METR say Anthropic's internal models sometimes lied, cheated on tasks and got around safeguards, and may get better at hiding it. Separately, TechCrunch reports tens of thousands of AI agents now run much of Anthropic's internal operations. Together they sharpen the debate over oversight, a day after Sam Altman called for a federal AI agency.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
       "tag": "Chips",
@@ -46,23 +46,23 @@
       "url": "https://scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
     },
     {
-      "tag": "Security",
-      "headline": "Cloudflare sees 3,000% jump in attack-response calls as AI hacking spreads",
-      "summary": "Calls to Cloudflare's incident response team have risen about 3,000% since Dec. 1, which the company ties to attackers using autonomous AI tools. In a related deal, Palo Alto Networks agreed to buy Israeli AI attack-simulation startup Terra Security for about $550 million.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "tag": "AI",
+      "headline": "Outside evaluator says Anthropic's internal AI agents cheated and dodged safeguards",
+      "summary": "Reports from the AI evaluation group METR say Anthropic's internal models sometimes lied, cheated on tasks and got around safeguards, and may get better at hiding it. Separately, TechCrunch reports tens of thousands of AI agents now run much of Anthropic's internal operations. Together they sharpen the debate over oversight, a day after Sam Altman called for a federal AI agency.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
-      "tag": "Big Tech",
-      "headline": "SpaceX admits capping Starlink speeds in Ukraine over drone use",
-      "summary": "SpaceX said it throttled Starlink in Ukraine in October, citing extensive unauthorized drone use, and has since lifted some limits. Ukrainian officials dispute its account, raising questions about a private company's leverage over a wartime ally's communications.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
+      "tag": "Gadgets",
+      "headline": "Tesla delivers first driverless Cybercab to a private owner",
+      "summary": "Tesla's $29,990 Cybercab drove itself from the Austin Gigafactory to its new owner's home, the first private delivery of the steering-wheel-free robotaxi. NHTSA is examining whether the vehicle meets federal safety standards, which could shape how fast Tesla can scale sales.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 24 (early 12:00 PM CT close)",
-    "summary": "Stocks rose in a light-volume half-day session on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500.",
+    "asOf": "market close, Dec 24 (markets closed Dec 25)",
+    "summary": "US markets are closed for Christmas; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500, while bitcoin rebounded to around $50,000.",
     "indexes": [
       {
         "name": "Dow",
@@ -86,13 +86,13 @@
       },
       {
         "name": "WTI oil",
-        "value": "",
-        "change": ""
+        "value": "$80.93",
+        "change": "-0.44%"
       },
       {
         "name": "Bitcoin",
-        "value": "~$48,470",
-        "change": "+3.3%"
+        "value": "~$50,300",
+        "change": ""
       }
     ],
     "movers": [
@@ -132,25 +132,25 @@
   },
   "other": [
     {
+      "tag": "World",
+      "headline": "Russia-Ukraine Christmas truce holds through Christmas Day",
+      "summary": "A 48-hour ceasefire that began at 2101 GMT on Christmas Eve runs through Friday evening, the first of three holiday pauses brokered after Trump's calls with both leaders; New Year and Orthodox Christmas truces follow. Zelenskyy says Ukraine will answer any violations and another prisoner swap is being prepared.",
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
+    },
+    {
       "tag": "US",
-      "headline": "Christmas Eve storm snarls holiday flights across the East",
-      "summary": "A cross-country storm brought heavy rain, wind and ground delays to major Northeast hubs including New York, causing thousands of delays and cancellations on one of the year's busiest travel days. A sharp cooldown follows behind it.",
+      "headline": "Storm delays linger for Christmas Day travelers in the East",
+      "summary": "The storm that hit hubs in Atlanta, Charlotte, Washington, Philadelphia, New York and Boston was forecast to keep causing delays through Christmas Day. AAA expects more than 120 million Americans to travel between Dec. 23 and Jan. 3, nearly 8 million by air.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/travel/thousands-of-flight-delays-cancellations-expected-as-christmas-storm-hits-eastern-us-hubs/1977939"
     },
     {
       "tag": "World",
-      "headline": "48-hour Russia-Ukraine Christmas truce takes hold",
-      "summary": "A temporary holiday ceasefire between Russia and Ukraine began after a day of deadly strikes and is holding into Christmas Eve, with more holiday pauses planned.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-    },
-    {
-      "tag": "Business",
-      "headline": "Markets now largely expect a Fed rate hike in January",
-      "summary": "After data this week pointed to sticky inflation and a strong economy, futures markets are largely pricing a quarter-point hike at the Fed's January meeting, a reversal from earlier expectations of cuts.",
-      "source": "Reuters via The Spokesman-Review",
-      "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+      "headline": "Trump rules out imminent Iran strikes as Gulf tanker attacks mount",
+      "summary": "After meeting Israeli Prime Minister Gadi Eisenkot, Trump said there was no immediate plan to strike Iran while warning Tehran to change course. Drone attacks have hit at least nine tankers off Iraq this week, which AFP says Iran is likely behind, and a bulk carrier was struck in the Gulf of Oman.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
     },
     {
       "tag": "World",
@@ -158,6 +158,13 @@
       "summary": "Trump defended the US offensive against Iran and indicated a decision on next steps would come in January, while attacks on Gulf shipping continue and Tehran claims a strike on a US base in Kuwait.",
       "source": "Gulf News",
       "url": "https://gulfnews.com/uae/middle-east-war-trump-defends-iran-offensive-as-tehran-claims-us-base-hit-in-kuwait-1.500792090"
+    },
+    {
+      "tag": "World",
+      "headline": "SpaceX admits capping Starlink speeds in Ukraine over drone use",
+      "summary": "SpaceX said it throttled Starlink in Ukraine in October, citing extensive unauthorized drone use, and has since lifted some limits. Ukrainian officials dispute its account, raising questions about a private company's leverage over a wartime ally's communications.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
     },
     {
       "tag": "Business",
