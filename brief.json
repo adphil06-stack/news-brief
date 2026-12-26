@@ -1,13 +1,13 @@
 {
   "date": "2026-12-26",
   "dateLabel": "Saturday, December 26, 2026",
-  "updated": "11:14 AM CT, Dec 26",
+  "updated": "4:16 PM CT, Dec 26",
   "glance": [
-    "Russia hit Kyiv with ballistic missiles about an hour after the 48-hour Christmas truce ended, killing one and cutting power and water.",
-    "China warns of supply-chain 'chaos' and countermeasures as Trump says he will sign the unanimous AI chip export bill.",
-    "Coinbase says a deposit-processing bug let attackers take a small amount of company cash on Christmas; customer funds are safe.",
-    "Christmas storms grounded hundreds of flights in the Northeast and left 200,000+ without power.",
-    "Japan agreed to pay a record 1.66 trillion yen (about $10.25 billion) over five years to host US troops."
+    "Zelensky warns Russia is preparing a massive strike before New Year's after post-truce missiles left about 3,000 Kyiv apartment buildings without heat.",
+    "WSJ: North Korean hackers used American AI tools to build malware behind $400M+ in crypto thefts.",
+    "China threatens countermeasures as Trump says he will sign the unanimous AI chip export bill.",
+    "Coinbase says a deposit bug let attackers take some company cash on Christmas; customer funds safe.",
+    "Bitcoin slipped back below $49,000 Saturday as its Christmas pop above $50,000 faded; US markets reopen Monday."
   ],
   "tech": [
     {
@@ -19,10 +19,24 @@
     },
     {
       "tag": "Security",
+      "headline": "North Korean hackers used US AI tools to write malware, WSJ finds",
+      "summary": "A Wall Street Journal investigation says North Korean hacking crews leaned on American AI coding tools to build malware for a scheme that stole facial images, files and more than $400 million in crypto. It is a concrete example of mainstream AI assistants speeding up state-backed cybercrime, and adds pressure on AI firms to police how their tools are used.",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+    },
+    {
+      "tag": "Security",
       "headline": "Coinbase hit by Christmas Day exploit of a deposit bug",
       "summary": "Coinbase said attackers abused a deposit-processing bug to take a small amount of corporate cash, with no access to its systems or customer accounts. The company says the flaw was found Friday morning and fixed. An on-chain analyst flagged roughly $80 million in withdrawals swapped into ether and DAI, though Coinbase has not confirmed the loss amount or that link.",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+      "tag": "Software",
+      "headline": "Google uncovers year-old backdoor in Linux scheduling tool Anacron",
+      "summary": "Google researchers found a backdoor in the Anacron job scheduler that could give an attacker local root access; it reached pre-release Debian and the stable Ubuntu 26.10 release, and Kali Linux is also affected. Admins running those systems should watch for patched packages from their distribution, as it is another open-source supply-chain scare.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     },
     {
       "tag": "Security",
@@ -30,13 +44,6 @@
       "summary": "CSG is restoring its Forte payments service, which went down Dec. 17 in what the company later called a security incident. The outage disrupted rent, utility and other bill payments for customers across the US. Several applications are back, and CSG expects more customers to return through the holiday weekend, so some bill-pay portals may still be flaky.",
       "source": "PYMNTS",
       "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/"
-    },
-    {
-      "tag": "Security",
-      "headline": "South Korea's customs agency says suspected AI-driven hack exposed data on about 860,000 people",
-      "summary": "The Korea Customs Service disclosed a breach it believes was carried out with AI tools, the latest in a string of AI-assisted attacks on Korean banks and agencies this year. It adds to a December wave of AI-powered intrusions that has also hit USPS and retailers abroad.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25"
     },
     {
       "tag": "Big Tech",
@@ -62,7 +69,7 @@
   ],
   "markets": {
     "asOf": "market close, Dec 24 (markets closed Dec 25; reopen Mon, Dec 28)",
-    "summary": "US markets stay closed until Monday; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500. Bitcoin figure is from early Dec. 26 (24-hour change).",
+    "summary": "US markets are closed until Monday; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500. Bitcoin is as of Saturday morning, versus Friday's close.",
     "indexes": [
       {
         "name": "Dow",
@@ -91,8 +98,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": "$48,930",
-        "change": "-1.6%"
+        "value": "$48,900",
+        "change": "-2.0%"
       }
     ],
     "movers": [
@@ -127,16 +134,16 @@
         "note": "Chip stocks lagged; SOX index down 4.4% this week"
       }
     ],
-    "source": "Reuters via The Spokesman-Review; Cointelegraph (bitcoin)",
+    "source": "Reuters via The Spokesman-Review; FinanceFeeds (bitcoin)",
     "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Russia strikes Kyiv minutes after Christmas ceasefire expires",
-      "summary": "Ballistic missiles hit Kyiv about an hour after the 48-hour truce ended late Friday, damaging the Darnytsia power plant and an apartment block, killing one and injuring 13; parts of the city lost power and water. Moscow rejected Kyiv's request to extend the pause to Jan. 8; two more short truces are planned around New Year's and Orthodox Christmas.",
-      "source": "Meduza",
-      "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
+      "headline": "Zelensky warns of a massive Russian strike before New Year's after post-truce attack on Kyiv",
+      "summary": "Russian ballistic missiles hit Kyiv about an hour after the 48-hour Christmas truce ended, damaging the Darnytsia power plant and leaving at least 3,000 apartment buildings without heat. On Saturday Zelensky said Ukrainian intelligence indicates Moscow is readying another large attack in the last days of the year, even as more short ceasefires, including one around New Year's, are expected.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
     },
     {
       "tag": "US",
