@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-26",
+  "dateLabel": "Saturday, December 26, 2026",
+  "updated": "6:20 AM CT, Dec 26",
+  "glance": [
+    "Russia hit Kyiv with ballistic missiles about an hour after the 48-hour Christmas truce ended, killing one and cutting power and water.",
+    "China warns of supply-chain 'chaos' and countermeasures as Trump says he will sign the unanimous AI chip export bill.",
+    "Coinbase says a deposit-processing bug let attackers take a small amount of company cash on Christmas; customer funds are safe.",
+    "Christmas storms grounded hundreds of flights in the Northeast and left 200,000+ without power.",
+    "US markets are closed until Monday; bitcoin slipped back below $49,000."
+  ],
+  "tech": [
+    {
+      "tag": "Policy",
+      "headline": "China threatens countermeasures as Trump vows to sign AI chip export bill",
+      "summary": "Beijing's Commerce Ministry said the Export Controls Modernization Act would cause severe disruption to global supply chains and promised decisive countermeasures; Reuters earlier reported China is weighing a full rare-earth export cutoff. Trump told NBC he will not veto the bill, which passed the Senate by unanimous consent and the House 331-0. It locks in the ban on Nvidia Blackwell-class chip sales to China for at least 18 months and requires tracking of where exported chips end up. As of Christmas evening it was still unsigned, with a deadline around Jan. 1.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+    },
+    {
+      "tag": "Security",
+      "headline": "Coinbase hit by Christmas Day exploit of a deposit bug",
+      "summary": "Coinbase said attackers abused a deposit-processing bug to take a small amount of corporate cash, with no access to its systems or customer accounts. The company says the flaw was found Friday morning and fixed. An on-chain analyst flagged roughly $80 million in withdrawals swapped into ether and DAI, though Coinbase has not confirmed the loss amount or that link.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+      "tag": "Security",
+      "headline": "CSG Forte payments platform recovering after weeklong cyberattack outage",
+      "summary": "CSG is restoring its Forte payments service, which went down Dec. 17 in what the company later called a security incident. The outage disrupted rent, utility and other bill payments for customers across the US. Several applications are back, and CSG expects more customers to return through the holiday weekend, so some bill-pay portals may still be flaky.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/"
+    },
+    {
+      "tag": "Security",
+      "headline": "South Korea's customs agency says suspected AI-driven hack exposed data on about 860,000 people",
+      "summary": "The Korea Customs Service disclosed a breach it believes was carried out with AI tools, the latest in a string of AI-assisted attacks on Korean banks and agencies this year. It adds to a December wave of AI-powered intrusions that has also hit USPS and retailers abroad.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Amazon reportedly in talks to let OpenAI and Meta AI agents connect to its store",
+      "summary": "The Financial Times reports Amazon is negotiating to give outside AI shopping agents from OpenAI and Meta access to its marketplace. It follows Amazon's first such deal earlier this week with the personal agent Instinct, and marks a shift from blocking third-party bots to licensing them.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+    },
+    {
+      "tag": "AI",
+      "headline": "China to speed up data rules to support AI training",
+      "summary": "State broadcaster CCTV says Beijing will fast-track rules on how data can be used to train AI models, as China tries to keep pace with US labs under tightening chip restrictions.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Court filing shows Meta pays over $100 million a year to license news",
+      "summary": "A court filing indicates Meta is spending more than $100 million annually on news content, much of it tied to AI use. It suggests paid licensing is becoming a standard cost of building AI assistants.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Dec 24 (markets closed Dec 25; reopen Mon, Dec 28)",
+    "summary": "US markets stay closed until Monday; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping weekly gains of about 2% for the Dow and S&P 500. Bitcoin figure is from early Dec. 26 (24-hour change).",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.03%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$80.93",
+        "change": "-0.44%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$48,930",
+        "change": "-1.6%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "RGP",
+        "name": "Resources Connection",
+        "change": "+42.1%",
+        "note": "Announced a $74 million asset sale"
+      },
+      {
+        "symbol": "MSTR",
+        "name": "Strategy",
+        "change": "+7.3%",
+        "note": "Rode bitcoin's holiday rebound"
+      },
+      {
+        "symbol": "GNRC",
+        "name": "Generac",
+        "change": "+6.4%",
+        "note": "Rallied with broader market; storm season demand"
+      },
+      {
+        "symbol": "WYFI",
+        "name": "WhiteFiber",
+        "change": "-11.2%",
+        "note": "Revenue warning and $500 million shelf filing"
+      },
+      {
+        "symbol": "MRVL",
+        "name": "Marvell Technology",
+        "change": "-2.4%",
+        "note": "Chip stocks lagged; SOX index down 4.4% this week"
+      }
+    ],
+    "source": "Reuters via The Spokesman-Review; Cointelegraph (bitcoin)",
+    "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Russia strikes Kyiv minutes after Christmas ceasefire expires",
+      "summary": "Ballistic missiles hit Kyiv about an hour after the 48-hour truce ended late Friday, damaging the Darnytsia power plant and an apartment block, killing one and injuring 13; parts of the city lost power and water. Moscow rejected Kyiv's request to extend the pause to Jan. 8; two more short truces are planned around New Year's and Orthodox Christmas.",
+      "source": "Meduza",
+      "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
+    },
+    {
+      "tag": "US",
+      "headline": "Christmas storms snarl travel and knock out power in the Northeast",
+      "summary": "Storms grounded flights at New York-area airports, with more than 700 cancellations and 7,600 delays Thursday, flooded parts of New England and left 200,000+ customers without power. Two deaths were blamed on the weather, and New Jersey and Georgia declared emergencies.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
+    },
+    {
+      "tag": "World",
+      "headline": "Gulf attacks continue: Iraqi militia claims strike in Kuwait, Houthi drone downed near Riyadh",
+      "summary": "Iran-backed Kataeb Hezbollah claimed an attack in Kuwait, Kuwaiti air defenses intercepted drones, and the Saudi-led coalition said it destroyed a Houthi drone headed for Riyadh.",
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026"
+    },
+    {
+      "tag": "World",
+      "headline": "Pope Leo XIV warns about AI in Christmas address",
+      "summary": "The pope used his Christmas message to raise alarms about the risks of artificial intelligence, continuing a theme of his papacy.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25"
+    },
+    {
+      "tag": "Sports",
+      "headline": "Bears edge Packers 21-19 on Christmas to clinch a playoff spot",
+      "summary": "D'Andre Swift scored twice as Chicago secured a second straight postseason berth and the NFC North lead; his 14 touchdowns tie the franchise single-season record. The loss leaves Green Bay's playoff hopes slim.",
+      "source": "USA Today via Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-day-winners-losers-212400806.html"
+    }
+  ]
+}
