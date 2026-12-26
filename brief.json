@@ -1,13 +1,13 @@
 {
   "date": "2026-12-26",
   "dateLabel": "Saturday, December 26, 2026",
-  "updated": "6:20 AM CT, Dec 26",
+  "updated": "11:14 AM CT, Dec 26",
   "glance": [
     "Russia hit Kyiv with ballistic missiles about an hour after the 48-hour Christmas truce ended, killing one and cutting power and water.",
     "China warns of supply-chain 'chaos' and countermeasures as Trump says he will sign the unanimous AI chip export bill.",
     "Coinbase says a deposit-processing bug let attackers take a small amount of company cash on Christmas; customer funds are safe.",
     "Christmas storms grounded hundreds of flights in the Northeast and left 200,000+ without power.",
-    "US markets are closed until Monday; bitcoin slipped back below $49,000."
+    "Japan agreed to pay a record 1.66 trillion yen (about $10.25 billion) over five years to host US troops."
   ],
   "tech": [
     {
@@ -154,10 +154,10 @@
     },
     {
       "tag": "World",
-      "headline": "Pope Leo XIV warns about AI in Christmas address",
-      "summary": "The pope used his Christmas message to raise alarms about the risks of artificial intelligence, continuing a theme of his papacy.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25"
+      "headline": "Japan agrees to record payment for hosting US forces",
+      "summary": "Tokyo will raise its host-nation support by more than 50% to a record 1.66 trillion yen (about $10.25 billion) for fiscal 2027-2031, up from roughly 1.1 trillion yen. The deal follows pressure from Washington for allies to shoulder more of the cost of US bases amid tensions with China and North Korea.",
+      "source": "Korea Herald (Reuters)",
+      "url": "https://www.koreaherald.com/article/10980319"
     },
     {
       "tag": "Sports",
