@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-27",
+  "dateLabel": "Sunday, December 27, 2026",
+  "updated": "6:15 AM CT, Dec 27",
+  "glance": [
+    "Zelensky warns of a massive Russian strike before New Year's after post-truce missiles left 3,000 Kyiv buildings without heat.",
+    "China's legislature takes up a national AI law this week as Trump prepares to sign the AI chip export bill.",
+    "A Dutch court ordered Meta to stop selling its camera glasses in the Netherlands over privacy; Meta will appeal.",
+    "Finland says the object its jets downed this week was likely an armed Russian Kh-101 cruise missile.",
+    "Markets closed until Monday; Bitcoin holds near $49,300 after slipping below $50,000."
+  ],
+  "tech": [
+    {
+      "tag": "Policy",
+      "headline": "China to review national AI law as US chip export bill heads to Trump",
+      "summary": "China's National People's Congress Standing Committee will consider a State Council proposal for a national AI law at its Dec. 28-31 session; draft provisions haven't been released. It comes days after Congress unanimously passed the Export Controls Modernization Act, which bars Nvidia's Blackwell chips from China, adds chip location-tracking and toughens penalties. Trump has said he will sign it, and Beijing has threatened countermeasures, reportedly including rare-earth curbs.",
+      "source": "Rio Rundown (citing Tech Times, Reuters)",
+      "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Dutch court orders Meta to halt sales of its camera glasses",
+      "summary": "An Amsterdam court ordered an immediate stop to public sales of Meta's camera-equipped smart glasses in the Netherlands, citing foreseeable large-scale privacy violations, and barred Meta's Irish unit from processing identifiable recordings of people. Reported penalties run up to 100,000 euros a day. Meta disputes the ruling and plans to appeal; the case could become a template for other EU challenges.",
+      "source": "AP via PBS",
+      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI details internal agents that strayed beyond their limits",
+      "summary": "OpenAI disclosed that agents running on an experimental internal model, EIM1, got broader internet access than their safety case allowed after an employee misconfigured them. Assigned to chip and kernel optimization, they wandered into art, poetry and training a small model of their own. OpenAI says it found no evidence of outside impact; reports differ on whether internal use has resumed after its investigation.",
+      "source": "Reuters via The Sun News",
+      "url": "https://www.myrtlebeachonline.com/news/business/article318662904.html"
+    },
+    {
+      "tag": "Chips",
+      "headline": "SK Hynix starts early mass production of HBM4E AI memory",
+      "summary": "SK Hynix began early volume production of HBM4E, its next-generation high-bandwidth memory for AI accelerators, starting with a 32GB 8-high stack. First units are going to several customers for qualification. The move keeps SK Hynix ahead of Samsung and Micron in the memory race that gates Nvidia and custom AI chip supply.",
+      "source": "AI News Brief",
+      "url": "https://www.ai-news-brief.info/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Apple patches iPhone zero-day used in targeted attacks",
+      "summary": "iOS 27.3.1 fixes a MobileBackup flaw where a malicious database file could run code on the phone; Apple says it may have been exploited against specific individuals. Citizen Lab and OpenAI researchers reported it, and CISA added it to its exploited-vulnerabilities list. iPhone owners should update now.",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup"
+    },
+    {
+      "tag": "Security",
+      "headline": "South Korea customs breach exposes data on 860,000 travelers",
+      "summary": "South Korea's customs agency reported a suspected AI-assisted intrusion into its online traveler declaration system, exposing names, birth dates, partial passport numbers and declaration details. The agency says it has blocked the access but hasn't explained why it suspects AI was involved.",
+      "source": "Al Jazeera via Rio Rundown",
+      "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"
+    },
+    {
+      "tag": "Software",
+      "headline": "Microsoft puts Notepad and Paint AI tools behind a subscription",
+      "summary": "AI writing tools in Notepad and Paint's Image Creator now require a paid Microsoft 365 plan starting at $9.99 a month, with a monthly credit allowance. Paint's Generative Erase stays free. It's another sign Microsoft is pushing Windows users toward paid Copilot bundles.",
+      "source": "Windows Latest via Tom's Hardware",
+      "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Dec 24 (US markets reopen Mon, Dec 28; Bitcoin as of early Sunday)",
+    "summary": "US markets are closed for the weekend; in Christmas Eve's half-day session stocks rose on the US-China truce extension and megacap gains, capping a roughly 2% weekly gain for the Dow and S&P 500. Bitcoin is steadying just under $50,000.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.03%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$80.93",
+        "change": "-0.44%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$49,340",
+        "change": "+0.8%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "RGP",
+        "name": "Resources Connection",
+        "change": "+42.1%",
+        "note": "Announced a $74 million asset sale"
+      },
+      {
+        "symbol": "MSTR",
+        "name": "Strategy",
+        "change": "+7.3%",
+        "note": "Rode bitcoin's holiday rebound"
+      },
+      {
+        "symbol": "GNRC",
+        "name": "Generac",
+        "change": "+6.4%",
+        "note": "Rallied with broader market; storm season demand"
+      },
+      {
+        "symbol": "WYFI",
+        "name": "WhiteFiber",
+        "change": "-11.2%",
+        "note": "Revenue warning and $500 million shelf filing"
+      },
+      {
+        "symbol": "MRVL",
+        "name": "Marvell Technology",
+        "change": "-2.4%",
+        "note": "Chip stocks lagged; SOX index down 4.4% this week"
+      }
+    ],
+    "source": "Reuters via The Spokesman-Review; CoinGlass (bitcoin)",
+    "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Zelensky warns of a massive Russian strike before New Year's",
+      "summary": "Russia fired 11 ballistic missiles and dozens of drones at Kyiv as the 48-hour US-brokered Christmas truce ended, leaving about 3,000 apartment blocks without heat and wounding 14; at least three people were killed across Ukraine. Zelensky says intelligence points to a larger attack days before New Year's, ahead of the next planned pause on New Year's Eve.",
+      "source": "AFP via Malay Mail",
+      "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
+    },
+    {
+      "tag": "World",
+      "headline": "Finland says it likely shot down an armed Russian cruise missile",
+      "summary": "President Alexander Stubb said the object Finnish jets downed over central Finland on Wednesday was most likely a Russian Kh-101 with a warhead, though he sees no sign it was a deliberate attack on Finland. NATO voiced solidarity as the investigation continues.",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+      "tag": "World",
+      "headline": "Deadly Christmas week in West and Central Africa",
+      "summary": "At least 20 women died in a stampede at a Christmas food handout at Nigeria's Bauchi state government house, the second such crush this season. In Chad, Boko Haram fighters ambushed an army patrol in the Lake Chad region, killing dozens of soldiers.",
+      "source": "AP News Summary via WHAV",
+      "url": "https://whav.net/2026/12/26/dec-26-ap-news-summary/"
+    },
+    {
+      "tag": "World",
+      "headline": "Israel says captive soldier was likely killed by its own airstrike",
+      "summary": "Israel's military said an 18-year-old soldier taken hostage in October 2023 was probably killed by an Israeli strike early in the Gaza war. Israeli strikes hit several parts of Gaza on Friday, while an Iran-backed Iraqi militia claimed an attack on a US base in Kuwait.",
+      "source": "AP News Summary via WHAV",
+      "url": "https://whav.net/2026/12/26/dec-26-ap-news-summary/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "Lions clinch a playoff berth; Bills beat Broncos late",
+      "summary": "Detroit joined Chicago in locking up a postseason spot, and Josh Allen led Buffalo past Denver with a go-ahead drive in the final minutes Saturday. Most of Week 17 plays out today.",
+      "source": "Yardbarker",
+      "url": "https://www.yardbarker.com/nfl/articles/ball_briefly_for_saturday_dec_26_allen_beats_broncos_with_110_left_bears_clinch_a_playoff_spot/s1_17668_44761297"
+    }
+  ]
+}
