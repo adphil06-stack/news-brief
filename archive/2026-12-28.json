@@ -1,35 +1,49 @@
 {
   "date": "2026-12-28",
   "dateLabel": "Monday, December 28, 2026",
-  "updated": "11:15 AM CT, Dec 28",
+  "updated": "4:15 PM CT, Dec 28",
   "glance": [
-    "US F-35s hit Havana warehouses housing Cuban military drones overnight; Cuba says one person was hurt and has cut its remaining diplomatic ties with the US.",
-    "Stocks slip in early trading as chipmakers and cruise lines fall; Nasdaq down about 0.8%, Dow down about 0.3%.",
-    "Chip stocks keep sliding after Trump said he won't sign the AI chip export bill, which becomes law around Jan. 2 anyway.",
-    "AI-aided cyberattacks pile up: Chinese payment firms tighten controls, and Springer Nature takes systems offline after a Dec. 24 incident.",
+    "Stocks close slightly lower: Dow -0.1%, S&P 500 -0.2%, Nasdaq -0.4%, as chips and cruise lines lag and rare-earth stocks soar.",
+    "US F-35s struck Havana drone warehouses; Trump says more could follow, and Cuba cut its remaining diplomatic ties.",
+    "Chip export law curbing Blackwell sales to China takes effect around Jan. 2 without Trump's signature.",
+    "Cyberattacks keep coming: an estimated $85M taken via a Coinbase bug, AI-aided hits on Chinese payment firms, and a second Rogers breach.",
     "A powerful nor'easter that could become a 'bomb cyclone' threatens about 60 million people in 14 states."
   ],
   "tech": [
     {
       "tag": "Policy",
-      "headline": "Chip export law hits stocks; Singapore charges firm over Nvidia servers",
-      "summary": "Nvidia fell about 2%, AMD about 2.4% and Micron about 3% Monday morning after Trump said he won't sign the unanimously passed Export Controls Modernization Act, which still becomes law around Jan. 2 and bars top chips like Blackwell from China. Rare-earth miners such as USA Rare Earth and MP Materials jumped on bets that Beijing will retaliate with mineral curbs. Separately, Singapore filed charges accusing Megaspeed of conspiring to move 576 Nvidia H800 servers, worth about $162 million, a sign enforcement on chip diversion is tightening.",
-      "source": "Yahoo Finance; CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      "headline": "Chip stocks end lower as AI chip export law looms",
+      "summary": "Chipmakers lagged again Monday after Trump said he won't sign the Export Controls Modernization Act, which still becomes law around Jan. 2 and bars top chips like Nvidia's Blackwell from China; Nvidia, AMD and Micron each fell roughly 1.5% to 2%. Rare-earth stocks soared on reports Beijing is weighing mineral export curbs in response. Singapore also charged a firm, Megaspeed, over an alleged scheme to divert 576 Nvidia H800 servers.",
+      "source": "Reuters via Yahoo Finance; CNBC",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
     },
     {
       "tag": "Security",
-      "headline": "Chinese banks tighten payments after wave of AI-aided attacks",
-      "summary": "Chinese banks and payment companies are adding overnight transaction limits and other controls after hackers used AI tools on Christmas Eve to hit settlement accounts tied to more than 50 third-party payment firms, Bloomberg reports, citing Caixin. One firm lost several million yuan. It follows AI-assisted breaches at a Turkish crypto exchange and a Florida hospital system this month.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+      "headline": "Coinbase bug lets attackers drain an estimated $85 million",
+      "summary": "Attackers exploited a platform flaw to take corporate funds from about 40 Coinbase wallets, with losses estimated around $85.6 million, Check Point's weekly threat report says. Coinbase hasn't confirmed the figure but says the bug is patched and customer accounts were not affected. The same roundup flags a Japanese Digital Agency breach that may have exposed data on about 300,000 people.",
+      "source": "Check Point Research",
+      "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
     },
     {
       "tag": "Security",
-      "headline": "Orlando Health confirms attack using AI hacking tool ARTEX",
-      "summary": "Orlando Health took some IT systems offline after a Dec. 20 intrusion it says used the AI-powered attack tool ARTEX, forcing staff to fall back on paper records. Separately, academic publisher Springer Nature took publishing systems offline over a Dec. 24 cyber incident, saying it has seen no evidence research records were affected.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+      "headline": "AI-aided attacks pile up: Chinese payment firms, Orlando Health",
+      "summary": "Chinese banks and payment firms are adding overnight limits after AI-assisted attacks on Christmas Eve hit settlement accounts tied to more than 50 payment companies, Bloomberg reports. Orlando Health is still recovering from a Dec. 20 intrusion it says used the AI hacking tool ARTEX, and Ivanti suspended some cloud service environments over ARTEX abuse. Canada's Rogers also disclosed its second breach of 2026, exposing customer contact details and account numbers.",
+      "source": "Bloomberg; SecurityWeek",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Judge orders OpenAI to hand over documents in Apple suit",
+      "summary": "A federal judge partly granted Apple's request to force OpenAI and former Apple executive Tang Tan to produce documents in Apple's trade-secret lawsuit over the io hardware venture. Production covers 15 agreed search terms, mostly internal codenames, while Apple's other 41 terms were ruled too broad; both sides face a Jan. 4 deadline.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia's $118 billion in guarantees draws scrutiny",
+      "summary": "Nvidia's filings show up to $118 billion in exposure under outstanding guarantees, including about $105 billion of credit support for an Ohio data-center campus meant to serve OpenAI, though it has made no payments so far. S&P cut Nvidia's credit rating a notch to AA- last week, citing governance and internal controls, and CDS prices on heavy AI spenders like Oracle and Meta hit records. Separately, Jensen Huang says Nvidia will build its own frontier AI models.",
+      "source": "Dataconomy; Financial Times",
+      "url": "https://dataconomy.com/2026/12/28/nvidia-plans-frontier-ai-models-as-spacex-emerges-as-rival"
     },
     {
       "tag": "Security",
@@ -39,111 +53,97 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
     },
     {
-      "tag": "AI",
-      "headline": "Anthropic disables Claude Desktop module that profiled PCs",
-      "summary": "Anthropic says a module in its Claude Desktop app that collected information about users' computers was a test meant to catch account farms and resellers, that it did not read chats, and that it has been switched off. The episode drew criticism from developers over transparency in AI desktop apps.",
-      "source": "Techmeme (Addy Osmani on X)",
-      "url": "https://x.com/addyosmani/status/2137276318526148657"
-    },
-    {
       "tag": "Chips",
       "headline": "SK Hynix starts mass production of HBM4E memory early",
       "summary": "SK Hynix began mass-producing 8-layer, 32GB HBM4E high-bandwidth memory ahead of schedule, Bloomberg reports, as it races Samsung to supply next-generation AI accelerators. HBM supply has been one of the main bottlenecks for AI chips.",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
-    },
-    {
-      "tag": "AI",
-      "headline": "Cost of insuring AI borrowers' debt hits records",
-      "summary": "Credit default swap prices on Oracle, Meta, Nvidia and other heavy AI spenders reached record levels, the Financial Times reports, with Oracle's five-year CDS near 420 basis points. Morgan Stanley says trading in such contracts grew more than sixfold this year, showing how bond investors are hedging against the AI data-center borrowing binge.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
     }
   ],
   "markets": {
-    "asOf": "about 8:35 AM CT, Dec 28 (early session)",
-    "summary": "Stocks slip after the US strikes on Cuba and the chip export law, with chipmakers, cruise lines and airlines lower while rare-earth stocks and the VIX rise.",
+    "asOf": "market close, Dec 28",
+    "summary": "Stocks finished modestly lower after recovering most early losses, as the Cuba strikes and the chip export law weighed on chipmakers, travel stocks and crypto while rare-earth miners rallied.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,400",
-        "change": "-0.28%"
+        "value": "50,482",
+        "change": "-0.11%"
       },
       {
         "name": "S&P 500",
-        "value": "7,394",
-        "change": "-0.50%"
+        "value": "7,419",
+        "change": "-0.16%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,997",
-        "change": "-0.75%"
+        "value": "25,091",
+        "change": "-0.38%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.02%",
+        "value": "5.03%",
         "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$80.64",
-        "change": "-0.4%"
+        "value": "$80.08",
+        "change": "-1.1%"
       },
       {
         "name": "Bitcoin",
-        "value": "$48,535",
-        "change": "-2.6%"
+        "value": "$48,617",
+        "change": "-1.9%"
       }
     ],
     "movers": [
       {
-        "symbol": "NCLH",
-        "name": "Norwegian Cruise Line",
-        "change": "-5.1%",
-        "note": "Cruise and travel stocks fall after Cuba strikes"
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron Technology",
-        "change": "-3.2%",
-        "note": "Chip export law weighs on chipmakers"
-      },
-      {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices",
-        "change": "-2.4%",
-        "note": "Chip export law weighs on chipmakers"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "-2.3%",
-        "note": "Blackwell sales to China barred under new law"
+        "symbol": "CRML",
+        "name": "Critical Metals",
+        "change": "+19.4%",
+        "note": "Bets China retaliates with rare-earth export curbs"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth",
-        "change": "+9%",
-        "note": "Bets China retaliates with rare-earth curbs"
+        "change": "+13.1%",
+        "note": "Rare-earth rally on China retaliation fears"
+      },
+      {
+        "symbol": "NCLH",
+        "name": "Norwegian Cruise Line",
+        "change": "-4%",
+        "note": "Cuba strikes cloud Caribbean tourism (intraday)"
+      },
+      {
+        "symbol": "COIN",
+        "name": "Coinbase",
+        "change": "-3.5%",
+        "note": "Crypto stocks fall as bitcoin retreats"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "change": "-2.1%",
+        "note": "Chip export law weighs on chipmakers (intraday)"
       }
     ],
-    "source": "Yahoo Finance; AP via Scripps News",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    "source": "Reuters via Yahoo Finance; AP",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "US strikes Havana drone sites; Cuba cuts remaining diplomatic ties",
-      "summary": "US officials say F-35s struck four warehouses in Havana housing Cuban military underwater and aerial drones starting at 2 a.m. Eastern; Trump said 32 guided bombs were dropped, no ground troops were involved and this 'Phase 1' is not the end. Cuban President Díaz-Canel called it a limited but unjustified attack that injured one person, and Cuba cut its remaining diplomatic ties. Lawmakers from both parties, including Sen. Mike Lee and Rep. Hakeem Jeffries, questioned acting without congressional authorization.",
-      "source": "CBS News; AP",
-      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+      "headline": "US strikes Havana drone sites; Trump says 'we're not finished'",
+      "summary": "F-35s struck four Havana warehouses housing Cuban military aerial and underwater drones overnight, in what Trump called a first phase with more possible. Cuba's President Diaz-Canel called it unjustified, said one person was hurt, and cut the country's remaining diplomatic ties with the US. Lawmakers from both parties questioned acting without congressional authorization.",
+      "source": "AP via ABC News; Al Jazeera",
+      "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
     },
     {
       "tag": "Business",
-      "headline": "Cruise lines and airlines fall as Cuba airspace closes",
-      "summary": "The FAA barred US airlines from Cuban airspace until 2 p.m. Eastern Monday, and travel stocks slid: Norwegian Cruise Line fell about 5%, Royal Caribbean about 3% and American Airlines about 2%.",
-      "source": "AP via Scripps News",
-      "url": "https://www.scrippsnews.com/us-news/us-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks"
+      "headline": "Cruise lines slide on Cuba fallout; bitcoin and crypto stocks dip",
+      "summary": "Norwegian Cruise Line fell about 4% and other travel stocks weakened on worries about Caribbean tourism after the strikes and a temporary FAA closure of Cuban airspace. Coinbase, Strategy and Robinhood fell more than 3% as bitcoin slipped below $49,000.",
+      "source": "AP via NBC Washington",
+      "url": "https://www.nbcwashington.com/news/national-international/u-s-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks/4200500/"
     },
     {
       "tag": "US",
