@@ -1,28 +1,35 @@
 {
   "date": "2026-12-28",
   "dateLabel": "Monday, December 28, 2026",
-  "updated": "6:21 AM CT, Dec 28",
+  "updated": "11:15 AM CT, Dec 28",
   "glance": [
-    "Trump says US 'precision strikes' destroyed a military site and naval shipyard at the Port of Havana; Cuba has not confirmed an attack.",
-    "Trump will let the AI chip export bill become law without his signature; it bars Nvidia Blackwell sales to China and takes effect in early January.",
-    "US stock futures fall ahead of the year's final week, led by chipmakers; Nasdaq futures down about 1%.",
-    "French AI firm Mistral says an intruder got into some customers' coding sandboxes in November.",
+    "US F-35s hit Havana warehouses housing Cuban military drones overnight; Cuba says one person was hurt and has cut its remaining diplomatic ties with the US.",
+    "Stocks slip in early trading as chipmakers and cruise lines fall; Nasdaq down about 0.8%, Dow down about 0.3%.",
+    "Chip stocks keep sliding after Trump said he won't sign the AI chip export bill, which becomes law around Jan. 2 anyway.",
+    "AI-aided cyberattacks pile up: Chinese payment firms tighten controls, and Springer Nature takes systems offline after a Dec. 24 incident.",
     "A powerful nor'easter that could become a 'bomb cyclone' threatens about 60 million people in 14 states."
   ],
   "tech": [
     {
       "tag": "Policy",
-      "headline": "Trump lets AI chip export bill become law without his signature",
-      "summary": "After saying on Christmas Eve that he would sign it, Trump said Sunday he will not sign the Export Controls Modernization Act, which passed both chambers with no opposition; it becomes law automatically in early January. The bill bans licenses for top-tier chips such as Nvidia's Blackwell to China-based buyers and requires notice to Congress before lesser chips like the H200 are approved. Beijing has promised countermeasures and is reportedly weighing new rare-earth export curbs.",
-      "source": "NBC News",
-      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      "headline": "Chip export law hits stocks; Singapore charges firm over Nvidia servers",
+      "summary": "Nvidia fell about 2%, AMD about 2.4% and Micron about 3% Monday morning after Trump said he won't sign the unanimously passed Export Controls Modernization Act, which still becomes law around Jan. 2 and bars top chips like Blackwell from China. Rare-earth miners such as USA Rare Earth and MP Materials jumped on bets that Beijing will retaliate with mineral curbs. Separately, Singapore filed charges accusing Megaspeed of conspiring to move 576 Nvidia H800 servers, worth about $162 million, a sign enforcement on chip diversion is tightening.",
+      "source": "Yahoo Finance; CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
     },
     {
-      "tag": "Chips",
-      "headline": "Chip stocks lead premarket slide; custom AI chips forecast to outship GPUs",
-      "summary": "Micron, Intel and Nvidia were each down roughly 3% before the bell as the export law and the Cuba strikes weighed on tech. Separately, DigiTimes forecasts that Google's TPUs and Amazon's Trainium chips will together outship Nvidia GPUs in cloud AI accelerators for the first time in 2027, a sign that the biggest buyers are leaning on their own silicon.",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html"
+      "tag": "Security",
+      "headline": "Chinese banks tighten payments after wave of AI-aided attacks",
+      "summary": "Chinese banks and payment companies are adding overnight transaction limits and other controls after hackers used AI tools on Christmas Eve to hit settlement accounts tied to more than 50 third-party payment firms, Bloomberg reports, citing Caixin. One firm lost several million yuan. It follows AI-assisted breaches at a Turkish crypto exchange and a Florida hospital system this month.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+    },
+    {
+      "tag": "Security",
+      "headline": "Orlando Health confirms attack using AI hacking tool ARTEX",
+      "summary": "Orlando Health took some IT systems offline after a Dec. 20 intrusion it says used the AI-powered attack tool ARTEX, forcing staff to fall back on paper records. Separately, academic publisher Springer Nature took publishing systems offline over a Dec. 24 cyber incident, saying it has seen no evidence research records were affected.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
     },
     {
       "tag": "Security",
@@ -33,125 +40,110 @@
     },
     {
       "tag": "AI",
+      "headline": "Anthropic disables Claude Desktop module that profiled PCs",
+      "summary": "Anthropic says a module in its Claude Desktop app that collected information about users' computers was a test meant to catch account farms and resellers, that it did not read chats, and that it has been switched off. The episode drew criticism from developers over transparency in AI desktop apps.",
+      "source": "Techmeme (Addy Osmani on X)",
+      "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+      "tag": "Chips",
+      "headline": "SK Hynix starts mass production of HBM4E memory early",
+      "summary": "SK Hynix began mass-producing 8-layer, 32GB HBM4E high-bandwidth memory ahead of schedule, Bloomberg reports, as it races Samsung to supply next-generation AI accelerators. HBM supply has been one of the main bottlenecks for AI chips.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+    },
+    {
+      "tag": "AI",
       "headline": "Cost of insuring AI borrowers' debt hits records",
       "summary": "Credit default swap prices on Oracle, Meta, Nvidia and other heavy AI spenders reached record levels, the Financial Times reports, with Oracle's five-year CDS near 420 basis points. Morgan Stanley says trading in such contracts grew more than sixfold this year, showing how bond investors are hedging against the AI data-center borrowing binge.",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
-    },
-    {
-      "tag": "Security",
-      "headline": "Turkish crypto exchange Paribu loses $13.6 million in fast-moving hack",
-      "summary": "Paribu says attackers exploited a SQL injection flaw in a third-party security product, then used a stolen GitHub session cookie to push malicious code and make 39 hot-wallet withdrawals on Dec. 22. The exchange says the speed of the attack points to AI tooling, echoing recent AI-assisted breaches in China and Singapore, and it has covered more than half the loss.",
-      "source": "ShiftDelete.net",
-      "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI posts claimed proof of a famous math conjecture",
-      "summary": "OpenAI added eight manuscripts totaling about 2,478 pages, plus Lean proof code, to a public GitHub repository, saying they prove the full Birch and Swinnerton-Dyer formula, one of the Millennium Prize problems. Outside mathematicians have not yet verified the work, so treat it as a claim for now.",
-      "source": "CASRAI",
-      "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
-    },
-    {
-      "tag": "Gadgets",
-      "headline": "China's humanoid robot output set to top 100,000 this year",
-      "summary": "China's CCID think tank expects domestic humanoid robot production to exceed 100,000 units in 2026, with Chinese makers accounting for more than 90% of global shipments. AgiBot plans to debut a new humanoid on Tuesday, and the robot race is expected to be a big theme at CES next week.",
-      "source": "CGTN",
-      "url": "https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 28 (futures ~4-5 AM CT); prior close Dec 24",
-    "summary": "Futures point lower as the chip export law and US strikes on Cuba hit tech shares, while oil is roughly flat after a brief spike; markets close Friday for New Year's Day.",
+    "asOf": "about 8:35 AM CT, Dec 28 (early session)",
+    "summary": "Stocks slip after the US strikes on Cuba and the chip export law, with chipmakers, cruise lines and airlines lower while rare-earth stocks and the VIX rise.",
     "indexes": [
       {
-        "name": "Dow futures",
-        "value": "",
-        "change": "-0.3%"
+        "name": "Dow",
+        "value": "50,400",
+        "change": "-0.28%"
       },
       {
-        "name": "S&P 500 futures",
-        "value": "",
-        "change": "-0.6%"
+        "name": "S&P 500",
+        "value": "7,394",
+        "change": "-0.50%"
       },
       {
-        "name": "Nasdaq 100 futures",
-        "value": "",
-        "change": "-0.9%"
+        "name": "Nasdaq",
+        "value": "24,997",
+        "change": "-0.75%"
       },
       {
-        "name": "Dow (Dec 24 close)",
-        "value": "50,539",
-        "change": "+0.86%"
-      },
-      {
-        "name": "S&P 500 (Dec 24 close)",
-        "value": "7,431",
-        "change": "+0.71%"
-      },
-      {
-        "name": "Nasdaq (Dec 24 close)",
-        "value": "25,187",
-        "change": "+0.63%"
-      },
-      {
-        "name": "10-yr yield (Dec 24)",
-        "value": "5.03%",
-        "change": ""
+        "name": "10-yr yield",
+        "value": "5.02%",
+        "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$80.97",
-        "change": "+0.05%"
+        "value": "$80.64",
+        "change": "-0.4%"
       },
       {
         "name": "Bitcoin",
-        "value": "$48,200",
-        "change": "-3.1%"
+        "value": "$48,535",
+        "change": "-2.6%"
       }
     ],
     "movers": [
       {
-        "symbol": "MU",
-        "name": "Micron Technology",
-        "change": "-3.4%",
-        "note": "Chip stocks hit by new China export law"
+        "symbol": "NCLH",
+        "name": "Norwegian Cruise Line",
+        "change": "-5.1%",
+        "note": "Cruise and travel stocks fall after Cuba strikes"
       },
       {
-        "symbol": "INTC",
-        "name": "Intel",
-        "change": "-2.8%",
-        "note": "Chip sector selloff premarket"
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "change": "-3.2%",
+        "note": "Chip export law weighs on chipmakers"
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices",
+        "change": "-2.4%",
+        "note": "Chip export law weighs on chipmakers"
       },
       {
         "symbol": "NVDA",
         "name": "Nvidia",
-        "change": "-2.7%",
+        "change": "-2.3%",
         "note": "Blackwell sales to China barred under new law"
       },
       {
-        "symbol": "GOOGL",
-        "name": "Alphabet",
-        "change": "-1.6%",
-        "note": "Megacap tech lower with AI trade doubts"
-      },
-      {
-        "symbol": "META",
-        "name": "Meta Platforms",
-        "change": "-1.2%",
-        "note": "AI spenders' debt costs at record highs"
+        "symbol": "USAR",
+        "name": "USA Rare Earth",
+        "change": "+9%",
+        "note": "Bets China retaliates with rare-earth curbs"
       }
     ],
-    "source": "AP via BNN Bloomberg; Reuters (oil); PiQ (movers, Nasdaq)",
-    "url": "https://bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba"
+    "source": "Yahoo Finance; AP via Scripps News",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "US launches strikes on Cuba's drone and missile program",
-      "summary": "In a post early Monday, Trump said US precision strikes destroyed a military facility and naval shipyard at the Port of Havana where he said attack drones were being built, and warned of a far heavier attack if Cuba responds. Cuba had not confirmed the attack; the FAA closed Havana airspace to US carriers and American Airlines canceled Monday's Cuba flights. It is the most direct US-Cuba military clash since the Bay of Pigs, coming days after lawmakers from both parties said Congress must approve any strike.",
-      "source": "AP via ABC News",
-      "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
+      "headline": "US strikes Havana drone sites; Cuba cuts remaining diplomatic ties",
+      "summary": "US officials say F-35s struck four warehouses in Havana housing Cuban military underwater and aerial drones starting at 2 a.m. Eastern; Trump said 32 guided bombs were dropped, no ground troops were involved and this 'Phase 1' is not the end. Cuban President Díaz-Canel called it a limited but unjustified attack that injured one person, and Cuba cut its remaining diplomatic ties. Lawmakers from both parties, including Sen. Mike Lee and Rep. Hakeem Jeffries, questioned acting without congressional authorization.",
+      "source": "CBS News; AP",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+      "tag": "Business",
+      "headline": "Cruise lines and airlines fall as Cuba airspace closes",
+      "summary": "The FAA barred US airlines from Cuban airspace until 2 p.m. Eastern Monday, and travel stocks slid: Norwegian Cruise Line fell about 5%, Royal Caribbean about 3% and American Airlines about 2%.",
+      "source": "AP via Scripps News",
+      "url": "https://www.scrippsnews.com/us-news/us-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks"
     },
     {
       "tag": "US",
@@ -166,13 +158,6 @@
       "summary": "Iranian forces said four tankers hit mines on either side of the Strait of Hormuz over the weekend, claims not independently confirmed. Iran says there are no serious negotiations with Washington while the US naval blockade continues; Brent crude briefly jumped about $1 on the Cuba news before settling near $90.",
       "source": "Reuters via Business Recorder",
       "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
-    },
-    {
-      "tag": "World",
-      "headline": "Israel kills Hezbollah's military chief near Beirut",
-      "summary": "Hezbollah confirmed Sunday that its military chief of staff, Bilal Abu Issa, was killed in an Israeli strike south of Beirut, the first strike near the capital since June. Protests by Hezbollah supporters had blocked roads to Beirut's airport and canceled dozens of flights.",
-      "source": "The Moderate Case",
-      "url": "https://themoderatecase.substack.com/p/news-brief-sunday-december-27-2026"
     },
     {
       "tag": "World",
