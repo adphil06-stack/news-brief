@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "Monday, December 28, 2026",
+  "updated": "6:21 AM CT, Dec 28",
+  "glance": [
+    "Trump says US 'precision strikes' destroyed a military site and naval shipyard at the Port of Havana; Cuba has not confirmed an attack.",
+    "Trump will let the AI chip export bill become law without his signature; it bars Nvidia Blackwell sales to China and takes effect in early January.",
+    "US stock futures fall ahead of the year's final week, led by chipmakers; Nasdaq futures down about 1%.",
+    "French AI firm Mistral says an intruder got into some customers' coding sandboxes in November.",
+    "A powerful nor'easter that could become a 'bomb cyclone' threatens about 60 million people in 14 states."
+  ],
+  "tech": [
+    {
+      "tag": "Policy",
+      "headline": "Trump lets AI chip export bill become law without his signature",
+      "summary": "After saying on Christmas Eve that he would sign it, Trump said Sunday he will not sign the Export Controls Modernization Act, which passed both chambers with no opposition; it becomes law automatically in early January. The bill bans licenses for top-tier chips such as Nvidia's Blackwell to China-based buyers and requires notice to Congress before lesser chips like the H200 are approved. Beijing has promised countermeasures and is reportedly weighing new rare-earth export curbs.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Chip stocks lead premarket slide; custom AI chips forecast to outship GPUs",
+      "summary": "Micron, Intel and Nvidia were each down roughly 3% before the bell as the export law and the Cuba strikes weighed on tech. Separately, DigiTimes forecasts that Google's TPUs and Amazon's Trainium chips will together outship Nvidia GPUs in cloud AI accelerators for the first time in 2027, a sign that the biggest buyers are leaning on their own silicon.",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Mistral says intruder accessed customer coding sandboxes",
+      "summary": "France's Mistral AI told AFP that an unidentified party got into a limited number of its Vibe coding sandboxes created on Nov. 3-4, and it emailed affected customers on Dec. 24. Source code, uploaded files and session history in those sandboxes may have been exposed. It is a reminder that AI coding environments now hold sensitive company code.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    },
+    {
+      "tag": "AI",
+      "headline": "Cost of insuring AI borrowers' debt hits records",
+      "summary": "Credit default swap prices on Oracle, Meta, Nvidia and other heavy AI spenders reached record levels, the Financial Times reports, with Oracle's five-year CDS near 420 basis points. Morgan Stanley says trading in such contracts grew more than sixfold this year, showing how bond investors are hedging against the AI data-center borrowing binge.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "tag": "Security",
+      "headline": "Turkish crypto exchange Paribu loses $13.6 million in fast-moving hack",
+      "summary": "Paribu says attackers exploited a SQL injection flaw in a third-party security product, then used a stolen GitHub session cookie to push malicious code and make 39 hot-wallet withdrawals on Dec. 22. The exchange says the speed of the attack points to AI tooling, echoing recent AI-assisted breaches in China and Singapore, and it has covered more than half the loss.",
+      "source": "ShiftDelete.net",
+      "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI posts claimed proof of a famous math conjecture",
+      "summary": "OpenAI added eight manuscripts totaling about 2,478 pages, plus Lean proof code, to a public GitHub repository, saying they prove the full Birch and Swinnerton-Dyer formula, one of the Millennium Prize problems. Outside mathematicians have not yet verified the work, so treat it as a claim for now.",
+      "source": "CASRAI",
+      "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "China's humanoid robot output set to top 100,000 this year",
+      "summary": "China's CCID think tank expects domestic humanoid robot production to exceed 100,000 units in 2026, with Chinese makers accounting for more than 90% of global shipments. AgiBot plans to debut a new humanoid on Tuesday, and the robot race is expected to be a big theme at CES next week.",
+      "source": "CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 28 (futures ~4-5 AM CT); prior close Dec 24",
+    "summary": "Futures point lower as the chip export law and US strikes on Cuba hit tech shares, while oil is roughly flat after a brief spike; markets close Friday for New Year's Day.",
+    "indexes": [
+      {
+        "name": "Dow futures",
+        "value": "",
+        "change": "-0.3%"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "",
+        "change": "-0.6%"
+      },
+      {
+        "name": "Nasdaq 100 futures",
+        "value": "",
+        "change": "-0.9%"
+      },
+      {
+        "name": "Dow (Dec 24 close)",
+        "value": "50,539",
+        "change": "+0.86%"
+      },
+      {
+        "name": "S&P 500 (Dec 24 close)",
+        "value": "7,431",
+        "change": "+0.71%"
+      },
+      {
+        "name": "Nasdaq (Dec 24 close)",
+        "value": "25,187",
+        "change": "+0.63%"
+      },
+      {
+        "name": "10-yr yield (Dec 24)",
+        "value": "5.03%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$80.97",
+        "change": "+0.05%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$48,200",
+        "change": "-3.1%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "change": "-3.4%",
+        "note": "Chip stocks hit by new China export law"
+      },
+      {
+        "symbol": "INTC",
+        "name": "Intel",
+        "change": "-2.8%",
+        "note": "Chip sector selloff premarket"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-2.7%",
+        "note": "Blackwell sales to China barred under new law"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet",
+        "change": "-1.6%",
+        "note": "Megacap tech lower with AI trade doubts"
+      },
+      {
+        "symbol": "META",
+        "name": "Meta Platforms",
+        "change": "-1.2%",
+        "note": "AI spenders' debt costs at record highs"
+      }
+    ],
+    "source": "AP via BNN Bloomberg; Reuters (oil); PiQ (movers, Nasdaq)",
+    "url": "https://bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "US launches strikes on Cuba's drone and missile program",
+      "summary": "In a post early Monday, Trump said US precision strikes destroyed a military facility and naval shipyard at the Port of Havana where he said attack drones were being built, and warned of a far heavier attack if Cuba responds. Cuba had not confirmed the attack; the FAA closed Havana airspace to US carriers and American Airlines canceled Monday's Cuba flights. It is the most direct US-Cuba military clash since the Bay of Pigs, coming days after lawmakers from both parties said Congress must approve any strike.",
+      "source": "AP via ABC News",
+      "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
+    },
+    {
+      "tag": "US",
+      "headline": "Nor'easter could become a 'bomb cyclone' in the Northeast",
+      "summary": "A powerful storm is set to hit a 14-state region at the start of the year's final week, with about 60 million people under alerts for heavy snow, wind and coastal flooding. Holiday return travel could be disrupted.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+    },
+    {
+      "tag": "World",
+      "headline": "Iran reports more tanker mine strikes near Hormuz as talks stall",
+      "summary": "Iranian forces said four tankers hit mines on either side of the Strait of Hormuz over the weekend, claims not independently confirmed. Iran says there are no serious negotiations with Washington while the US naval blockade continues; Brent crude briefly jumped about $1 on the Cuba news before settling near $90.",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+    },
+    {
+      "tag": "World",
+      "headline": "Israel kills Hezbollah's military chief near Beirut",
+      "summary": "Hezbollah confirmed Sunday that its military chief of staff, Bilal Abu Issa, was killed in an Israeli strike south of Beirut, the first strike near the capital since June. Protests by Hezbollah supporters had blocked roads to Beirut's airport and canceled dozens of flights.",
+      "source": "The Moderate Case",
+      "url": "https://themoderatecase.substack.com/p/news-brief-sunday-december-27-2026"
+    },
+    {
+      "tag": "World",
+      "headline": "Ukraine's Christmas truce ends as Russian strikes resume",
+      "summary": "Russian attacks on Kyiv, Sloviansk and Zaporizhzhia followed the end of the US-brokered holiday ceasefire, and Zelensky warned of a large strike before New Year's. Finland said last week it shot down what was very likely a stray Russian cruise missile, its first such engagement in decades.",
+      "source": "The Moderate Case",
+      "url": "https://themoderatecase.substack.com/p/news-brief-sunday-december-27-2026"
+    },
+    {
+      "tag": "Health",
+      "headline": "Congo's Ebola outbreak passes 14,000 confirmed cases",
+      "summary": "Congo's government says confirmed Ebola cases have topped 14,000, with deaths reported above 7,000, making it one of the largest outbreaks on record.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    }
+  ]
+}
