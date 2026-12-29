@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-29",
+  "dateLabel": "Tuesday, December 29, 2026",
+  "updated": "6:15 AM CT, Dec 29",
+  "glance": [
+    "Stock futures edge lower before the open (Dow -0.2%, S&P 500 -0.1%, Nasdaq 100 -0.2%) as the 10-year yield tops 5%.",
+    "Fallout from the US strikes on Havana widens: Cuba has cut ties, France and other allies object, and American Airlines pauses Havana flights.",
+    "The chip export law barring Nvidia Blackwell sales to China becomes law Jan. 1 without Trump's signature; chipmakers dip again premarket.",
+    "Google reportedly adds code-breaking safeguards to Gemini, following similar moves by OpenAI and Anthropic.",
+    "Fed minutes due Wednesday after two rate hikes this year; markets watch for signals on more in 2027."
+  ],
+  "tech": [
+    {
+      "tag": "Chips",
+      "headline": "Chip export law takes effect Jan. 1; chipmakers slip again",
+      "summary": "Trump said he will not sign the Export Controls Modernization Act, so it becomes law without his signature on Jan. 1. It blocks licenses for the most advanced AI chips, including Nvidia's Blackwell, to Chinese buyers, while older parts like the H200 can be approved after 15 days' notice to Congress. Intel, AMD and Broadcom were down modestly before the bell Tuesday, and Reuters says Nvidia faces added export-control scrutiny.",
+      "source": "Reuters via WKZO",
+      "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google adds code-breaking safeguards to Gemini",
+      "summary": "Google has reportedly restricted Gemini from helping with cryptanalysis, following similar limits by OpenAI and Anthropic. The moves reflect growing concern that frontier models could be used to break encryption or speed up attacks, a theme that has run through this month's AI safety debate.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Coinbase bug lets attackers drain an estimated $85 million",
+      "summary": "Check Point's weekly threat report says attackers exploited a flaw tied to Coinbase to take an estimated $85 million. It caps a rough stretch for crypto, with bitcoin now under $49,000.",
+      "source": "Check Point Research",
+      "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+    },
+    {
+      "tag": "Security",
+      "headline": "Mistral breach and University of Arizona outage extend holiday hack wave",
+      "summary": "French AI company Mistral says an intruder accessed customer coding sandboxes in a November attack. Separately, University of Arizona systems went down after a cybersecurity incident, and Ansible Galaxy, a widely used automation hub, has been offline for more than a day.",
+      "source": "Bloomberg; Hacker News",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    },
+    {
+      "tag": "Software",
+      "headline": "Sony's new PlayStation privacy policy allows AI training on player data",
+      "summary": "An updated PlayStation privacy policy lets Sony use player data to train AI systems. Separately, Google plans to retire Gmail's Check Mail and Gmailify features in January 2027, which pull messages from other email accounts into Gmail.",
+      "source": "TechPowerUp; MacRumors",
+      "url": "https://headlinesbriefing.com/tech/techpowerup-news/playstation-privacy-policy-updates-ai-training-data-cb2184df"
+    },
+    {
+      "tag": "Chips",
+      "headline": "SK Hynix begins mass production of HBM4E memory",
+      "summary": "SK Hynix started mass-producing HBM4E high-bandwidth memory ahead of schedule, keeping pressure on Samsung in the race to supply AI accelerators. Next-gen HBM is a key bottleneck for Nvidia and other AI chipmakers.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Lessons for AI startups as labs ship their roadmaps",
+      "summary": "TechCrunch rounds up advice from investors and founders on surviving when OpenAI and other labs release features that overlap with startups. The takeaways: moats are temporary, proprietary data is not a lasting edge, and founders must be willing to disrupt themselves.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 29 (futures as of ~5:45 AM ET)",
+    "summary": "Futures are slightly lower as Cuba tensions and the chip export law weigh on tech, and the 10-year yield climbs above 5% for the first time since Dec. 4.",
+    "indexes": [
+      {
+        "name": "Dow futures",
+        "value": "",
+        "change": "-0.21%"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "",
+        "change": "-0.12%"
+      },
+      {
+        "name": "Nasdaq 100 futures",
+        "value": "",
+        "change": "-0.23%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "above 5%",
+        "change": ""
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$48,695",
+        "change": ""
+      },
+      {
+        "name": "S&P 500 (Mon close)",
+        "value": "7,419",
+        "change": "-0.16%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "IONQ",
+        "name": "IonQ",
+        "change": "+4.8%",
+        "note": "Set to join S&P MidCap 400 on Jan. 4 (premarket)"
+      },
+      {
+        "symbol": "INTC",
+        "name": "Intel",
+        "change": "-1.1%",
+        "note": "Chip export law weighs on chipmakers (premarket)"
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": "-0.6%",
+        "note": "Chip export curbs pressure semis (premarket)"
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices",
+        "change": "-0.6%",
+        "note": "Chip export curbs pressure semis (premarket)"
+      },
+      {
+        "symbol": "AAL",
+        "name": "American Airlines",
+        "change": "-0.9%",
+        "note": "Pausing Havana flights until the new year"
+      }
+    ],
+    "source": "Reuters via WKZO; Fortune",
+    "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Cuba cuts ties as allies criticize US strikes on Havana",
+      "summary": "Cuba severed diplomatic relations with Washington after US warplanes bombed military sites in Havana, though it has not retaliated militarily. France, Britain, Germany, China and Russia among others criticized or declined to back the action, and Trump lashed out at French President Macron on Truth Social.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron"
+    },
+    {
+      "tag": "US",
+      "headline": "Congress members warn against wider Cuba conflict",
+      "summary": "Democrats and some Republicans have cautioned Trump against further military action, and officials have not shown evidence of an imminent Cuban threat. Trump has said he will decide within weeks on any broader operation.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+    },
+    {
+      "tag": "World",
+      "headline": "US seeks direct talks with Iran as tensions simmer",
+      "summary": "A senior Iranian official says Washington asked for direct talks, and VP Vance and Treasury Secretary Bessent said talks are needed to avoid escalation. Iran's atomic energy chief says its nuclear work is stronger than before.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
+    },
+    {
+      "tag": "World",
+      "headline": "Russian strikes on Ukraine resume after Christmas truce",
+      "summary": "Russia launched strikes across Ukraine after a 48-hour Christmas ceasefire expired, killing at least 13 people.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed minutes due Wednesday as yields climb",
+      "summary": "Minutes from the Fed's final 2026 meeting come out Wednesday, after two quarter-point hikes this year and signals of more in 2027. The S&P 500 is up about 8% for the year, while the chip index is up more than 38%.",
+      "source": "Reuters via WKZO",
+      "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+    },
+    {
+      "tag": "Health",
+      "headline": "Congo's Ebola outbreak tops 14,000 confirmed cases",
+      "summary": "The outbreak in the Democratic Republic of Congo has passed 14,000 confirmed cases, with deaths above 7,000, making it one of the largest on record.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    }
+  ]
+}
