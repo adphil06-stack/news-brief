@@ -1,175 +1,168 @@
 {
   "date": "2026-12-29",
   "dateLabel": "Tuesday, December 29, 2026",
-  "updated": "6:15 AM CT, Dec 29",
+  "updated": "11:16 AM CT, Dec 29",
   "glance": [
-    "Stock futures edge lower before the open (Dow -0.2%, S&P 500 -0.1%, Nasdaq 100 -0.2%) as the 10-year yield tops 5%.",
-    "Fallout from the US strikes on Havana widens: Cuba has cut ties, France and other allies object, and American Airlines pauses Havana flights.",
-    "The chip export law barring Nvidia Blackwell sales to China becomes law Jan. 1 without Trump's signature; chipmakers dip again premarket.",
-    "Google reportedly adds code-breaking safeguards to Gemini, following similar moves by OpenAI and Anthropic.",
-    "Fed minutes due Wednesday after two rate hikes this year; markets watch for signals on more in 2027."
+    "Stocks drift lower at midday (S&P 500 -0.3%, Nasdaq -0.2%, Dow -0.2%) with the 10-year yield holding near 5.06%.",
+    "Alphabet discloses a Christmas intrusion in which an attacker copied code from two Gemini models; shares fall about 1.7%.",
+    "The UN Security Council meets in emergency session on the US strikes on Havana; the UN rights chief calls them a breach of international law.",
+    "Chipmakers stay under pressure as the China AI-chip export law nears its Jan. 1 start; quantum stocks IonQ and Rigetti jump.",
+    "New state AI laws in California, Colorado and others kick in Jan. 1, and Fed minutes land Wednesday."
   ],
   "tech": [
     {
+      "tag": "Security",
+      "headline": "Alphabet says hackers copied code from two Gemini models",
+      "summary": "In a securities filing, Alphabet disclosed that an attacker got into a test cloud environment on Dec. 24-25 and copied code tied to two Gemini AI models. Google says no customer, user or training data was reached. It is a rare admitted theft of frontier-model material, and Alphabet shares were down about 1.7% late morning.",
+      "source": "Stock Titan live blog",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
       "tag": "Chips",
-      "headline": "Chip export law takes effect Jan. 1; chipmakers slip again",
-      "summary": "Trump said he will not sign the Export Controls Modernization Act, so it becomes law without his signature on Jan. 1. It blocks licenses for the most advanced AI chips, including Nvidia's Blackwell, to Chinese buyers, while older parts like the H200 can be approved after 15 days' notice to Congress. Intel, AMD and Broadcom were down modestly before the bell Tuesday, and Reuters says Nvidia faces added export-control scrutiny.",
-      "source": "Reuters via WKZO",
-      "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+      "headline": "Chip stocks slide again ahead of Jan. 1 export law",
+      "summary": "Semiconductor shares led the market lower for a second day after Trump said he will let the Export Controls Modernization Act become law without his signature. The law blocks sales of the most advanced AI chips, such as Nvidia's Blackwell, to China. Micron, Arm and Nvidia were among the decliners, while rare-earth miners rallied on speculation that China could retaliate.",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142"
+    },
+    {
+      "tag": "Policy",
+      "headline": "Wave of state AI laws takes effect Jan. 1",
+      "summary": "New AI rules in California, Colorado, Illinois, New York and Washington start with the new year, covering AI in hiring decisions, consumer chatbots, layoff notices and the most powerful models. With no federal AI law, companies face a growing patchwork of state requirements.",
+      "source": "CIO Dive",
+      "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/"
+    },
+    {
+      "tag": "Startups",
+      "headline": "Databricks raises $4 billion; Cohere closes Aleph Alpha merger",
+      "summary": "Databricks pulled in a $4 billion round led by TPG at a $236 billion valuation, and data-security firm Cyera raised $1 billion at $20 billion. Cohere completed its merger with Germany's Aleph Alpha to sell sovereign AI to governments. The deals cap a record year even as Sequoia's Michael Moritz warns funding for AI startups will get much harder in 2027.",
+      "source": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/12/28/the-ai-insider-funding-pulse-8/"
+    },
+    {
+      "tag": "AI",
+      "headline": "Nvidia aims to become a frontier AI model maker",
+      "summary": "CEO Jensen Huang says Nvidia plans to build frontier AI models of its own, not just the chips that train them. The move would put the chip giant in more direct competition with some of its biggest customers, such as OpenAI and Google.",
+      "source": "Gadget Review",
+      "url": "https://www.gadgetreview.com/nvidia-wants-to-build-ai-models-not-just-the-chips-that-run-them"
     },
     {
       "tag": "AI",
       "headline": "Google adds code-breaking safeguards to Gemini",
-      "summary": "Google has reportedly restricted Gemini from helping with cryptanalysis, following similar limits by OpenAI and Anthropic. The moves reflect growing concern that frontier models could be used to break encryption or speed up attacks, a theme that has run through this month's AI safety debate.",
+      "summary": "Google has reportedly restricted Gemini from helping with cryptanalysis, following similar limits by OpenAI and Anthropic, amid concern that frontier models could be used to break encryption.",
       "source": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking/"
     },
     {
       "tag": "Security",
-      "headline": "Coinbase bug lets attackers drain an estimated $85 million",
-      "summary": "Check Point's weekly threat report says attackers exploited a flaw tied to Coinbase to take an estimated $85 million. It caps a rough stretch for crypto, with bitcoin now under $49,000.",
+      "headline": "Coinbase bug and Mistral breach extend holiday hack wave",
+      "summary": "Attackers exploited a Coinbase deposit-processing flaw, with Check Point estimating losses near $85 million, and French AI firm Mistral said an intruder reached customer coding sandboxes in November.",
       "source": "Check Point Research",
       "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
-    },
-    {
-      "tag": "Security",
-      "headline": "Mistral breach and University of Arizona outage extend holiday hack wave",
-      "summary": "French AI company Mistral says an intruder accessed customer coding sandboxes in a November attack. Separately, University of Arizona systems went down after a cybersecurity incident, and Ansible Galaxy, a widely used automation hub, has been offline for more than a day.",
-      "source": "Bloomberg; Hacker News",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
-    },
-    {
-      "tag": "Software",
-      "headline": "Sony's new PlayStation privacy policy allows AI training on player data",
-      "summary": "An updated PlayStation privacy policy lets Sony use player data to train AI systems. Separately, Google plans to retire Gmail's Check Mail and Gmailify features in January 2027, which pull messages from other email accounts into Gmail.",
-      "source": "TechPowerUp; MacRumors",
-      "url": "https://headlinesbriefing.com/tech/techpowerup-news/playstation-privacy-policy-updates-ai-training-data-cb2184df"
-    },
-    {
-      "tag": "Chips",
-      "headline": "SK Hynix begins mass production of HBM4E memory",
-      "summary": "SK Hynix started mass-producing HBM4E high-bandwidth memory ahead of schedule, keeping pressure on Samsung in the race to supply AI accelerators. Next-gen HBM is a key bottleneck for Nvidia and other AI chipmakers.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Lessons for AI startups as labs ship their roadmaps",
-      "summary": "TechCrunch rounds up advice from investors and founders on surviving when OpenAI and other labs release features that overlap with startups. The takeaways: moats are temporary, proprietary data is not a lasting edge, and founders must be willing to disrupt themselves.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 29 (futures as of ~5:45 AM ET)",
-    "summary": "Futures are slightly lower as Cuba tensions and the chip export law weigh on tech, and the 10-year yield climbs above 5% for the first time since Dec. 4.",
+    "asOf": "10:03 AM CT, Dec 29 (intraday)",
+    "summary": "Stocks are modestly lower as chip-export worries, the Cuba strikes and a 10-year yield above 5% weigh on risk appetite in thin holiday trading.",
     "indexes": [
       {
-        "name": "Dow futures",
-        "value": "",
-        "change": "-0.21%"
+        "name": "Dow",
+        "value": "~50,400",
+        "change": "-0.16%"
       },
       {
-        "name": "S&P 500 futures",
-        "value": "",
-        "change": "-0.12%"
+        "name": "S&P 500",
+        "value": "~7,396",
+        "change": "-0.31%"
       },
       {
-        "name": "Nasdaq 100 futures",
-        "value": "",
-        "change": "-0.23%"
+        "name": "Nasdaq",
+        "value": "~25,030",
+        "change": "-0.24%"
       },
       {
         "name": "10-yr yield",
-        "value": "above 5%",
-        "change": ""
+        "value": "5.06%",
+        "change": "+0.02"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$79.84",
+        "change": "-0.1%"
       },
       {
         "name": "Bitcoin",
-        "value": "$48,695",
+        "value": "",
         "change": ""
-      },
-      {
-        "name": "S&P 500 (Mon close)",
-        "value": "7,419",
-        "change": "-0.16%"
       }
     ],
     "movers": [
       {
+        "symbol": "CRML",
+        "name": "Critical Metals",
+        "change": "+22.2%",
+        "note": "Rare-earth rally on fears of Chinese retaliation over chip curbs"
+      },
+      {
         "symbol": "IONQ",
         "name": "IonQ",
-        "change": "+4.8%",
-        "note": "Set to join S&P MidCap 400 on Jan. 4 (premarket)"
+        "change": "+11.6%",
+        "note": "Joins S&P MidCap 400 on Jan. 4"
       },
       {
-        "symbol": "INTC",
-        "name": "Intel",
-        "change": "-1.1%",
-        "note": "Chip export law weighs on chipmakers (premarket)"
+        "symbol": "RGTI",
+        "name": "Rigetti Computing",
+        "change": "+6.7%",
+        "note": "India's CDAC accepted its 108-qubit system"
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": "-0.6%",
-        "note": "Chip export curbs pressure semis (premarket)"
+        "symbol": "NGL",
+        "name": "NGL Energy Partners",
+        "change": "+8.4%",
+        "note": "Selling crude logistics assets for about $500 million"
       },
       {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices",
-        "change": "-0.6%",
-        "note": "Chip export curbs pressure semis (premarket)"
-      },
-      {
-        "symbol": "AAL",
-        "name": "American Airlines",
-        "change": "-0.9%",
-        "note": "Pausing Havana flights until the new year"
+        "symbol": "GOOGL",
+        "name": "Alphabet",
+        "change": "-1.7%",
+        "note": "Disclosed intrusion that copied Gemini model code"
       }
     ],
-    "source": "Reuters via WKZO; Fortune",
-    "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+    "source": "Stock Titan live blog (CNBC data)",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Cuba cuts ties as allies criticize US strikes on Havana",
-      "summary": "Cuba severed diplomatic relations with Washington after US warplanes bombed military sites in Havana, though it has not retaliated militarily. France, Britain, Germany, China and Russia among others criticized or declined to back the action, and Trump lashed out at French President Macron on Truth Social.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron"
+      "headline": "UN Security Council meets on US strikes on Havana",
+      "summary": "The council held an emergency session Tuesday at Cuba's request after Monday's US airstrikes on a naval shipyard in Havana, which Trump says housed a drone and missile program. UN human rights chief Volker Turk called the strikes a breach of international law, Cuba denies any weapons program and has expelled US diplomats, and Trump has left more strikes on the table.",
+      "source": "AP via ClickOnDetroit",
+      "url": "https://www.clickondetroit.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
     },
     {
       "tag": "US",
-      "headline": "Congress members warn against wider Cuba conflict",
-      "summary": "Democrats and some Republicans have cautioned Trump against further military action, and officials have not shown evidence of an imminent Cuban threat. Trump has said he will decide within weeks on any broader operation.",
+      "headline": "Congress split over war powers on Cuba",
+      "summary": "Democrats and some Republicans question the legal basis for the strikes and warn against a wider conflict, while Cuban American lawmakers back the president. Democrats briefed by the administration said they were not persuaded by the evidence.",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
     },
     {
       "tag": "World",
-      "headline": "US seeks direct talks with Iran as tensions simmer",
-      "summary": "A senior Iranian official says Washington asked for direct talks, and VP Vance and Treasury Secretary Bessent said talks are needed to avoid escalation. Iran's atomic energy chief says its nuclear work is stronger than before.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
-    },
-    {
-      "tag": "World",
-      "headline": "Russian strikes on Ukraine resume after Christmas truce",
-      "summary": "Russia launched strikes across Ukraine after a 48-hour Christmas ceasefire expired, killing at least 13 people.",
+      "headline": "Russia rules out permanent ceasefire as strikes on Ukraine resume",
+      "summary": "Russian strikes after the Christmas lull killed at least four people in Ukraine, and Foreign Minister Lavrov ruled out a lasting ceasefire even as the Kremlin talks of a New Year pause. Ukrainian officials fear the Cuba operation could divert US attention and support.",
       "source": "BBC",
       "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
     },
     {
       "tag": "Business",
-      "headline": "Fed minutes due Wednesday as yields climb",
-      "summary": "Minutes from the Fed's final 2026 meeting come out Wednesday, after two quarter-point hikes this year and signals of more in 2027. The S&P 500 is up about 8% for the year, while the chip index is up more than 38%.",
-      "source": "Reuters via WKZO",
-      "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+      "headline": "Fed minutes due Wednesday as yields top 5%",
+      "summary": "The 10-year Treasury yield hit about 5.1% early Tuesday before easing. Investors will read Wednesday's Fed minutes for signs of further rate hikes in 2027 after two increases this year.",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/us-stock-futures-slip-ai-trade-and-cuba-jitters-persist-yields-jump"
     },
     {
       "tag": "Health",
       "headline": "Congo's Ebola outbreak tops 14,000 confirmed cases",
-      "summary": "The outbreak in the Democratic Republic of Congo has passed 14,000 confirmed cases, with deaths above 7,000, making it one of the largest on record.",
+      "summary": "Congo's government says confirmed Ebola cases have passed 14,000, making it one of the largest outbreaks on record.",
       "source": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     }
