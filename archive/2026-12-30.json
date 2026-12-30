@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "updated": "6:24 AM CT, Dec 30",
+  "glance": [
+    "Stock futures are little changed after Tuesday's tech-led dip; Fed minutes at 1 PM CT, with the 10-year yield near 5.08%.",
+    "Trump says Rubio has delivered US terms to Cuba and talks are ongoing; Cuba's UN envoy says there have been no talks.",
+    "Google says a hacker copied code from two Gemini 4 models but finds no sign user data was accessed.",
+    "Wyoming is under a cyber state of emergency, with the National Guard on call after repeated attacks on state systems.",
+    "China chip-export curbs take effect Jan. 1 after Trump let the bill become law unsigned."
+  ],
+  "tech": [
+    {
+      "tag": "Security",
+      "headline": "Google confirms hacker copied Gemini 4 model code",
+      "summary": "Google disclosed in an SEC filing that an attacker used an employee credential to enter a standalone cloud test environment on Dec. 24-25 and copied code from two Gemini 4 models. The company says it has found no sign that user data was accessed, but it isn't clear exactly what was taken.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Wyoming declares cyber emergency, puts National Guard on call",
+      "summary": "Gov. Mark Gordon signed an emergency order after a string of attacks on state government systems, the latest early on Christmas Day. Personal data on state employees and members of the public was stolen, though the scope is still unknown, and officials are bracing for more attacks. Earlier hits this month disrupted the state payroll system.",
+      "source": "Cowboy State Daily",
+      "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+    },
+    {
+      "tag": "Software",
+      "headline": "Anthropic pulls hidden device-scanning module from Claude Desktop",
+      "summary": "Anthropic removed an undisclosed fraud-detection test that collected device information from fewer than 10% of personal-plan users. It says it will delete the collected data and strip similar code from its mobile apps. The episode drew a privacy backlash over the lack of disclosure.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "tag": "Policy",
+      "headline": "China chip-export law takes effect Jan. 1 without Trump's signature",
+      "summary": "Trump said he will not sign the Export Controls Modernization Act but will let it become law, barring top AI chips from China. Micron fell about 4.5% Tuesday as chipmakers led the Nasdaq lower for a second day. Separately, the Pentagon dropped Chinese memory maker CXMT from its military blacklist, which could open it up as an Apple supplier.",
+      "source": "AP via WRAL",
+      "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI reportedly shifts focus to revenue ahead of a 2027 IPO",
+      "summary": "Reports say OpenAI is telling staff to prioritize revenue and compute efficiency over raw user growth as it targets a listing in the first half of 2027. Investors are questioning whether slowing growth and heavy costs can justify a valuation around $1 trillion or more.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia reportedly behind Oracle's $15.7 billion equipment loan",
+      "summary": "Nvidia is reportedly the supplier behind Oracle's $15.7 billion financing for data center gear, though other coverage points to Broadcom and the lender has not been confirmed here. Broadcom, Oracle and SpaceX are all reported to be tapping private credit to pay for AI hardware.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/nvidia-oracle-supplier-loan-data-center"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google pledges Gemini won't help break widely used cryptography",
+      "summary": "Google says Gemini will refuse help with cracking common encryption while still assisting with post-quantum migration and security reviews. The move follows government warnings about AI-boosted cyberattacks. Separately, the CEOs of OpenAI, Google, Anthropic, Meta and xAI have agreed to testify at a House AI hearing on Feb. 9.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+    }
+  ],
+  "markets": {
+    "asOf": "pre-market, Dec 30 (indexes and movers: Dec 29 close)",
+    "summary": "Futures are mixed to slightly higher after Tuesday's chip-led decline, as traders await Fed minutes with January rate-hike odds near 85%.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "50,456",
+        "change": "-0.05%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,393",
+        "change": "-0.34%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,936",
+        "change": "-0.61%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.08%",
+        "change": ""
+      },
+      {
+        "name": "WTI oil",
+        "value": "$77",
+        "change": "-2.3%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "",
+        "change": ""
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "change": "-4.5%",
+        "note": "Led chip slide on AI trade and China export worries"
+      },
+      {
+        "symbol": "MRNA",
+        "name": "Moderna",
+        "change": "+6.9%",
+        "note": "Top S&P 500 gainer; no specific catalyst cited"
+      },
+      {
+        "symbol": "AKAM",
+        "name": "Akamai",
+        "change": "+4.0%",
+        "note": "Among top S&P 500 gainers"
+      },
+      {
+        "symbol": "VLO",
+        "name": "Valero Energy",
+        "change": "+3.2%",
+        "note": "Refiners led energy sector up more than 1%"
+      },
+      {
+        "symbol": "UBER",
+        "name": "Uber",
+        "change": "-3.3%",
+        "note": "Among the S&P 500's biggest decliners"
+      }
+    ],
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "Trump says US terms delivered to Cuba; Havana denies talks",
+      "summary": "Trump said Secretary of State Rubio has delivered US terms to Cuba and that he is in near-constant contact with Cuban leaders after Monday's strike on Havana. Cuba's UN envoy said there have been no talks and called US claims about offensive weapons false. The UN secretary-general has condemned the strikes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+    },
+    {
+      "tag": "US",
+      "headline": "Congress split over war powers on Cuba",
+      "summary": "Democrats and some Republicans question the legal basis for the strikes and warn of a wider conflict, while Cuban American lawmakers back the president. Trump has called the strikes a first phase.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+    },
+    {
+      "tag": "Business",
+      "headline": "Fed minutes due as markets price another January hike",
+      "summary": "Minutes from the Fed's Dec. 8-9 meeting, where it raised rates a quarter point to 4%-4.25%, come out at 1 PM CT. The 10-year yield has risen nine straight sessions, and futures show about 85% odds of another hike next month.",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
+    },
+    {
+      "tag": "World",
+      "headline": "Russia rules out permanent ceasefire as strikes on Ukraine resume",
+      "summary": "Russian strikes after the Christmas lull killed at least four people in Ukraine, and Foreign Minister Lavrov ruled out a lasting ceasefire. Kyiv worries the Cuba operation could pull US attention away.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+    },
+    {
+      "tag": "Health",
+      "headline": "Congo's Ebola outbreak tops 14,000 confirmed cases",
+      "summary": "Congo's government says confirmed Ebola cases have passed 14,000, making it one of the largest outbreaks on record.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    }
+  ]
+}

@@ -1,70 +1,77 @@
 {
-  "date": "2026-12-29",
-  "dateLabel": "Tuesday, December 29, 2026",
-  "updated": "4:21 PM CT, Dec 29",
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "updated": "6:24 AM CT, Dec 30",
   "glance": [
-    "Stocks close lower: S&P 500 -0.3%, Nasdaq -0.6%, Dow nearly flat, as chips slide and the 10-year yield climbs to about 5.1%.",
-    "The US stands largely alone at an emergency UN Security Council meeting as allies and rivals criticize the strikes on Havana.",
-    "Google says a hacker copied code from two Gemini 4 models during a Christmas break-in to a cloud test environment.",
-    "Anthropic pulls an undisclosed device-fingerprinting module from Claude Desktop after a backlash.",
-    "Reuters: Nvidia's hold on AI chips is loosening as Google TPUs gain buyers; China chip-export law starts Jan. 1."
+    "Stock futures are little changed after Tuesday's tech-led dip; Fed minutes at 1 PM CT, with the 10-year yield near 5.08%.",
+    "Trump says Rubio has delivered US terms to Cuba and talks are ongoing; Cuba's UN envoy says there have been no talks.",
+    "Google says a hacker copied code from two Gemini 4 models but finds no sign user data was accessed.",
+    "Wyoming is under a cyber state of emergency, with the National Guard on call after repeated attacks on state systems.",
+    "China chip-export curbs take effect Jan. 1 after Trump let the bill become law unsigned."
   ],
   "tech": [
     {
       "tag": "Security",
-      "headline": "Google: hacker copied code from two Gemini models",
-      "summary": "Alphabet disclosed that an attacker used an employee's credential to get into a standalone cloud test environment on Dec. 24-25 and copied code from two Gemini 4 models. Google says it found no sign user data was touched. It is a rare admitted theft of frontier-model material, and Alphabet was the biggest drag on the Dow Tuesday.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+      "headline": "Google confirms hacker copied Gemini 4 model code",
+      "summary": "Google disclosed in an SEC filing that an attacker used an employee credential to enter a standalone cloud test environment on Dec. 24-25 and copied code from two Gemini 4 models. The company says it has found no sign that user data was accessed, but it isn't clear exactly what was taken.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "tag": "Security",
+      "headline": "Wyoming declares cyber emergency, puts National Guard on call",
+      "summary": "Gov. Mark Gordon signed an emergency order after a string of attacks on state government systems, the latest early on Christmas Day. Personal data on state employees and members of the public was stolen, though the scope is still unknown, and officials are bracing for more attacks. Earlier hits this month disrupted the state payroll system.",
+      "source": "Cowboy State Daily",
+      "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
     },
     {
       "tag": "Software",
-      "headline": "Anthropic removes hidden fingerprinting module from Claude Desktop",
-      "summary": "After public criticism, Anthropic pulled an undisclosed module in its Claude Desktop app that gathered device details for a fraud-prevention test. The company says under 10% of personal-plan desktop users were enrolled, that it is deleting the data, and that similar code in its mobile apps is being turned off.",
+      "headline": "Anthropic pulls hidden device-scanning module from Claude Desktop",
+      "summary": "Anthropic removed an undisclosed fraud-detection test that collected device information from fewer than 10% of personal-plan users. It says it will delete the collected data and strip similar code from its mobile apps. The episode drew a privacy backlash over the lack of disclosure.",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
+      "tag": "Policy",
+      "headline": "China chip-export law takes effect Jan. 1 without Trump's signature",
+      "summary": "Trump said he will not sign the Export Controls Modernization Act but will let it become law, barring top AI chips from China. Micron fell about 4.5% Tuesday as chipmakers led the Nasdaq lower for a second day. Separately, the Pentagon dropped Chinese memory maker CXMT from its military blacklist, which could open it up as an Apple supplier.",
+      "source": "AP via WRAL",
+      "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI reportedly shifts focus to revenue ahead of a 2027 IPO",
+      "summary": "Reports say OpenAI is telling staff to prioritize revenue and compute efficiency over raw user growth as it targets a listing in the first half of 2027. Investors are questioning whether slowing growth and heavy costs can justify a valuation around $1 trillion or more.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+    },
+    {
       "tag": "Chips",
-      "headline": "Nvidia's grip on the AI chip market loosens",
-      "summary": "Reuters reports customers are warming to alternatives as Google expands sales of its TPU chips and Meta reportedly lines up much of a provider's 2027 TPU capacity, while Microsoft keeps building its own silicon. CEO Jensen Huang also faces congressional scrutiny. Nvidia says demand still outstrips supply.",
-      "source": "Reuters via BNN Bloomberg",
-      "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist"
+      "headline": "Nvidia reportedly behind Oracle's $15.7 billion equipment loan",
+      "summary": "Nvidia is reportedly the supplier behind Oracle's $15.7 billion financing for data center gear, though other coverage points to Broadcom and the lender has not been confirmed here. Broadcom, Oracle and SpaceX are all reported to be tapping private credit to pay for AI hardware.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/nvidia-oracle-supplier-loan-data-center"
     },
     {
-      "tag": "Policy",
-      "headline": "Chip stocks fall again as China export law nears; Pentagon delists CXMT",
-      "summary": "Micron fell about 4.5% and chipmakers led the Nasdaq lower for a second day after Trump said he will let the Export Controls Modernization Act, which bars top AI chips from China, become law Jan. 1. In a surprise move, the Pentagon also removed Chinese memory maker CXMT from its military-linked blacklist.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
-    },
-    {
-      "tag": "Policy",
-      "headline": "State AI laws take effect Jan. 1; AI CEOs to testify Feb. 9",
-      "summary": "New AI rules in California, Colorado, Illinois, New York and Washington start with the new year, covering hiring tools, chatbots and the most powerful models. Separately, the heads of Anthropic, OpenAI, Meta, xAI and Google are set to appear before the House Energy and Commerce Committee on Feb. 9.",
-      "source": "CIO Dive",
-      "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/"
-    },
-    {
-      "tag": "Startups",
-      "headline": "Databricks raises $4 billion; Ant-backed Robbyant raises $840 million",
-      "summary": "Databricks closed a $4 billion round at a $236 billion valuation, and Ant Group-founded robotics AI firm Robbyant raised $840 million in a Series A. The deals cap a record funding year even as investors warn money for AI startups will get tighter in 2027.",
-      "source": "The AI Insider",
-      "url": "https://theaiinsider.tech/2026/12/28/the-ai-insider-funding-pulse-8/"
+      "tag": "AI",
+      "headline": "Google pledges Gemini won't help break widely used cryptography",
+      "summary": "Google says Gemini will refuse help with cracking common encryption while still assisting with post-quantum migration and security reviews. The move follows government warnings about AI-boosted cyberattacks. Separately, the CEOs of OpenAI, Google, Anthropic, Meta and xAI have agreed to testify at a House AI hearing on Feb. 9.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 29 (oil and Bitcoin mid-afternoon)",
-    "summary": "Stocks slipped as chip-export worries and a 10-year yield at its highest since early December weighed on tech, while energy shares rose.",
+    "asOf": "pre-market, Dec 30 (indexes and movers: Dec 29 close)",
+    "summary": "Futures are mixed to slightly higher after Tuesday's chip-led decline, as traders await Fed minutes with January rate-hike odds near 85%.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,457",
+        "value": "50,456",
         "change": "-0.05%"
       },
       {
         "name": "S&P 500",
-        "value": "7,394",
+        "value": "7,393",
         "change": "-0.34%"
       },
       {
@@ -74,18 +81,18 @@
       },
       {
         "name": "10-yr yield",
-        "value": "5.10%",
+        "value": "5.08%",
         "change": ""
       },
       {
         "name": "WTI oil",
-        "value": "$78.88",
-        "change": "-1.3%"
+        "value": "$77",
+        "change": "-2.3%"
       },
       {
         "name": "Bitcoin",
-        "value": "$47,890",
-        "change": "-1.4%"
+        "value": "",
+        "change": ""
       }
     ],
     "movers": [
@@ -120,16 +127,16 @@
         "note": "Among the S&P 500's biggest decliners"
       }
     ],
-    "source": "Reuters via MarketScreener; Yahoo Finance",
-    "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-ce7959d8dd8cf120"
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "US isolated at UN Security Council over Cuba strikes",
-      "summary": "At Tuesday's emergency session, Secretary-General Guterres, France, Russia and China called Monday's US strikes on Havana a violation of international law, and Britain said it had not seen evidence justifying them. Ambassador Mike Waltz defended Trump's order and accused Cuba of rights abuses; only Colombia backed the US. No resolution was voted on.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz"
+      "headline": "Trump says US terms delivered to Cuba; Havana denies talks",
+      "summary": "Trump said Secretary of State Rubio has delivered US terms to Cuba and that he is in near-constant contact with Cuban leaders after Monday's strike on Havana. Cuba's UN envoy said there have been no talks and called US claims about offensive weapons false. The UN secretary-general has condemned the strikes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
     },
     {
       "tag": "US",
@@ -140,10 +147,10 @@
     },
     {
       "tag": "Business",
-      "headline": "Yields hit three-week high ahead of Fed minutes",
-      "summary": "The 10-year Treasury yield rose to about 5.1%, its highest since Dec. 4, and futures price roughly an 80% chance of a January rate hike. Minutes from the Fed's December meeting come out Wednesday.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+      "headline": "Fed minutes due as markets price another January hike",
+      "summary": "Minutes from the Fed's Dec. 8-9 meeting, where it raised rates a quarter point to 4%-4.25%, come out at 1 PM CT. The 10-year yield has risen nine straight sessions, and futures show about 85% odds of another hike next month.",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
     },
     {
       "tag": "World",
