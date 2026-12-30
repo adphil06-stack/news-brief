@@ -1,35 +1,42 @@
 {
   "date": "2026-12-30",
   "dateLabel": "Wednesday, December 30, 2026",
-  "updated": "6:24 AM CT, Dec 30",
+  "updated": "11:21 AM CT, Dec 30",
   "glance": [
-    "Stock futures are little changed after Tuesday's tech-led dip; Fed minutes at 1 PM CT, with the 10-year yield near 5.08%.",
-    "Trump says Rubio has delivered US terms to Cuba and talks are ongoing; Cuba's UN envoy says there have been no talks.",
-    "Google says a hacker copied code from two Gemini 4 models but finds no sign user data was accessed.",
-    "Wyoming is under a cyber state of emergency, with the National Guard on call after repeated attacks on state systems.",
-    "China chip-export curbs take effect Jan. 1 after Trump let the bill become law unsigned."
+    "Stocks are roughly flat at midday ahead of 1 PM CT Fed minutes; cybersecurity names jump after Google's Gemini code theft.",
+    "Citrix says a hacker took customer credentials and API keys from its Endpoint Management Cloud on Christmas Eve.",
+    "Musk, Altman, Amodei and Zuckerberg are set to testify to a House panel on AI safety on Feb. 9.",
+    "Trump says Rubio is talking with Cuba daily; Cuba's UN envoy says no talks have happened since the US strikes.",
+    "Iran's Revolutionary Guard says two tankers exploded and burned in the Strait of Hormuz."
   ],
   "tech": [
     {
       "tag": "Security",
-      "headline": "Google confirms hacker copied Gemini 4 model code",
-      "summary": "Google disclosed in an SEC filing that an attacker used an employee credential to enter a standalone cloud test environment on Dec. 24-25 and copied code from two Gemini 4 models. The company says it has found no sign that user data was accessed, but it isn't clear exactly what was taken.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      "headline": "Gemini code theft: questions turn to whether model weights were taken",
+      "summary": "Google says an attacker using an employee credential copied code for two Gemini 4 models, Hydrogen and Carbon, from a test environment on Dec. 24-25, and it has called in law enforcement. Google reports no tampering and no access to user, customer or training data, but outside experts are pressing it to say whether the model weights themselves were stolen, which would be far more damaging. Security stocks rallied on the news Wednesday.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
     },
     {
       "tag": "Security",
-      "headline": "Wyoming declares cyber emergency, puts National Guard on call",
-      "summary": "Gov. Mark Gordon signed an emergency order after a string of attacks on state government systems, the latest early on Christmas Day. Personal data on state employees and members of the public was stolen, though the scope is still unknown, and officials are bracing for more attacks. Earlier hits this month disrupted the state payroll system.",
-      "source": "Cowboy State Daily",
-      "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+      "headline": "Citrix says hacker stole customer credentials from cloud service",
+      "summary": "Citrix disclosed that an intruder took customer data, including credentials and API keys, from its Endpoint Management Cloud on Christmas Eve, and it is urging customers to rotate secrets now. It adds to a cluster of holiday-week breaches, including attacks on several Singapore firms and on Wyoming state systems.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     },
     {
-      "tag": "Software",
-      "headline": "Anthropic pulls hidden device-scanning module from Claude Desktop",
-      "summary": "Anthropic removed an undisclosed fraud-detection test that collected device information from fewer than 10% of personal-plan users. It says it will delete the collected data and strip similar code from its mobile apps. The episode drew a privacy backlash over the lack of disclosure.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      "tag": "Policy",
+      "headline": "Top AI CEOs to testify before Congress on AI safety Feb. 9",
+      "summary": "Elon Musk, Sam Altman, Dario Amodei and Mark Zuckerberg are slated to appear at a House hearing on AI safety, with Google's Sundar Pichai also invited. The hearing lands as Democrats take control of Congress on Jan. 3 and weigh new rules for Big Tech, AI and data centers.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+    },
+    {
+      "tag": "Security",
+      "headline": "26-year-old glibc bug lets local users gain root on most Linux distros",
+      "summary": "Researchers detailed a long-standing flaw in the GNU C Library that lets a local user become root without a password on most major Linux distributions. Admins should watch for distro patches, since glibc sits under nearly every Linux system.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/"
     },
     {
       "tag": "Policy",
@@ -39,118 +46,111 @@
       "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
     },
     {
-      "tag": "AI",
-      "headline": "OpenAI reportedly shifts focus to revenue ahead of a 2027 IPO",
-      "summary": "Reports say OpenAI is telling staff to prioritize revenue and compute efficiency over raw user growth as it targets a listing in the first half of 2027. Investors are questioning whether slowing growth and heavy costs can justify a valuation around $1 trillion or more.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+      "tag": "Security",
+      "headline": "Wyoming declares cyber emergency, puts National Guard on call",
+      "summary": "Gov. Mark Gordon signed an emergency order after a string of attacks on state government systems, the latest early on Christmas Day. Personal data on state employees and members of the public was stolen, though the scope is still unknown, and officials are bracing for more attacks. Earlier hits this month disrupted the state payroll system.",
+      "source": "Cowboy State Daily",
+      "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
     },
     {
-      "tag": "Chips",
-      "headline": "Nvidia reportedly behind Oracle's $15.7 billion equipment loan",
-      "summary": "Nvidia is reportedly the supplier behind Oracle's $15.7 billion financing for data center gear, though other coverage points to Broadcom and the lender has not been confirmed here. Broadcom, Oracle and SpaceX are all reported to be tapping private credit to pay for AI hardware.",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/nvidia-oracle-supplier-loan-data-center"
-    },
-    {
-      "tag": "AI",
-      "headline": "Google pledges Gemini won't help break widely used cryptography",
-      "summary": "Google says Gemini will refuse help with cracking common encryption while still assisting with post-quantum migration and security reviews. The move follows government warnings about AI-boosted cyberattacks. Separately, the CEOs of OpenAI, Google, Anthropic, Meta and xAI have agreed to testify at a House AI hearing on Feb. 9.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+      "tag": "Big Tech",
+      "headline": "Meta AI chief Alexandr Wang apologizes for leaked remarks",
+      "summary": "Wang apologized after a recording surfaced in which he called humans very stupid, saying the comments were taken out of context. The episode adds pressure on Meta's AI group as it competes for talent and credibility with OpenAI and Google.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 30 (indexes and movers: Dec 29 close)",
-    "summary": "Futures are mixed to slightly higher after Tuesday's chip-led decline, as traders await Fed minutes with January rate-hike odds near 85%.",
+    "asOf": "9:35 AM CT, Dec 30 (intraday)",
+    "summary": "Indexes are hovering near flat as traders wait for the Fed's December minutes, with January rate-hike odds near 85% and oil down on rising US crude stockpiles.",
     "indexes": [
       {
         "name": "Dow",
-        "value": "50,456",
-        "change": "-0.05%"
+        "value": "50,369",
+        "change": "-0.17%"
       },
       {
         "name": "S&P 500",
-        "value": "7,393",
-        "change": "-0.34%"
+        "value": "7,392",
+        "change": "-0.02%"
       },
       {
         "name": "Nasdaq",
-        "value": "24,936",
-        "change": "-0.61%"
+        "value": "24,960",
+        "change": "+0.10%"
       },
       {
         "name": "10-yr yield",
-        "value": "5.08%",
-        "change": ""
+        "value": "5.06%",
+        "change": "-0.01"
       },
       {
         "name": "WTI oil",
-        "value": "$77",
-        "change": "-2.3%"
+        "value": "$76.84",
+        "change": "-2.6%"
       },
       {
         "name": "Bitcoin",
-        "value": "",
-        "change": ""
+        "value": "$49,064",
+        "change": "+1.7%"
       }
     ],
     "movers": [
       {
-        "symbol": "MU",
-        "name": "Micron Technology",
-        "change": "-4.5%",
-        "note": "Led chip slide on AI trade and China export worries"
+        "symbol": "CRWD",
+        "name": "CrowdStrike",
+        "change": "+5.7%",
+        "note": "Security stocks rally after Google's Gemini code theft"
       },
       {
-        "symbol": "MRNA",
-        "name": "Moderna",
-        "change": "+6.9%",
-        "note": "Top S&P 500 gainer; no specific catalyst cited"
+        "symbol": "PANW",
+        "name": "Palo Alto Networks",
+        "change": "+5.4%",
+        "note": "Rode the same cybersecurity bid"
       },
       {
-        "symbol": "AKAM",
-        "name": "Akamai",
-        "change": "+4.0%",
-        "note": "Among top S&P 500 gainers"
+        "symbol": "PLTR",
+        "name": "Palantir",
+        "change": "+2.5%",
+        "note": "AI software names rebound after this week's selloff"
       },
       {
-        "symbol": "VLO",
-        "name": "Valero Energy",
-        "change": "+3.2%",
-        "note": "Refiners led energy sector up more than 1%"
+        "symbol": "META",
+        "name": "Meta Platforms",
+        "change": "-1.2%",
+        "note": "Megacap drag amid AI spending doubts"
       },
       {
-        "symbol": "UBER",
-        "name": "Uber",
-        "change": "-3.3%",
-        "note": "Among the S&P 500's biggest decliners"
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-1.1%",
+        "note": "Chips stay pressured by China export curbs, AI worries"
       }
     ],
-    "source": "Invezz",
-    "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
+    "source": "Around Prague (Yahoo Finance data); Reuters",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-87-points-s-p-500-is-flat-and-nasdaq-edges-up"
   },
   "other": [
     {
       "tag": "World",
-      "headline": "Trump says US terms delivered to Cuba; Havana denies talks",
-      "summary": "Trump said Secretary of State Rubio has delivered US terms to Cuba and that he is in near-constant contact with Cuban leaders after Monday's strike on Havana. Cuba's UN envoy said there have been no talks and called US claims about offensive weapons false. The UN secretary-general has condemned the strikes.",
+      "headline": "Trump says Rubio talking with Cuba daily; Havana denies any talks",
+      "summary": "Trump says he sent Secretary of State Marco Rubio to deliver US terms and that contacts with Cuban leaders are happening daily. Cuba's UN envoy says there have been no talks since the US strikes and calls claims that Havana was building offensive weapons false.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
     },
     {
-      "tag": "US",
-      "headline": "Congress split over war powers on Cuba",
-      "summary": "Democrats and some Republicans question the legal basis for the strikes and warn of a wider conflict, while Cuban American lawmakers back the president. Trump has called the strikes a first phase.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+      "tag": "World",
+      "headline": "Two tankers explode in Strait of Hormuz, Iran's Guard says",
+      "summary": "Iran's Revolutionary Guard said two oil tankers caught fire after using what it called unauthorized smuggling routes, as the US reported destroying an Iranian sea drone. Trump said Iran wants a deal but is holding out until Democrats take over Congress.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
     },
     {
       "tag": "Business",
-      "headline": "Fed minutes due as markets price another January hike",
-      "summary": "Minutes from the Fed's Dec. 8-9 meeting, where it raised rates a quarter point to 4%-4.25%, come out at 1 PM CT. The 10-year yield has risen nine straight sessions, and futures show about 85% odds of another hike next month.",
-      "source": "Invezz",
-      "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
+      "headline": "Fed minutes out this afternoon as 10-year yield streak runs nine days",
+      "summary": "Minutes from the Fed's December meeting, when it raised rates to 4.00%-4.25%, are due at 1 PM CT. The 10-year yield had climbed nine straight sessions, its longest run since 2017, and futures price about an 85% chance of another hike in January.",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-open-higher-143353264.html"
     },
     {
       "tag": "World",
@@ -158,6 +158,13 @@
       "summary": "Russian strikes after the Christmas lull killed at least four people in Ukraine, and Foreign Minister Lavrov ruled out a lasting ceasefire. Kyiv worries the Cuba operation could pull US attention away.",
       "source": "BBC",
       "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+    },
+    {
+      "tag": "Business",
+      "headline": "Regulators widen Tesla door-handle probe to 3.7 million vehicles",
+      "summary": "NHTSA expanded its investigation into Tesla door handles after 34 complaints, 29 of them alleging occupants were trapped. The probe could lead to a recall.",
+      "source": "Quartz",
+      "url": "https://qz.com/tesla-door-handle-probe-nhtsa-widens-3-7-million-vehicles-122926"
     },
     {
       "tag": "Health",
