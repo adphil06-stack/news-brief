@@ -1,175 +1,129 @@
 {
-  "date": "2026-12-30",
-  "dateLabel": "Wednesday, December 30, 2026",
-  "updated": "4:15 PM CT, Dec 30",
+  "date": "2026-12-31",
+  "dateLabel": "Thursday, December 31, 2026",
+  "updated": "6:16 AM CT, Dec 31",
   "glance": [
-    "Stocks fell for a third day as Fed minutes showed almost all officials expect more rate hikes; the Dow closed below 50,000.",
-    "Anthropic reportedly cut SpaceX staff off from its models after they were caught using them to train Grok.",
-    "Oracle and Broadcom disclosed matching loans of up to $15.7B, reportedly tied to OpenAI's custom Jalapeno chips.",
-    "Reuters reports Google's TPU output in 2027 could roughly match Nvidia's GPU volume.",
-    "Snap agreed to pay up to $500M to settle state child-safety claims."
+    "Stock futures slip about 0.4-0.5% heading into the last session of 2026 after three straight losing days.",
+    "Oil jumps more than 5% on a report Trump is weighing further strikes on Iran; WTI tops $80.",
+    "Trump imposes a 15% tariff on refined copper starting Jan. 1; copper futures and US miners surge.",
+    "NYT details how SpaceX engineers used Claude outputs to help train Grok; Musk calls the amount tiny.",
+    "Reuters: Anthropic blocked intrusion attempts around the time hackers stole Gemini 4 code from Google."
   ],
   "tech": [
     {
       "tag": "AI",
-      "headline": "Anthropic cuts off SpaceX staff over Grok training, NYT reports",
-      "summary": "The New York Times reported that Anthropic blocked SpaceX employees from its Claude models after engineers there were found using them to help train xAI's Grok chatbot, a violation of Anthropic's terms. SpaceX shares slid roughly 2-3% on the report. It highlights how fiercely AI labs now guard their models against rivals using them for training.",
-      "source": "Yahoo Finance (citing NYT)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      "headline": "NYT: SpaceX used Claude for over a year to help train Grok",
+      "summary": "The New York Times reports SpaceX engineers fed Claude-generated answers into Grok training, with one project aiming for a million coding examples before stopping near 100,000. Anthropic objected, SpaceX staff lost Claude access in November, and Anthropic reportedly won audit rights. Musk replied on X that the Claude data was a microscopic share of Grok's training tokens and that he cut Anthropic off himself.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     },
     {
       "tag": "Security",
-      "headline": "Gemini code theft: Alphabet files with SEC as FBI investigates",
-      "summary": "Google says an attacker using an employee credential copied code for two Gemini 4 models, Hydrogen and Carbon, from a cloud test environment over Christmas, and Alphabet disclosed the breach in an SEC filing. The FT reports the FBI is investigating. Google says it found no tampering and no access to user, customer or training data, but experts are still asking whether model weights were taken. Cybersecurity stocks rallied again.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+      "headline": "Anthropic reportedly fended off hacks as Google probes Gemini 4 code theft",
+      "summary": "Reuters, citing one source, says Anthropic detected and blocked intrusion attempts resembling the Google breach at about the same time, with no models or weights taken. Google disclosed in an SEC filing that an attacker using an employee credential copied code for Gemini 4 Hydrogen and Carbon over Christmas; the FBI is reportedly investigating, and Google has not said outright that model weights were safe. Cybersecurity stocks are rallying again premarket.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
     },
     {
       "tag": "Chips",
-      "headline": "Oracle and Broadcom disclose matching $15.7B loans tied to OpenAI chips",
-      "summary": "Oracle reported a delayed-draw loan of up to $15.7 billion from a supplier, and Broadcom disclosed a loan of the same size to a customer. Reports, including The Information, tie the money to Jalapeno, the custom AI chip Broadcom built with OpenAI. It shows how vendor financing is propping up the AI buildout, a growing worry for investors.",
-      "source": "AI Affairs (citing The Information)",
-      "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+      "headline": "Details emerge on Oracle's $15.7B Broadcom loan for OpenAI chips",
+      "summary": "Oracle can borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeno inference chips and lease them to OpenAI, according to reporting on matching filings. The facility carries a fixed 5.5% rate, can be drawn through March 2029 and had nothing drawn as of Nov. 30. Oracle also disclosed $263 billion in new lease commitments, fueling worries about vendor-financed AI spending.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Meta AI chief Alexandr Wang apologizes after leaked recording",
+      "summary": "The New York Times published audio of Wang telling startup founders at a private retreat that AI will make entrepreneurs obsolete and disparaging human intelligence, including an ableist slur. Wang apologized for the slur and said the clips lacked context. Meta shares fell more than 2% Wednesday.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     },
     {
       "tag": "Chips",
-      "headline": "Google's TPUs could match Nvidia's chip volume in 2027",
-      "summary": "Reuters reports that contract manufacturers like TSMC will build roughly as many Google AI chips next year as Nvidia GPUs; UBS estimates about 9 million TPUs versus 8.8 million Nvidia chips. Meta is reportedly renting much of that TPU capacity. Nvidia fell 2.5% Wednesday and is down about 25% for 2026.",
-      "source": "The Next Web (citing Reuters)",
-      "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+      "headline": "Lawsuit alleges Nvidia inspector was paid off in $2.5B China smuggling scheme",
+      "summary": "An amended shareholder suit in San Francisco federal court claims an Nvidia employee who inspected Asia-Pacific data centers was bribed to pass them, as about $2.5 billion of servers were routed to China. The claims come from an anonymous former Super Micro sales director. Nvidia declined to comment; Super Micro says it follows export laws.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
     },
     {
-      "tag": "Security",
-      "headline": "Citrix says hacker stole customer credentials from cloud service",
-      "summary": "Citrix disclosed that an intruder took customer data, including credentials and API keys, from its Endpoint Management Cloud on Christmas Eve, and urged customers to rotate secrets. It joins a cluster of holiday-week breaches, including Google's and attacks on Wyoming state systems.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      "tag": "AI",
+      "headline": "Anthropic ends zero data retention for its newest model",
+      "summary": "Prompts and responses for Claude Opus 5.6 will be kept for 30 days by default, even for businesses with zero-retention agreements, according to The Decoder. Anthropic says it needs the data to fight targeted jailbreaks, state-backed espionage and extortion; some enterprise customers are pushing back. It follows Anthropic's apology this week for a hidden device-fingerprinting test in Claude Desktop.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
     },
     {
       "tag": "Policy",
-      "headline": "Five tech CEOs set for House AI safety hearing Feb. 9",
-      "summary": "Musk, Altman, Amodei and Zuckerberg are among five chief executives slated to testify before House Energy and Commerce on AI safety, market power and possible new rules. The hearing comes as Democrats take control of Congress on Jan. 3. Separately, a China chip-export law takes effect Jan. 1 without Trump's signature.",
+      "headline": "AI hacking fears spark push to replace the world's encryption",
+      "summary": "Government warnings that advanced AI could crack widely used cryptography are accelerating efforts to swap in stronger, post-quantum-style systems, Bloomberg reports. Google separately pledged guardrails to stop Gemini from being used to break common encryption.",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
-    },
-    {
-      "tag": "Chips",
-      "headline": "SK hynix orders $7.6B of ASML lithography tools",
-      "summary": "SK hynix filed to buy ASML DUV scanners worth about 9.3 trillion won (6.53 billion euros), delivered through 2028, as it expands memory output for AI demand. Its 2026 lithography orders now total about 21 trillion won.",
-      "source": "explainx",
-      "url": "https://explainx.ai/blog/sk-hynix-asml-duv-9-3-trillion-won-filing-ai-memory-2027-2028-december-2026"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
     }
   ],
   "markets": {
-    "asOf": "market close, Dec 30",
-    "summary": "Stocks fell for a third straight session as Fed minutes showed nearly all officials expect further rate hikes in 2027, with chips leading losses and oil sliding on a big crude build.",
+    "asOf": "pre-market, Dec 31 (index levels are Dec 30 closes)",
+    "summary": "Futures point to a fourth straight loss on the final trading day of 2026 as oil spikes on Iran strike fears and hawkish Fed minutes linger; the S&P 500 is up about 7% for the year.",
     "indexes": [
-      {
-        "name": "Dow",
-        "value": "49,961",
-        "change": "-0.98%"
-      },
-      {
-        "name": "S&P 500",
-        "value": "7,331",
-        "change": "-0.84%"
-      },
-      {
-        "name": "Nasdaq",
-        "value": "24,730",
-        "change": "-0.83%"
-      },
-      {
-        "name": "10-yr yield",
-        "value": "5.06%",
-        "change": "-0.01"
-      },
-      {
-        "name": "WTI oil",
-        "value": "$77.07",
-        "change": "-2.4%"
-      },
-      {
-        "name": "Bitcoin",
-        "value": "$48,850",
-        "change": "+1.7%"
-      }
+      {"name": "Dow", "value": "49,961", "change": "-0.98%"},
+      {"name": "S&P 500", "value": "7,331", "change": "-0.84%"},
+      {"name": "Nasdaq", "value": "24,730", "change": "-0.83%"},
+      {"name": "Dow futures", "value": "", "change": "-0.49%"},
+      {"name": "S&P futures", "value": "", "change": "-0.42%"},
+      {"name": "Nasdaq-100 fut.", "value": "", "change": "-0.48%"},
+      {"name": "10-yr yield", "value": "5.06%", "change": ""},
+      {"name": "WTI oil", "value": "$80.58", "change": "+5.5%"},
+      {"name": "Bitcoin", "value": "", "change": ""}
     ],
     "movers": [
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "change": "-2.5%",
-        "note": "Chips sold off; TPU competition and China curbs weigh"
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron",
-        "change": "-2.0%",
-        "note": "Memory names extended this week's chip slide"
-      },
-      {
-        "symbol": "SPCX",
-        "name": "SpaceX",
-        "change": "-2.3%",
-        "note": "Report Anthropic cut off its staff over Grok training"
-      },
-      {
-        "symbol": "SNAP",
-        "name": "Snap",
-        "change": "+2%",
-        "note": "Settled state child-safety claims for up to $500M"
-      },
-      {
-        "symbol": "CRWD",
-        "name": "CrowdStrike",
-        "change": "+4%",
-        "note": "Security stocks bid after Gemini and Citrix breaches"
-      }
+      {"symbol": "FCX", "name": "Freeport-McMoRan", "change": "+13%", "note": "Premarket; new 15% refined-copper tariff lifts US producers"},
+      {"symbol": "HBM", "name": "Hudbay Minerals", "change": "+11%", "note": "Premarket; copper futures jumped as much as 16%"},
+      {"symbol": "SCCO", "name": "Southern Copper", "change": "+6%", "note": "Premarket; part of the copper-miner rally"},
+      {"symbol": "META", "name": "Meta Platforms", "change": "-2%", "note": "Wednesday; fell amid Alexandr Wang recording fallout"},
+      {"symbol": "NVDA", "name": "Nvidia", "change": "-2.5%", "note": "Wednesday; chip selloff, TPU competition worries"}
     ],
-    "source": "Yahoo Finance; The Company Chronicle",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    "source": "TipRanks; TradingKey",
+    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
   },
   "other": [
     {
       "tag": "Business",
-      "headline": "Fed minutes point to more rate hikes in 2027",
-      "summary": "Minutes from the Dec. 8-9 meeting, when the Fed raised rates a quarter point to 4.00%-4.25%, show almost all officials expect further increases and a couple saw a case for a half-point move. Officials flagged upside inflation risks; futures already priced a high chance of a January hike.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-showed-continued-hawkishness-210646847.html"
+      "headline": "Trump slaps 15% tariff on imported refined copper",
+      "summary": "A proclamation signed Wednesday sets a 15% tariff on refined copper imports from Jan. 1, rising to 30% in 2028. COMEX copper futures spiked as much as 16%, and US-based miners are surging before the open.",
+      "source": "TradingKey",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262366644-us-equity-futures-slide-copper-tariffs-effect-domestic-miners-surge-tradingkey"
     },
     {
       "tag": "World",
-      "headline": "Trump says Rubio talking with Cuba daily; Havana denies talks",
-      "summary": "Trump says Secretary of State Marco Rubio has delivered US terms and that contacts with Cuban leaders happen daily. Cuba's UN envoy says there have been no talks since the US strike on a Havana shipyard.",
+      "headline": "Oil jumps on report Trump is weighing more Iran strikes",
+      "summary": "Brent rose about 5% to near $89 after a New York Times report, cited by Reuters, that Trump is considering further strikes on Iran. Houthi forces also claimed new attacks on Riyadh and Saudi energy sites, including an Aramco pumping station near Yanbu.",
+      "source": "TipRanks (citing Reuters/NYT)",
+      "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    },
+    {
+      "tag": "Business",
+      "headline": "10-year yield set for first year-end above 5% since 2001",
+      "summary": "The benchmark Treasury yield has hovered around 5.05% this week, up from 4.18% at the end of 2025, as the Fed raised rates and minutes signaled more hikes in 2027. A close above 5% today would be the first such year-end in a quarter century.",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/"
+    },
+    {
+      "tag": "World",
+      "headline": "Trump says Cuba talks are daily; Havana denies them",
+      "summary": "Trump says Secretary of State Rubio has delivered US terms to Cuban leaders following the US strike on Havana, while Cuba's UN envoy says no talks have taken place since the attack.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
     },
     {
-      "tag": "World",
-      "headline": "Two tankers explode in Strait of Hormuz, Iran's Guard says",
-      "summary": "Iran's Revolutionary Guard said two oil tankers caught fire after using what it called unauthorized smuggling routes, as the US reported destroying an Iranian sea drone. Trump said Iran wants a deal but is waiting for Democrats to take over Congress.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
-    },
-    {
-      "tag": "World",
-      "headline": "Russia rules out permanent ceasefire as strikes on Ukraine resume",
-      "summary": "Russian strikes after the Christmas lull killed at least four people in Ukraine, and Foreign Minister Lavrov ruled out a lasting ceasefire. Kyiv worries the Cuba operation could divert US attention.",
-      "source": "BBC",
-      "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
-    },
-    {
-      "tag": "Business",
-      "headline": "Regulators widen Tesla door-handle probe to 3.7 million vehicles",
-      "summary": "NHTSA expanded its investigation into Tesla door handles after 34 complaints, 29 alleging occupants were trapped. The probe could lead to a recall.",
-      "source": "Quartz",
-      "url": "https://qz.com/tesla-door-handle-probe-nhtsa-widens-3-7-million-vehicles-122926"
+      "tag": "US",
+      "headline": "New rules and a new Congress arrive with the new year",
+      "summary": "A law limiting chip exports to China takes effect Jan. 1 without Trump's signature, and Democrats take control of Congress on Jan. 3. A House hearing with Musk, Altman, Amodei and Zuckerberg on AI safety is set for Feb. 9.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
     },
     {
       "tag": "Health",
-      "headline": "Congo's Ebola outbreak tops 14,000 confirmed cases",
-      "summary": "Congo's government says confirmed Ebola cases have passed 14,000, making it one of the largest outbreaks on record.",
+      "headline": "Congo's Ebola outbreak passes 14,000 confirmed cases",
+      "summary": "Congo's government says confirmed cases have topped 14,000, one of the largest Ebola outbreaks on record.",
       "source": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     }
