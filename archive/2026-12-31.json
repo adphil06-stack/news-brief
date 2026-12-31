@@ -1,15 +1,22 @@
 {
   "date": "2026-12-31",
   "dateLabel": "Thursday, December 31, 2026",
-  "updated": "6:16 AM CT, Dec 31",
+  "updated": "11:19 AM CT, Dec 31",
   "glance": [
-    "Stock futures slip about 0.4-0.5% heading into the last session of 2026 after three straight losing days.",
-    "Oil jumps more than 5% on a report Trump is weighing further strikes on Iran; WTI tops $80.",
-    "Trump imposes a 15% tariff on refined copper starting Jan. 1; copper futures and US miners surge.",
-    "NYT details how SpaceX engineers used Claude outputs to help train Grok; Musk calls the amount tiny.",
-    "Reuters: Anthropic blocked intrusion attempts around the time hackers stole Gemini 4 code from Google."
+    "Stocks fall about 1% midday on 2026's final session as oil jumps roughly 6% on reports of possible new US strikes on Iran.",
+    "The 10-year Treasury yield climbs to about 5.18%, adding to inflation and rate-hike worries after hawkish Fed minutes.",
+    "Anthropic shares slide about 6% after Dario Amodei says more researchers will shift to security in January.",
+    "Trump's 15% refined-copper tariff takes effect Jan. 1; copper and US miners surged on the news.",
+    "Google's Gemini 4 code theft and the NYT report on SpaceX using Claude to train Grok remain the top AI stories."
   ],
   "tech": [
+    {
+      "tag": "AI",
+      "headline": "Anthropic stock drops as Amodei prioritizes security over speed",
+      "summary": "Anthropic shares fell roughly 6% in early trading Thursday after CEO Dario Amodei said the company will move more researchers onto security work in January, even if that slows model development. The shift follows this week's disclosure that hackers copied Gemini 4 code from Google and reports that Anthropic fended off similar intrusion attempts. Investors read it as a possible drag on the pace of new Claude releases.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
     {
       "tag": "AI",
       "headline": "NYT: SpaceX used Claude for over a year to help train Grok",
@@ -20,7 +27,7 @@
     {
       "tag": "Security",
       "headline": "Anthropic reportedly fended off hacks as Google probes Gemini 4 code theft",
-      "summary": "Reuters, citing one source, says Anthropic detected and blocked intrusion attempts resembling the Google breach at about the same time, with no models or weights taken. Google disclosed in an SEC filing that an attacker using an employee credential copied code for Gemini 4 Hydrogen and Carbon over Christmas; the FBI is reportedly investigating, and Google has not said outright that model weights were safe. Cybersecurity stocks are rallying again premarket.",
+      "summary": "Reuters, citing one source, says Anthropic detected and blocked intrusion attempts resembling the Google breach at about the same time, with no models or weights taken. Google disclosed in an SEC filing that an attacker using an employee credential copied code for Gemini 4 Hydrogen and Carbon over Christmas; the FBI is reportedly investigating, and Google has not said outright that model weights were safe.",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
     },
@@ -61,43 +68,83 @@
     }
   ],
   "markets": {
-    "asOf": "pre-market, Dec 31 (index levels are Dec 30 closes)",
-    "summary": "Futures point to a fourth straight loss on the final trading day of 2026 as oil spikes on Iran strike fears and hawkish Fed minutes linger; the S&P 500 is up about 7% for the year.",
+    "asOf": "10:32 AM CT, Dec 31 (intraday)",
+    "summary": "Stocks are down about 1% on the last trading day of 2026, a fourth straight loss, as an oil spike on Iran strike fears and rising yields stoke inflation worries; the S&P 500 is still on track for a single-digit annual gain.",
     "indexes": [
-      {"name": "Dow", "value": "49,961", "change": "-0.98%"},
-      {"name": "S&P 500", "value": "7,331", "change": "-0.84%"},
-      {"name": "Nasdaq", "value": "24,730", "change": "-0.83%"},
-      {"name": "Dow futures", "value": "", "change": "-0.49%"},
-      {"name": "S&P futures", "value": "", "change": "-0.42%"},
-      {"name": "Nasdaq-100 fut.", "value": "", "change": "-0.48%"},
-      {"name": "10-yr yield", "value": "5.06%", "change": ""},
-      {"name": "WTI oil", "value": "$80.58", "change": "+5.5%"},
-      {"name": "Bitcoin", "value": "", "change": ""}
+      {
+        "name": "Dow",
+        "value": "49,431",
+        "change": "-1.06%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,247",
+        "change": "-1.16%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,383",
+        "change": "-1.40%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.18%",
+        "change": "+0.13"
+      },
+      {
+        "name": "WTI oil",
+        "value": "",
+        "change": "+6%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$49,324",
+        "change": "+1.4%"
+      }
     ],
     "movers": [
-      {"symbol": "FCX", "name": "Freeport-McMoRan", "change": "+13%", "note": "Premarket; new 15% refined-copper tariff lifts US producers"},
-      {"symbol": "HBM", "name": "Hudbay Minerals", "change": "+11%", "note": "Premarket; copper futures jumped as much as 16%"},
-      {"symbol": "SCCO", "name": "Southern Copper", "change": "+6%", "note": "Premarket; part of the copper-miner rally"},
-      {"symbol": "META", "name": "Meta Platforms", "change": "-2%", "note": "Wednesday; fell amid Alexandr Wang recording fallout"},
-      {"symbol": "NVDA", "name": "Nvidia", "change": "-2.5%", "note": "Wednesday; chip selloff, TPU competition worries"}
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-6%",
+        "note": "Early trade; Amodei shifting researchers to security in January"
+      },
+      {
+        "symbol": "FCX",
+        "name": "Freeport-McMoRan",
+        "change": "+13%",
+        "note": "Premarket; 15% refined-copper tariff lifts US producers"
+      },
+      {
+        "symbol": "HBM",
+        "name": "Hudbay Minerals",
+        "change": "+11%",
+        "note": "Premarket; copper prices spiked on the tariff"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "",
+        "note": "Ends 2026 as No. 4 US company by value, down from No. 1"
+      }
     ],
-    "source": "TipRanks; TradingKey",
-    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    "source": "Yahoo Finance live blog",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   },
   "other": [
+    {
+      "tag": "World",
+      "headline": "Oil surges on report the US is weighing new Iran strikes",
+      "summary": "Crude futures rose about 6% Thursday after The New York Times reported the Trump administration is considering fresh military strikes on Iran, threatening a shaky ceasefire. Oil is ending 2026 with a large annual gain after a year of US-Iran conflict and Strait of Hormuz disruptions.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
     {
       "tag": "Business",
       "headline": "Trump slaps 15% tariff on imported refined copper",
       "summary": "A proclamation signed Wednesday sets a 15% tariff on refined copper imports from Jan. 1, rising to 30% in 2028. COMEX copper futures spiked as much as 16%, and US-based miners are surging before the open.",
       "source": "TradingKey",
       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262366644-us-equity-futures-slide-copper-tariffs-effect-domestic-miners-surge-tradingkey"
-    },
-    {
-      "tag": "World",
-      "headline": "Oil jumps on report Trump is weighing more Iran strikes",
-      "summary": "Brent rose about 5% to near $89 after a New York Times report, cited by Reuters, that Trump is considering further strikes on Iran. Houthi forces also claimed new attacks on Riyadh and Saudi energy sites, including an Aramco pumping station near Yanbu.",
-      "source": "TipRanks (citing Reuters/NYT)",
-      "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
     },
     {
       "tag": "Business",
