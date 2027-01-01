@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
   "dateLabel": "Friday, January 1, 2027",
-  "updated": "11:14 AM CT, Jan 1",
+  "updated": "4:14 PM CT, Jan 1",
   "glance": [
     "Happy New Year: US stock and bond markets are closed today; stocks ended 2026 with a fourth straight loss and the S&P 500's weakest year since 2022.",
     "A tougher law on AI chip exports to China, a 15% tariff on refined copper and dozens of new state tech laws take effect today.",
     "Kentucky's new laws start today, including electronic vehicle titles and Medicaid work-requirement rules.",
     "Trump's national security team met at Mar-a-Lago this week on next steps against Iran and possibly Cuba; oil jumped nearly 6% on the reports.",
     "AI security and chips lead into 2027: the FBI is reportedly probing Google's Gemini 4 code theft, and OpenAI may start selling its own Jalapeno AI chip.",
-    "College football: three CFP quarterfinals are played today."
+    "College football: three CFP quarterfinals are being played today; semifinal matchups are set tonight."
   ],
   "tech": [
     {
@@ -38,6 +38,13 @@
       "summary": "OpenAI's 2027 plans reportedly include selling its in-house Jalapeno inference chip, built with Broadcom, to outside customers if the chip succeeds, which would put it in direct competition with Nvidia. CFO Sarah Friar has reportedly called the chip program a top priority for the year. No outside deal has been signed; mass shipments are expected late in 2027 with a production ramp in 2028.",
       "source": "24/7 Wall St. (citing Financial Times)",
       "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia heads into 2027 with demand still outrunning supply",
+      "summary": "A South China Morning Post year-end review says Nvidia's AI chips stayed sold out through a turbulent 2026 that included Jensen Huang's brief exit and return as CEO and congressional questions over chips diverted to China. Its Vera Rubin line brought in close to $20 billion in its first quarter. Tight supply has pushed big customers to speed up their own chip projects, a trend to watch as the new export law takes effect.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts"
     },
     {
       "tag": "Security",
@@ -157,7 +164,7 @@
     {
       "tag": "Sports",
       "headline": "Three CFP quarterfinals on New Year's Day",
-      "summary": "No. 3 Notre Dame plays No. 11 Iowa in the Cotton Bowl at 11 a.m. CT, top-seeded Georgia meets No. 8 BYU in the Peach Bowl at 3 p.m., and No. 4 Wake Forest faces No. 5 Texas in the Rose Bowl at 7 p.m. Semifinals are Jan. 14-15.",
+      "summary": "No. 3 Notre Dame plays No. 11 Iowa in the Cotton Bowl at 11 a.m. CT, top-seeded Georgia meets No. 8 BYU in the Peach Bowl at 3 p.m., and No. 4 Wake Forest faces No. 5 Texas in the Rose Bowl at 7 p.m. Semifinals are Jan. 14-15. Results were still coming in at press time.",
       "source": "NBC Sports / NBC 7",
       "url": "https://www.nbcsandiego.com/ncaa/ncaaf/cfp-quarterfinals-schedule-bracket-bowl-game-locations"
     },
