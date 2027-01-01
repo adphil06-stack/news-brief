@@ -1,13 +1,14 @@
 {
   "date": "2027-01-01",
   "dateLabel": "Friday, January 1, 2027",
-  "updated": "6:15 AM CT, Jan 1",
+  "updated": "11:14 AM CT, Jan 1",
   "glance": [
     "Happy New Year: US stock and bond markets are closed today; stocks ended 2026 with a fourth straight loss and the S&P 500's weakest year since 2022.",
     "A tougher law on AI chip exports to China, a 15% tariff on refined copper and dozens of new state tech laws take effect today.",
     "Kentucky's new laws start today, including electronic vehicle titles and Medicaid work-requirement rules.",
     "Trump's national security team met at Mar-a-Lago this week on next steps against Iran and possibly Cuba; oil jumped nearly 6% on the reports.",
-    "Google's Gemini 4 code theft and failed attacks on Anthropic keep AI security at the top of the 2027 agenda."
+    "AI security and chips lead into 2027: the FBI is reportedly probing Google's Gemini 4 code theft, and OpenAI may start selling its own Jalapeno AI chip.",
+    "College football: three CFP quarterfinals are played today."
   ],
   "tech": [
     {
@@ -27,9 +28,16 @@
     {
       "tag": "Security",
       "headline": "Google's Gemini 4 breach: what's confirmed so far",
-      "summary": "In an SEC filing, Alphabet said an attacker exploited a flaw involving an employee credential to get into a standalone cloud testing environment on Dec. 24-25 and stole code for the public Gemini 4 Hydrogen and Carbon models. Google says it found no model tampering, insider involvement or access to customer or training data, and no sign its unreleased models were reached. It has not detailed the flaw or how much code was taken; the FBI is reportedly investigating.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+      "summary": "In an SEC filing, Alphabet said an attacker used a flaw involving an employee credential to break into a standalone cloud environment for testing Gemini models on Dec. 24-25 and took code for the Gemini 4 Hydrogen and Carbon models. Google says it found no model tampering, insider help, or access to customer data, training data or unreleased systems, but has not said whether model weights were taken or named a culprit. The FBI, reported by the Financial Times to be investigating, declined to confirm a probe; separately, DeepMind added new cryptanalysis safeguards to Carbon this week without tying them to the breach.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+    },
+    {
+      "tag": "Chips",
+      "headline": "OpenAI weighs selling its Jalapeno AI chip to other companies",
+      "summary": "OpenAI's 2027 plans reportedly include selling its in-house Jalapeno inference chip, built with Broadcom, to outside customers if the chip succeeds, which would put it in direct competition with Nvidia. CFO Sarah Friar has reportedly called the chip program a top priority for the year. No outside deal has been signed; mass shipments are expected late in 2027 with a production ramp in 2028.",
+      "source": "24/7 Wall St. (citing Financial Times)",
+      "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/"
     },
     {
       "tag": "Security",
@@ -57,18 +65,62 @@
     "asOf": "market close, Dec 31 (markets closed Jan 1)",
     "summary": "US markets are closed for New Year's Day; stocks ended 2026 with a fourth straight decline as an oil spike on Iran strike fears, a copper tariff and rising yields stoked inflation worries, leaving the S&P 500 up about 7% for the year.",
     "indexes": [
-      {"name": "Dow", "value": "49,521", "change": "-0.88%"},
-      {"name": "S&P 500", "value": "7,266", "change": "-0.90%"},
-      {"name": "Nasdaq", "value": "24,493", "change": "-0.96%"},
-      {"name": "10-yr yield", "value": "5.20%", "change": "+0.14"},
-      {"name": "WTI oil", "value": "$80.87", "change": "+5.9%"},
-      {"name": "Bitcoin", "value": "", "change": ""}
+      {
+        "name": "Dow",
+        "value": "49,521",
+        "change": "-0.88%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,266",
+        "change": "-0.90%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,493",
+        "change": "-0.96%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.20%",
+        "change": "+0.14"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$80.87",
+        "change": "+5.9%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "",
+        "change": ""
+      }
     ],
     "movers": [
-      {"symbol": "ANT", "name": "Anthropic", "change": "-5.7%", "note": "Amodei shifting staff to security after attempted hacks"},
-      {"symbol": "FCX", "name": "Freeport-McMoRan", "change": "+9.5%", "note": "Intraday; 15% refined-copper tariff lifts US miners"},
-      {"symbol": "MU", "name": "Micron", "change": "-2.6%", "note": "Chip stocks slid; semiconductor index fell 1.6%"},
-      {"symbol": "NVDA", "name": "Nvidia", "change": "-1.3%", "note": "Export-control law takes effect Jan. 1"}
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-5.7%",
+        "note": "Amodei shifting staff to security after attempted hacks"
+      },
+      {
+        "symbol": "FCX",
+        "name": "Freeport-McMoRan",
+        "change": "+9.5%",
+        "note": "Intraday; 15% refined-copper tariff lifts US miners"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "-2.6%",
+        "note": "Chip stocks slid; semiconductor index fell 1.6%"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-1.3%",
+        "note": "Export-control law takes effect Jan. 1"
+      }
     ],
     "source": "Seoul Economic Daily / Reuters",
     "url": "https://en.sedaily.com/world/2027/01/01/wall-street-falls-on-iran-strike-review-yields-copper-surge"
