@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-02",
+  "dateLabel": "Saturday, January 2, 2027",
+  "updated": "6:15 AM CT, Jan 2",
+  "glance": [
+    "The US and Israel launched a new wave of strikes on Iran overnight, hitting missile sites, air defenses and the Fordow nuclear site; Iran fired back at Israel and several Gulf states.",
+    "Trump said a meeting of Iran's supreme leader and its IRGC chief was targeted; Iran denies Israeli claims that Mojtaba Khamenei was killed.",
+    "Oil could jump when futures reopen Sunday evening; Bitcoin slid to about $47,000 on the news.",
+    "In tech, the FBI is probing a breach that exposed Google Gemini model code, and Google doubled some Gemini API prices on Jan. 1.",
+    "Democrats take control of Congress on Sunday and say they will move to end the war."
+  ],
+  "tech": [
+    {
+      "tag": "Security",
+      "headline": "Google Gemini code breach: FBI investigation continues",
+      "summary": "Google has confirmed that hackers used stolen employee credentials around Christmas to take proprietary code tied to its Gemini 4 AI model, and the FBI is reportedly investigating. It is one of the most serious known thefts of frontier AI technology and is raising pressure on labs to harden their internal security.",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+    },
+    {
+      "tag": "AI",
+      "headline": "AI API price hikes and model retirements kick off 2027",
+      "summary": "Google doubled prices for two Gemini Flash models on Jan. 1 to $1.50 per million input tokens and $7.50 per million output tokens. OpenAI will stop serving GPT-4o and GPT-4.1 models through its standard API on Jan. 14, and Anthropic retires Claude Opus 4.5 on Jan. 22. The changes hit developers, not the consumer apps.",
+      "source": "AIStockWire",
+      "url": "https://aistockwire.com/blog/ai-models-shutting-down-january-2027-gemini-googl-price-gpt-4o-claude-opus-4-5"
+    },
+    {
+      "tag": "Policy",
+      "headline": "AI chip export crackdown on China is now law",
+      "summary": "A tougher US law on AI chip exports took effect Jan. 1, barring sales of Nvidia's Blackwell-class chips to China and stepping up enforcement against smuggling. Chip stocks fell on the last trading day of 2026 ahead of the change.",
+      "source": "Distill Intelligence",
+      "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2027-01-01"
+    },
+    {
+      "tag": "Chips",
+      "headline": "AI chip money keeps flowing: Broadcom, TSMC, SK Hynix",
+      "summary": "The last week of 2026 brought Broadcom pledging up to $137 billion in customer financing, mostly tied to one buyer, and Nvidia guaranteeing up to $118 billion in partner obligations. TSMC reportedly plans record 2027 spending of about $80 billion, and SK Hynix began early mass production of next-generation HBM4E memory.",
+      "source": "Distill Intelligence",
+      "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2027-01-01"
+    },
+    {
+      "tag": "Big Tech",
+      "headline": "Musk says SpaceX gets no special Nvidia pricing",
+      "summary": "Elon Musk pushed back on reports that SpaceX gets discounts on Nvidia chips, saying it pays the same as other buyers. Reports had said SpaceX could buy as much as $250 billion of Nvidia hardware in 2027, a sign of how concentrated AI chip demand has become.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/"
+    },
+    {
+      "tag": "Chips",
+      "headline": "OpenAI weighs selling its Jalapeno AI chip to other companies",
+      "summary": "OpenAI's 2027 plans reportedly include selling its in-house Jalapeno inference chip, built with Broadcom, to outside customers if the chip succeeds, which would put it in direct competition with Nvidia. CFO Sarah Friar has reportedly called the chip program a top priority for the year. No outside deal has been signed; mass shipments are expected late in 2027 with a production ramp in 2028.",
+      "source": "24/7 Wall St. (citing Financial Times)",
+      "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/"
+    },
+    {
+      "tag": "Gadgets",
+      "headline": "CES 2027 preview: physical AI, robots and pricier gadgets",
+      "summary": "The Las Vegas show opens next week, with Samsung's First Look on Jan. 4 (a factory humanoid robot is rumored), Nvidia's Jensen Huang holding an analyst session Jan. 5, and Lenovo's Sphere event Jan. 6 featuring AMD's Lisa Su and Intel's Lip-Bu Tan. Expect smart glasses, rings and foldable laptops, but also higher prices as AI data centers soak up memory chips; Micron has warned RAM will cost more in 2027.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/events/ces/ces-2027-preview-jensens-comeback-price-hikes-and-the-rise-of-physical-ai/"
+    }
+  ],
+  "markets": {
+    "asOf": "market close, Dec 31 (markets closed Jan 1-3; crypto as of Jan 2 morning)",
+    "summary": "US markets are shut until Monday; stocks ended 2026 with a fourth straight loss on oil, tariff and yield worries, and the new strikes on Iran point to a volatile oil open Sunday evening, with analysts eyeing Brent near $95.",
+    "indexes": [
+      {
+        "name": "Dow",
+        "value": "49,521",
+        "change": "-0.88%"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,266",
+        "change": "-0.90%"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,493",
+        "change": "-0.96%"
+      },
+      {
+        "name": "10-yr yield",
+        "value": "5.20%",
+        "change": "+0.14"
+      },
+      {
+        "name": "WTI oil",
+        "value": "$80.87",
+        "change": "+5.9%"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "$46,800",
+        "change": "-4.5%"
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": "-5.7%",
+        "note": "Amodei shifting staff to security after attempted hacks"
+      },
+      {
+        "symbol": "FCX",
+        "name": "Freeport-McMoRan",
+        "change": "+9.5%",
+        "note": "Intraday; 15% refined-copper tariff lifts US miners"
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron",
+        "change": "-2.6%",
+        "note": "Chip stocks slid; semiconductor index fell 1.6%"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "change": "-1.3%",
+        "note": "Export-control law takes effect Jan. 1"
+      }
+    ],
+    "source": "The National / Crypto Times",
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+  },
+  "other": [
+    {
+      "tag": "World",
+      "headline": "US and Israel launch new strikes on Iran",
+      "summary": "Explosions hit Tehran, Mashhad, Tabriz and Bandar Abbas as Israel said more than 200 aircraft struck missile launchers, air defenses and commanders, and the IAEA confirmed the Fordow nuclear site was attacked. Trump said a meeting of Iran's top leadership was targeted; Iran denies Israeli reports that Mojtaba Khamenei was killed. Iran's health ministry reports at least 97 dead.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+    },
+    {
+      "tag": "World",
+      "headline": "Iran retaliates against Israel and Gulf states",
+      "summary": "Iran fired missiles and drones at Israel, Kuwait, the UAE, Saudi Arabia, Qatar and Jordan; Kuwait reported three deaths and the UAE one. Qatar Energy halted work at two ports and Oman's Sohar port told ships to leave, and Iran's president promised a crushing response.",
+      "source": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+      "tag": "Business",
+      "headline": "Oil braced for a jump when trading resumes",
+      "summary": "Brent settled at $90.33 and WTI at $80.87 on Dec. 31 after surging on Iran fears; both rose more than 40% in 2026. Analysts expect a rally at the reopen, with Brent possibly near $95 and $100-plus if Gulf export routes are disrupted.",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    },
+    {
+      "tag": "US",
+      "headline": "Democrats take Congress Sunday, vow to challenge the war",
+      "summary": "The new Congress is sworn in Sunday with Democrats in control, and their leaders said they will move to end the military campaign against Iran. An AI hearing featuring Musk, Altman, Pichai and Amodei is also on the House agenda.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+      "tag": "Sports",
+      "headline": "CFP semifinal field takes shape",
+      "summary": "Georgia beat BYU and Notre Dame topped Iowa in New Year's Day quarterfinals, joining Utah, which beat Miami on Dec. 30. The Texas-Wake Forest Rose Bowl winner completes the final four; the semifinals are Jan. 14-15.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/live/iowa-vs-notre-dame-live-updates-score-follow-college-football-playoff-quarterfinals-on-new-years-day-164833766.html"
+    },
+    {
+      "tag": "Health",
+      "headline": "Congo's Ebola outbreak tops 14,000 cases",
+      "summary": "Confirmed cases in the Democratic Republic of Congo have passed 14,000 with around 7,000 deaths, making it one of the largest Ebola outbreaks on record as it enters the new year.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+    }
+  ]
+}
